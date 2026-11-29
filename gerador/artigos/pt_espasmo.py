@@ -105,4 +105,11 @@ dict(id="arteria-basilar-dilatada", data="2026-11-14", tag="Cirurgia", doi="10.3
  numeros=[("808","pacientes"),("87%","sem sintomas após a cirurgia"),("6,5%","de recidiva")],
  secoes=[("O que é dolicoectasia?","É quando a artéria basilar ou a vertebral fica dilatada, alongada e tortuosa com a idade, e passa a encostar nos nervos."),
          ("O que isso significa para você?","Mesmo com uma artéria grande, a cirurgia costuma funcionar bem em centros experientes. A radiocirurgia fica como opção para quem não pode ser operado.")]),
+dict(id="sono-no-espasmo", data="2026-11-29", tag="Qualidade de vida", doi="10.1016/j.parkreldis.2026.109033",
+ titulo="Insônia, pernas inquietas e apneia são mais comuns em quem tem espasmo hemifacial",
+ resumo="Um estudo em vários centros comparou o sono de 133 pessoas com espasmo hemifacial com o de 227 pessoas da mesma idade e sexo sem a doença.",
+ pontos=["Insônia, sonolência durante o dia e sono de má qualidade foram mais comuns em quem tem espasmo.","Síndrome das pernas inquietas e risco alto de apneia do sono também foram mais frequentes.","Os problemas de sono e de humor pioraram a qualidade de vida."],
+ numeros=[("133","pacientes"),("227","pessoas sem a doença"),("6","tipos de problema de sono avaliados")],
+ secoes=[("O que o estudo fez?","Todos responderam a questionários validados sobre sono, ansiedade, depressão e qualidade de vida. O sono ruim esteve ligado à ansiedade, as pernas inquietas a um espasmo mais forte e o risco de apneia ao excesso de peso e à pressão alta."),
+         ("O que isso significa para você?","Conte à sua equipe médica se você dorme mal, ronca, acorda cansado ou sente as pernas inquietas à noite. Esses problemas têm tratamento, e cuidar deles faz parte do cuidado com o espasmo.")]),
 ]

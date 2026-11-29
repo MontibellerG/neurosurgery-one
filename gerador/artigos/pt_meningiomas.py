@@ -80,4 +80,11 @@ dict(id="risco-de-recidiva-varia", data="2026-11-14", tag="Pesquisa", doi="10.10
  numeros=[("60%","mais recidiva estimada em estudos recentes (grau 2)"),("vários","países comparados"),("aproximação","dos números")],
  secoes=[("Por que isso importa?","Quando o médico diz que a chance de o tumor voltar é de 10% ou 30%, esse número vem de estudos feitos em outros lugares e épocas, com formas diferentes de acompanhar."),
          ("O que isso significa para você?","O mais importante é manter o acompanhamento com ressonâncias no intervalo indicado. Ele permite tratar cedo se o tumor voltar.")]),
+dict(id="anatomia-define-resultado-cirurgia", data="2026-11-29", tag="Cirurgia", doi="10.23736/S0390-5616.26.06696-8",
+ titulo="O que mais pesa no resultado da cirurgia do meningioma é onde o tumor está e o que ele envolve",
+ resumo="Um estudo com 397 cirurgias de meningioma em 14 centros italianos usou inteligência artificial para descobrir quais características antes da operação ajudam a prever como o paciente ficará depois.",
+ pontos=["Os fatores mais importantes foram tumor em área importante do cérebro, envolvimento de grandes vasos e tamanho do tumor.","Prever pequenas perdas de função foi difícil, mesmo com inteligência artificial.","Os programas acertaram melhor quando previam perdas grandes ou uma melhora clara."],
+ numeros=[("397","cirurgias"),("14","centros"),("3","fatores principais: local, vasos e tamanho")],
+ secoes=[("O que o estudo fez?","Os pesquisadores reuniram dados de antes da cirurgia, como idade, tamanho do tumor, localização e relação com vasos e nervos, e testaram vários programas de computador para prever a capacidade funcional do paciente depois da operação."),
+         ("O que isso significa para você?","Antes da cirurgia, pergunte à sua equipe médica se o tumor está perto de áreas importantes do cérebro ou envolve vasos e nervos, e qual é o risco esperado no seu caso. Essas informações ajudam a decidir o tratamento em conjunto.")]),
 ]

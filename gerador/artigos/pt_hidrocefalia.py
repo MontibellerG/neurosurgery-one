@@ -105,4 +105,11 @@ dict(id="teste-da-puncao", data="2026-11-14", tag="Idosos", doi="10.3389/fneur.2
  numeros=[("15","estudos"),("64%","sensibilidade do tap test"),("78%","sensibilidade do teste de infusão")],
  secoes=[("Como é o tap test?","Retira-se cerca de 30 a 50 ml de líquor por punção lombar e compara-se a marcha e a memória antes e depois. Melhora após o teste sugere que a válvula vai ajudar."),
          ("O que isso significa para você?","O resultado do teste é uma peça, e não a resposta final. A decisão leva em conta sintomas, ressonância e o estado geral do paciente.")]),
+dict(id="valvula-apos-tumor-fossa-posterior", data="2026-11-29", tag="Crianças", doi="10.3390/medicina62101953",
+ titulo="Tumores da fossa posterior em crianças: quem tem mais chance de precisar de válvula após a cirurgia",
+ resumo="Uma meta-análise de 9 estudos com 922 crianças operadas de tumores da fossa posterior, a parte de trás e de baixo do crânio, avaliou quais fatores se associaram à necessidade de válvula depois da cirurgia.",
+ pontos=["Ter hidrocefalia antes da cirurgia aumentou bastante a chance de precisar de válvula.","Tumor na linha média, ependimoma e retirada parcial do tumor também aumentaram essa chance.","Sangramento nos ventrículos, infecção e acúmulo de líquor sob a pele após a cirurgia também estiveram associados."],
+ numeros=[("922","crianças"),("9","estudos"),("7,6 vezes","mais chance com hidrocefalia antes da cirurgia")],
+ secoes=[("O que o estudo fez?","Os pesquisadores reuniram estudos que acompanharam crianças após a retirada de tumores perto do quarto ventrículo. Em muitas delas, retirar o tumor já libera a passagem do líquor, mas em algumas a hidrocefalia continua e é preciso colocar uma válvula."),
+         ("O que isso significa para você?","Esses fatores ajudam a equipe a saber quais crianças precisam ser observadas com mais atenção depois da cirurgia. A certeza das evidências é baixa e eles não decidem sozinhos quem vai precisar de válvula. Converse com a equipe médica sobre o acompanhamento do seu filho.")]),
 ]

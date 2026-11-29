@@ -852,5 +852,40 @@
   "revista": "Acta Neurochir",
   "ano": "2026",
   "pmid": ""
+ },
+ "10.1007/s11060-026-05859-y": {
+  "autor": "Chou et al.",
+  "titulo": "Predicting long-term tumor response to Gamma Knife radiosurgery in vestibular schwannoma: an integrated model of auto-segmentation, MRI radiomics, and dosimetric parameters",
+  "revista": "J Neurooncol",
+  "ano": "2026",
+  "pmid": "43068404"
+ },
+ "10.23736/S0390-5616.26.06696-8": {
+  "autor": "Moretti et al.",
+  "titulo": "Five predictors of meningioma surgery: an AI analysis",
+  "revista": "J Neurosurg Sci",
+  "ano": "2026",
+  "pmid": "42974822"
+ },
+ "10.1227/neu.0000000000004299": {
+  "autor": "Kristt et al.",
+  "titulo": "Efficacy of Microvascular Decompression in Idiopathic Trigeminal Neuralgia (Without Vascular Compression): A Long-Term Cohort Study",
+  "revista": "Neurosurgery",
+  "ano": "2026",
+  "pmid": "43082046"
+ },
+ "10.1016/j.parkreldis.2026.109033": {
+  "autor": "Mehta et al.",
+  "titulo": "Prevalence and clinical correlates of sleep disturbances in hemifacial spasm: A multi-centre case-control study",
+  "revista": "Parkinsonism Relat Disord",
+  "ano": "2026",
+  "pmid": "42966010"
+ },
+ "10.3390/medicina62101953": {
+  "autor": "Al-Mufargi et al.",
+  "titulo": "Factors Associated with Ventriculoperitoneal Shunt Placement Following Posterior Fossa Tumor Resection in Children: A Systematic Review and Meta-Analysis",
+  "revista": "Medicina (Kaunas)",
+  "ano": "2026",
+  "pmid": "42942484"
  }
 }

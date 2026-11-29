@@ -106,4 +106,11 @@ dict(id="desigualdades-no-cuidado", data="2026-11-14", tag="Acesso", doi="10.100
  numeros=[("40","estudos"),("358.843","pacientes")],
  secoes=[("O que o estudo fez?","Os autores revisaram estudos que relacionam fatores socioeconômicos ao diagnóstico, ao tipo de tratamento e aos resultados."),
          ("O que isso significa para você?","Diagnosticar cedo faz diferença. Perda de audição de um lado merece investigação, independentemente de onde você mora ou do seu plano de saúde.")]),
+dict(id="resposta-tardia-radiocirurgia", data="2026-11-29", tag="Radiocirurgia", doi="10.1007/s11060-026-05859-y",
+ titulo="Depois da radiocirurgia, o schwannoma costuma encolher, mas muitas vezes só com o tempo",
+ resumo="Um estudo com 155 pacientes acompanhados por muitos anos após a radiocirurgia Gamma Knife analisou como o tumor muda de tamanho e testou um programa de inteligência artificial para prever essa resposta.",
+ pontos=["53 tumores diminuíram logo e 83 diminuíram de forma tardia.","Só 10 tumores cresceram e 9 ficaram estáveis.","O programa acertou se o tumor ia diminuir em cerca de 74% dos casos, um resultado ainda moderado."],
+ numeros=[("155","pacientes"),("83","com redução tardia"),("10","tumores que cresceram")],
+ secoes=[("O que o estudo fez?","Os pesquisadores mediram o tumor nas ressonâncias com ajuda do computador e combinaram essas imagens com a dose de radiação e dados clínicos para tentar prever, antes do tratamento, como cada tumor iria responder."),
+         ("O que isso significa para você?","Se a ressonância de controle mostrar que o tumor ainda não diminuiu, isso não quer dizer que o tratamento falhou: em muitos pacientes a redução vem mais tarde. Mantenha as ressonâncias de controle e converse com sua equipe médica antes de decidir qualquer novo tratamento.")]),
 ]

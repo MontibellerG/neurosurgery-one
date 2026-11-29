@@ -105,4 +105,11 @@ dict(id="toxina-botulinica", data="2026-11-14", tag="Medicamentos", doi="10.1007
  numeros=[("10","revisões"),("1 a 3 meses","de efeito"),("3ª linha","de tratamento")],
  secoes=[("Como é feita?","São pequenas injeções na pele da região dolorosa, feitas no consultório. Pode haver fraqueza leve e temporária dos músculos do rosto."),
          ("O que isso significa para você?","A toxina pode ser uma opção para quem não tolera os remédios e ainda não quer ou não pode operar. Não substitui a cirurgia quando ela está indicada.")]),
+dict(id="neuralgia-idiopatica-descompressao", data="2026-11-29", tag="Cirurgia", doi="10.1227/neu.0000000000004299",
+ titulo="Neuralgia sem compressão clara do nervo: a descompressão ainda pode aliviar a dor",
+ resumo="Um estudo acompanhou por cerca de 5 anos 90 pacientes com neuralgia do trigêmeo idiopática, aquela em que os exames não mostram um vaso comprimindo ou deformando o nervo, operados com descompressão microvascular.",
+ pontos=["57,8% ficaram sem dor e sem remédios.","Outros 6,7% ficaram sem dor usando remédios e 7,7% tiveram alívio parcial.","Quem tinha uma artéria encostando no nervo na ressonância teve resultados melhores."],
+ numeros=[("90","pacientes"),("57,8%","sem dor e sem remédios"),("5,1 anos","de acompanhamento (mediana)")],
+ secoes=[("O que o estudo fez?","Os pesquisadores revisaram os pacientes operados entre 2013 e 2022 e analisaram se idade, sexo, tempo de doença, resposta aos remédios e contato de vasos com o nervo influenciaram o resultado a longo prazo."),
+         ("O que isso significa para você?","Mesmo sem compressão evidente, a descompressão pode ajudar, especialmente quando a ressonância mostra uma artéria encostando no nervo. Ainda assim, 27,8% precisaram de outro procedimento depois. Converse com sua equipe médica sobre as opções no seu caso.")]),
 ]
