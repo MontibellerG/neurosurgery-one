@@ -3,11 +3,17 @@ AUTOR = "Dr. Guilherme Ramina Montibeller"
 AUTOR_URL = "https://gmontibeller.com/"
 CRM = "CRM-PR 22876 · RQE 22317 (Neurocirurgia) · Curitiba, PR"
 
+# Google Analytics 4 (propriedade "neurosurgery.one"). Vai no <head> de todas as páginas.
+GA_ID = "G-20D0R98BES"
+GA_TAG = (f'<script async src="https://www.googletagmanager.com/gtag/js?id={GA_ID}"></script>\n'
+          "<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}"
+          f"gtag('js',new Date());gtag('config','{GA_ID}');</script>\n")
+
 def head(title, desc, pre, canon):
     return f'''<!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-<meta charset="utf-8">
+{GA_TAG}<meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{title}</title>
 <meta name="description" content="{desc}">

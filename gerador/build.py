@@ -4,7 +4,7 @@
 import os, sys, json, html, importlib, datetime
 AQUI = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, AQUI)
-from base import AUTOR, AUTOR_URL, CRM, ALERT_SVG, ARROW, DOENCAS
+from base import GA_TAG, AUTOR, AUTOR_URL, CRM, ALERT_SVG, ARROW, DOENCAS
 from i18n import LANGS, HTML_LANG, OG_LOCALE, LANG_NAME, T, DOENCAS_T, DOENCA_FRASE_PT, data_fmt
 
 OUT = os.path.join(AQUI, "..", "site")
@@ -61,7 +61,7 @@ class Pg:
         return f'''<!DOCTYPE html>
 <html lang="{HTML_LANG[s.lang]}">
 <head>
-<meta charset="utf-8">
+{GA_TAG}<meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{esc(title)}</title>
 <meta name="description" content="{esc(desc)}">
