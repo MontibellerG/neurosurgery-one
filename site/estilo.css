@@ -14,8 +14,8 @@ TIPOS: Source Serif 4 (títulos, eco do logo serifado) + Inter (texto).
 --silver:#d9dde3;--warm:light-dark(#b4532a,#f0a27c)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:80px}
-body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.64 Inter,system-ui,sans-serif;overflow-x:clip}
+html{scroll-behavior:smooth;scroll-padding-top:80px;-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{margin:0;-webkit-tap-highlight-color:#4d7ce033;background:var(--bg);color:var(--ink);font:16.5px/1.64 Inter,system-ui,sans-serif;overflow-x:clip}
 h1,h2,h3{font-family:"Source Serif 4",Georgia,serif;font-weight:600;line-height:1.1;text-wrap:balance;margin:0 0 .45em;letter-spacing:-.005em}
 h2{font-size:clamp(28px,3.4vw,40px)}h3{font-size:21px;line-height:1.25}
 p{margin:0 0 1em}a{color:inherit}img,svg,video{max-width:100%}img{height:auto}
@@ -28,8 +28,8 @@ p{margin:0 0 1em}a{color:inherit}img,svg,video{max-width:100%}img{height:auto}
 :focus-visible{outline:3px solid var(--blue2);outline-offset:2px}
 
 /* header */
-header{position:sticky;top:0;z-index:30;background:color-mix(in srgb,var(--night) 92%,transparent);backdrop-filter:blur(10px);color:#fff;border-bottom:1px solid #ffffff14}
-.bar{display:flex;align-items:center;gap:16px;padding:10px max(5vw,18px);max-width:1280px;margin:0 auto;flex-wrap:wrap}
+header{position:sticky;top:0;z-index:30;background:color-mix(in srgb,var(--night) 92%,transparent);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);color:#fff;border-bottom:1px solid #ffffff14}
+.bar{display:flex;align-items:center;gap:16px;padding:calc(10px + env(safe-area-inset-top)) max(5vw,18px,env(safe-area-inset-right)) 10px max(5vw,18px,env(safe-area-inset-left));max-width:1280px;margin:0 auto;flex-wrap:wrap}
 .brand{display:flex;align-items:center;gap:10px;text-decoration:none;white-space:nowrap}
 .brand img{width:34px;height:auto}
 .brand b{font:600 21px "Source Serif 4",Georgia,serif;color:var(--silver);letter-spacing:.01em}
@@ -40,7 +40,7 @@ header{position:sticky;top:0;z-index:30;background:color-mix(in srgb,var(--night
 .tabs a{text-decoration:none;font-weight:500;font-size:15px;padding:9px 14px;border-radius:8px;color:#c9d2dc;min-height:44px;display:inline-flex;align-items:center}
 .tabs a:hover{background:#ffffff14;color:#fff}
 .tabs a[aria-current=page]{color:#fff;box-shadow:inset 0 -2px 0 var(--blue2);border-radius:0}
-@media(max-width:760px){.bsub{display:none}.bar{justify-content:center}.tabs{margin:0 auto}.tabs a{padding:8px 10px;font-size:14px}}
+
 
 /* buttons */
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:0 20px;border-radius:10px;font-weight:600;text-decoration:none;font-size:15.5px;white-space:nowrap;border:1.5px solid transparent;cursor:pointer;font-family:inherit}
@@ -195,7 +195,7 @@ details .a p:last-child{margin:0}
 .teaser .kicker{color:#9fbaf3}
 
 /* footer */
-footer{background:var(--night);color:#9aa6b4;font-size:14px;padding:40px max(5vw,18px)}
+footer{background:var(--night);color:#9aa6b4;font-size:14px;padding:40px max(5vw,18px,env(safe-area-inset-right)) calc(40px + env(safe-area-inset-bottom)) max(5vw,18px,env(safe-area-inset-left))}
 footer .wrap{display:flex;flex-wrap:wrap;gap:16px 40px;justify-content:space-between}
 footer a{color:#dfe6ef}
 footer p{margin:0 0 6px;max-width:62ch}
@@ -211,7 +211,7 @@ footer .credit{margin-top:10px}
 .langs a:hover{color:#fff}.langs a[aria-current]{color:#fff;background:#ffffff1a}
 @media(max-width:760px){.langs{border:0;padding:0;margin:0 auto}}
 /* página inicial: só a escolha */
-.gate.solo{min-height:calc(100vh - 64px);display:flex;align-items:center}
+.gate.solo{min-height:calc(100vh - 64px);min-height:calc(100svh - 64px);display:flex;align-items:center}
 .gate.solo .wrap{width:100%}
 /* subnavegação da doença */
 .subnav{background:var(--paper);border-bottom:1px solid var(--line);padding:0 max(5vw,18px);position:sticky;top:64px;z-index:20}
@@ -255,3 +255,41 @@ footer .credit{margin-top:10px}
 .article .alert{margin-top:30px}
 .ref{font-size:14.5px;color:var(--mute);margin-top:22px;overflow-wrap:anywhere}
 .article .crumbs{color:var(--mute)}.article .crumbs a{color:var(--bluetxt)}
+
+/* ===== iPhone / telas de toque ===== */
+/* Safari mais antigo (iOS < 17.5) não entende light-dark(): cores fixas como reserva */
+@supports not (color:light-dark(#000,#fff)){
+:root{--ink:#17202b;--mute:#52606f;--bg:#fff;--paper:#f7f3ec;--card:#fff;--line:#e3ddd2;--bluetxt:#2f5fc4;--warm:#b4532a}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--ink:#e8edf4;--mute:#a4b1c0;--bg:#0d1117;--paper:#141a22;--card:#161d27;--line:#263140;--bluetxt:#8fb0f5;--warm:#f0a27c}}
+.tag{background:#e9effc}.alert{background:#fff3ee;border-color:#f6cdbd}.warn{background:#f3f5f8}
+@media(prefers-color-scheme:dark){.tag{background:#1b2a46}.alert{background:#2a1812;border-color:#55301f}.warn{background:#18202b}}}
+/* margens laterais respeitam o entalhe (iPhone deitado) */
+.band,.hero,.gate{padding-left:max(5vw,18px,env(safe-area-inset-left));padding-right:max(5vw,18px,env(safe-area-inset-right))}
+/* efeitos de passar o mouse só onde há mouse (no toque eles "grudam") */
+@media(hover:none){.door:hover,.entry:hover,.teaser:hover{transform:none}.door:hover img{transform:none}}
+a,button,summary,.chip{touch-action:manipulation}
+.langs a{min-width:36px;justify-content:center}
+@media(pointer:coarse){.langs a{min-height:44px;min-width:44px}}
+.tbl,.scroll{-webkit-overflow-scrolling:touch}
+/* celular: cabeçalho compacto (marca + idiomas numa linha, menu deslizante na outra) e não fixo */
+@media(max-width:760px){
+html{scroll-padding-top:12px}
+header{position:relative}
+.bsub{display:none}
+.bar{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 8px;padding-top:calc(8px + env(safe-area-inset-top));padding-bottom:0}
+.brand{gap:8px}.brand b{font-size:17.5px}.brand img{width:26px}
+.langs{border:0;padding:0;margin:0;justify-self:end;grid-row:1;grid-column:2}
+.langs a{padding:6px 2px;font-size:12.5px;min-width:34px}
+.tabs{grid-column:1/-1;grid-row:2;flex-wrap:nowrap;margin:0 calc(-1 * max(5vw,18px));padding:0 max(5vw,18px);overflow-x:auto;scrollbar-width:none;gap:2px;-webkit-mask-image:linear-gradient(90deg,#000 88%,transparent);mask-image:linear-gradient(90deg,#000 88%,transparent)}
+.tabs::-webkit-scrollbar,.subnav .wrap::-webkit-scrollbar{display:none}
+.tabs a{white-space:nowrap;padding:8px 10px;font-size:15px}
+.tabs a,.subnav a,.subnav b{flex-shrink:0}
+h1,h2{overflow-wrap:break-word;-webkit-hyphens:auto;hyphens:auto}
+.subnav{padding-left:max(5vw,18px,env(safe-area-inset-left));padding-right:max(5vw,18px,env(safe-area-inset-right))}
+.gate.solo{min-height:0}
+.cta .btn{flex:1 1 auto}
+.btn{white-space:normal;text-align:center;padding:10px 18px}
+.lead{font-size:17.5px}
+.hero h1{font-size:clamp(32px,9vw,44px)}
+}
+@media(max-width:360px){.brand{gap:6px}.brand b{font-size:14px}.brand img{width:20px}.langs a{min-width:30px;font-size:12px}}
