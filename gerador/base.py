@@ -14,7 +14,8 @@ def head(title, desc, pre, canon):
 <html lang="pt-BR">
 <head>
 {GA_TAG}<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0c0e12">
 <title>{title}</title>
 <meta name="description" content="{desc}">
 <link rel="canonical" href="https://www.neurosurgery.one/{canon}">
@@ -22,6 +23,7 @@ def head(title, desc, pre, canon):
 <meta property="og:title" content="{title}"><meta property="og:description" content="{desc}">
 <meta property="og:image" content="https://www.neurosurgery.one/img/logo-3d.jpg">
 <link rel="icon" href="{pre}favicon.png">
+<link rel="apple-touch-icon" href="{pre}apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,500;0,8..60,600;1,8..60,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="{pre}estilo.css">
