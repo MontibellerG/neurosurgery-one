@@ -5,7 +5,12 @@ Site: www.neurosurgery.one (Cloudflare Pages, projeto `neurosurgery-one`, public
 ## Passos
 
 1. Data de hoje (fuso America/Sao_Paulo) = `HOJE`, no formato AAAA-MM-DD.
-2. Para cada doença, busque no PubMed um estudo recente (últimos 60 dias, de preferência meta-análise, ensaio randomizado ou série grande) que **ainda não esteja** em `gerador/dados/referencias.json`:
+2. Para cada doença, busque no PubMed um **estudo de boa qualidade** que **ainda não esteja** em `gerador/dados/referencias.json`.
+   A qualidade vem antes da data (orientação do Dr. Montibeller, 30/11/2026): prefira meta-análises, ensaios randomizados, grandes séries e diretrizes.
+   Comece pelos últimos 60 dias; se não houver nada bom, use a literatura anterior, inclusive trabalhos clássicos e de referência, mesmo que mais antigos.
+   Evite relatos de caso, estudos pequenos de um só centro e estudos só de laboratório ou em animais.
+   Em estudos mais antigos, diga no texto o ano da publicação (por exemplo, "um estudo publicado em 2019") e não os apresente como novidade.
+   Arquivos por doença:
    - schwannoma vestibular → arquivo `schwannoma`
    - meningiomas → `meningiomas`
    - neuralgia do trigêmeo → `neuralgia`
