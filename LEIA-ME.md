@@ -26,10 +26,12 @@ Também é possível editar os `.html` direto, mas a próxima regeneração sobr
 ## Vídeos: como publicar
 
 1. **Clipes curtos (até ~20 s, < 10 MB):** coloque o `.mp4` em `site/video/` e use a tag `<video>` como no exemplo do 5-ALA.
-2. **Vídeos longos (aulas, cirurgias completas):** publique no YouTube (pode ser "não listado") ou no Vimeo e cole o código de incorporação no lugar de um bloco `<div class="ph">` em `videos.html`:
+2. **Vídeos longos (aulas, cirurgias completas):** publique no YouTube (pode ser "não listado") ou no Vimeo e acrescente o código de incorporação em `pagina_videos()` no `gerador/build.py`, só quando o vídeo já estiver publicado:
    `<iframe src="https://www.youtube-nocookie.com/embed/ID_DO_VIDEO" title="..." allowfullscreen loading="lazy"></iframe>`
    O YouTube exige "restrição de idade" em alguns vídeos cirúrgicos; o Vimeo não costuma ter esse problema e permite esconder o vídeo fora do site.
 
 ## Publicar no domínio www.neurosurgery.one
 
 Qualquer hospedagem de site estático serve (Netlify, Cloudflare Pages, GitHub Pages ou a mesma hospedagem do meningiomas.com.br): suba o conteúdo da pasta `site/` e aponte o DNS do domínio para ela.
+
+**Regra:** o site mostra só conteúdo pronto. Nada de "em breve", espaço reservado ou vídeo que ainda não existe. O `build.py` falha se encontrar esse tipo de texto.

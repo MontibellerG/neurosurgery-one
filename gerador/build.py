@@ -296,7 +296,7 @@ def pagina_pacientes(lang, todos):
 <section class="hero"><div class="wrap">
  <div><p class="kicker">{t["pac_k"]}</p><h1>{t["pac_h1"]}</h1>
  <p class="lead">{t["pac_lead"]}</p>
- <div class="cta"><a class="btn b" href="#guias">{t["pac_btn1"]}</a><a class="btn g" href="#novidades">{t["sub_news"]}</a><a class="btn g" href="videos.html">{t["pac_btn2"]}</a></div></div>
+ <div class="cta"><a class="btn b" href="#guias">{t["pac_btn1"]}</a><a class="btn g" href="#novidades">{t["sub_news"]}</a></div></div>
  <figure class="photo"><img src="{a}img/porta-pacientes.jpg" width="1200" height="800" alt="" fetchpriority="high"></figure>
 </div></section>
 <section class="band" id="guias"><div class="wrap">
@@ -368,26 +368,34 @@ def pagina_inicio(lang):
 ''' + pg.footer()
 
 def pagina_videos(lang):
+    # Só conteúdo pronto: nada de "em breve" ou vídeo reservado. Para incluir um vídeo novo, acrescente-o aqui quando o arquivo existir.
     pg = Pg(lang, "videos.html"); t = pg.t; a = pg.a
-    ph = lambda txt, h: f'<div class="vid"><div class="ph">{txt}</div><div class="t"><h3>{h}</h3><p>{t["breve"]}</p></div></div>'
     return pg.head(t["vid_title"], t["vid_desc"]) + pg.header("vid") + f'''
 <section class="hero one"><div class="wrap"><div class="read">
  <p class="kicker">{t["tab_vid"]}</p><h1>{t["vid_h1"]}</h1>
  <p class="lead">{t["vid_lead"]}</p>
 </div></div></section>
-<section class="band"><div class="wrap">
- <p class="kicker">{t["vid_k1"]}</p><h2>{t["vid_h1b"]}</h2>
- <div class="vids">{ph(t["vid_ph"], t["vid_a"])}{ph(t["vid_ph"], t["vid_b"])}{ph(t["vid_ph"], t["vid_c"])}</div>
-</div></section>
 <section class="band paper" id="cirurgicos"><div class="wrap">
  <p class="kicker">{t["vid_k2"]}</p><h2>{t["vid_h2"]}</h2>
  <p class="warn">{t["vid_warn"]}</p>
  <div class="vids">
   <div class="vid"><video src="{a}video/5ala-meningioma.mp4" poster="{a}img/5ala-poster.jpg" muted loop playsinline controls preload="none"></video><div class="t"><h3>{t["vid_d"]}</h3><p>{t["vid_dp"]}</p></div></div>
-  {ph(t["vid_ph2"], t["vid_e"])}{ph(t["vid_ph2"], t["vid_f"])}
  </div>
 </div></section>
 ''' + pg.footer()
+
+# Conteúdo "em breve" / reservado nunca vai ao ar: o build falha se aparecer em alguma página.
+PROIBIDO = ["em breve", "coming soon", "próximamente", "demnächst", "entra aqui", "goes here", "aquí irá", "hier kommt",
+            "em construção", "under construction", "en construcción", "in bearbeitung", 'class="ph"']
+def checar_pronto():
+    erros = []
+    for raiz, _, arqs in os.walk(OUT):
+        for n in arqs:
+            if n.endswith(".html"):
+                c = open(os.path.join(raiz, n), encoding="utf-8").read().lower()
+                erros += [f"{os.path.relpath(os.path.join(raiz, n), OUT)}: {x}" for x in PROIBIDO if x in c]
+    if erros:
+        sys.exit("ERRO: conteúdo 'em breve'/reservado no site:\n  " + "\n  ".join(erros))
 
 # ---------------- execução ----------------
 def construir(lang):
@@ -422,3 +430,4 @@ if __name__ == "__main__":
     with open(os.path.join(OUT, "robots.txt"), "w") as f:
         f.write(f"User-agent: *\nAllow: /\nSitemap: {SITE}sitemap.xml\n")
     if FALTANDO: print("Ainda sem tradução (usando português):", ", ".join(sorted(set(FALTANDO))))
+    checar_pronto()

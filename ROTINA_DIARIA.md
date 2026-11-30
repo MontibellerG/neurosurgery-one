@@ -33,3 +33,4 @@ Site: www.neurosurgery.one (Cloudflare Pages, projeto `neurosurgery-one`, public
 - Nunca invente estudo, número ou DOI. Se não houver estudo novo adequado para uma doença, pule essa doença hoje.
 - Não dê conselho médico individual. Termine sempre orientando a conversar com a equipe médica.
 - O nome do autor do site aparece só no rodapé (já está no modelo); não o acrescente aos artigos.
+- Publique só conteúdo pronto: nada de "em breve", espaço reservado ou item anunciado que ainda não existe.
