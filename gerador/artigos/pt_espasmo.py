@@ -112,4 +112,11 @@ dict(id="sono-no-espasmo", data="2026-11-29", tag="Qualidade de vida", doi="10.1
  numeros=[("133","pacientes"),("227","pessoas sem a doença"),("6","tipos de problema de sono avaliados")],
  secoes=[("O que o estudo fez?","Todos responderam a questionários validados sobre sono, ansiedade, depressão e qualidade de vida. O sono ruim esteve ligado à ansiedade, as pernas inquietas a um espasmo mais forte e o risco de apneia ao excesso de peso e à pressão alta."),
          ("O que isso significa para você?","Conte à sua equipe médica se você dorme mal, ronca, acorda cansado ou sente as pernas inquietas à noite. Esses problemas têm tratamento, e cuidar deles faz parte do cuidado com o espasmo.")]),
+dict(id="toxina-ao-longo-de-decadas", data="2026-11-30", tag="Toxina botulínica", doi="10.1016/j.prdoa.2026.100534",
+ titulo="Toxina botulínica por décadas: o tratamento continua sendo usado, e a dose tende a subir com os anos",
+ resumo="Um estudo italiano analisou o tratamento com toxina botulínica de 183 pessoas com blefaroespasmo, síndrome de Meige ou espasmo hemifacial, ao longo de até 40 anos desde o início dos sintomas.",
+ pontos=["A dose média de toxina aumentou ao longo das décadas nos três grupos.","No espasmo hemifacial, a dose ficou estável entre uma aplicação e outra com menos frequência do que no blefaroespasmo.","A toxina continuou sendo usada por muitos anos e foi bem tolerada na prática do dia a dia."],
+ numeros=[("183","pacientes"),("110","com espasmo hemifacial"),("até 40 anos","de história da doença")],
+ secoes=[("O que o estudo fez?","Os pesquisadores revisaram os registros de cada aplicação: dose, pontos de injeção, troca de tipo de toxina e efeitos colaterais. Depois, compararam como a dose evoluiu ao longo dos anos em cada doença. O estudo não mediu a intensidade dos sintomas, por isso não explica por que a dose sobe."),
+         ("O que isso significa para você?","É comum que a dose e os pontos de aplicação sejam ajustados ao longo dos anos. Conte à sua equipe médica quanto tempo dura o efeito de cada aplicação e se houve efeitos colaterais. Como o espasmo hemifacial costuma ser causado por uma artéria encostada no nervo, pergunte também se a descompressão microvascular é uma opção para você.")]),
 ]
