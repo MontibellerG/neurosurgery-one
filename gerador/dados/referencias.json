@@ -922,5 +922,40 @@
   "revista": "Pediatr Neurosurg",
   "ano": "2026",
   "pmid": "43066599"
+ },
+ "10.1002/ohn.70481": {
+  "autor": "Venkatasamy et al.",
+  "titulo": "Are We Overmonitoring Vestibular Schwannomas? Challenging the Necessity of Tracking Them All.",
+  "revista": "Otolaryngol Head Neck Surg",
+  "ano": "2026",
+  "pmid": "42808556"
+ },
+ "10.1016/j.adro.2026.102077": {
+  "autor": "Lutze et al.",
+  "titulo": "Rinse and Repeat? The Role of Reirradiation in Meningiomas - A Systematic Review and Meta-Analysis.",
+  "revista": "Adv Radiat Oncol",
+  "ano": "2027",
+  "pmid": "43107094"
+ },
+ "10.1097/PR9.0000000000001499": {
+  "autor": "Saluja et al.",
+  "titulo": "A meta-analysis of pain intensity changes after placebo interventions in facial pain.",
+  "revista": "Pain Rep",
+  "ano": "2026",
+  "pmid": "42841092"
+ },
+ "10.1016/j.wneu.2025.124144": {
+  "autor": "Liu et al.",
+  "titulo": "Risk Factors for Delayed Facial Palsy Following Microvascular Decompression in Hemifacial Spasm: A Systematic Review and Meta-Analysis.",
+  "revista": "World Neurosurg",
+  "ano": "2025",
+  "pmid": "40480542"
+ },
+ "10.1007/s00381-026-07522-3": {
+  "autor": "Barbotti et al.",
+  "titulo": "Magnetic interference and programmable valves: navigating hidden risks in everyday life and clinical settings.",
+  "revista": "Childs Nerv Syst",
+  "ano": "2026",
+  "pmid": "43052485"
  }
 }

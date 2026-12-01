@@ -119,4 +119,11 @@ dict(id="toxina-ao-longo-de-decadas", data="2026-11-30", tag="Toxina botulínica
  numeros=[("183","pacientes"),("110","com espasmo hemifacial"),("até 40 anos","de história da doença")],
  secoes=[("O que o estudo fez?","Os pesquisadores revisaram os registros de cada aplicação: dose, pontos de injeção, troca de tipo de toxina e efeitos colaterais. Depois, compararam como a dose evoluiu ao longo dos anos em cada doença. O estudo não mediu a intensidade dos sintomas, por isso não explica por que a dose sobe."),
          ("O que isso significa para você?","É comum que a dose e os pontos de aplicação sejam ajustados ao longo dos anos. Conte à sua equipe médica quanto tempo dura o efeito de cada aplicação e se houve efeitos colaterais. Como o espasmo hemifacial costuma ser causado por uma artéria encostada no nervo, pergunte também se a descompressão microvascular é uma opção para você.")]),
+dict(id='paralisia-facial-tardia', data='2026-12-01', tag='Cirurgia', doi='10.1016/j.wneu.2025.124144',
+ titulo='Fraqueza no rosto dias depois da descompressão: quão comum é e quanto dura',
+ resumo='Uma revisão com meta-análise publicada em 2025 reuniu 15 estudos e 5.262 cirurgias de descompressão microvascular para espasmo hemifacial.',
+ pontos=['A paralisia facial tardia apareceu em cerca de 9% das cirurgias.', 'Ela surgiu, em média, cerca de 11 dias depois da operação e durou em média cerca de 85 dias.', 'Foi mais comum quando o nervo facial estava marcado pela artéria, quando havia mais de um vaso comprimindo e quando a doença existia havia mais tempo.'],
+ numeros=[('5.262', 'cirurgias'), ('9%', 'com paralisia facial tardia'), ('~11 dias', 'até o início, em média')],
+ secoes=[('O que é a paralisia facial tardia?', 'É uma fraqueza de um lado do rosto que surge alguns dias depois da cirurgia, e não logo após a operação. Os estudos analisados eram observacionais, e as causas dessa complicação ainda não estão bem esclarecidas.'),
+         ('O que isso significa para você?', 'Se o seu rosto ficar mais fraco nos dias ou semanas depois da cirurgia, avise sua equipe médica. Nos estudos analisados, essa fraqueza durou em média cerca de três meses. Antes da cirurgia, pergunte qual é o seu risco, já que ele parece maior em quem tem o espasmo há mais tempo.')]),
 ]
