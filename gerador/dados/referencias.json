@@ -957,5 +957,40 @@
   "revista": "Childs Nerv Syst",
   "ano": "2026",
   "pmid": "43052485"
+ },
+ "10.1007/s00234-026-04192-5": {
+  "autor": "Alonso-Vera et al.",
+  "titulo": "Postoperative venous sinus stenosis after retrosigmoid craniotomy: systematic review and illustrative case.",
+  "revista": "Neuroradiology",
+  "ano": "2026",
+  "pmid": "42848067"
+ },
+ "10.1016/j.wneu.2026.125015": {
+  "autor": "Hafiz et al.",
+  "titulo": "Comparative Efficacy of Endoscopic Endonasal versus Transcranial Approaches for Treating Olfactory Groove Meningiomas: A Systematic Review and Meta-Analysis.",
+  "revista": "World Neurosurg",
+  "ano": "2026",
+  "pmid": "42061507"
+ },
+ "10.1007/s10143-026-04373-z": {
+  "autor": "Fonseca et al.",
+  "titulo": "Efficacy and safety of microvascular decompression versus gamma knife surgery in patients with trigeminal neuralgia: an updated meta-analysis.",
+  "revista": "Neurosurg Rev",
+  "ano": "2026",
+  "pmid": "42414789"
+ },
+ "10.1007/s00266-025-04913-w": {
+  "autor": "Noor et al.",
+  "titulo": "Botulinum Toxin Injection for Hemifacial Spasm and Benign Essential Blepharospasm: A Systematic Review and Meta-Analysis Comparing Pretarsal and Preseptal Injection Techniques.",
+  "revista": "Aesthetic Plast Surg",
+  "ano": "2025",
+  "pmid": "40442495"
+ },
+ "10.1007/s10072-026-09424-3": {
+  "autor": "Altaha et al.",
+  "titulo": "Cerebrospinal fluid shunting for idiopathic normal pressure hydrocephalus: a comprehensive meta-analysis with trial sequential analysis of randomized controlled trials.",
+  "revista": "Neurol Sci",
+  "ano": "2026",
+  "pmid": "42825924"
  }
 }

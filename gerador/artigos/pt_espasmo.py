@@ -126,4 +126,11 @@ dict(id='paralisia-facial-tardia', data='2026-12-01', tag='Cirurgia', doi='10.10
  numeros=[('5.262', 'cirurgias'), ('9%', 'com paralisia facial tardia'), ('~11 dias', 'até o início, em média')],
  secoes=[('O que é a paralisia facial tardia?', 'É uma fraqueza de um lado do rosto que surge alguns dias depois da cirurgia, e não logo após a operação. Os estudos analisados eram observacionais, e as causas dessa complicação ainda não estão bem esclarecidas.'),
          ('O que isso significa para você?', 'Se o seu rosto ficar mais fraco nos dias ou semanas depois da cirurgia, avise sua equipe médica. Nos estudos analisados, essa fraqueza durou em média cerca de três meses. Antes da cirurgia, pergunte qual é o seu risco, já que ele parece maior em quem tem o espasmo há mais tempo.')]),
+dict(id='toxina-perto-dos-cilios', data='2026-12-02', tag='Toxina botulínica', doi='10.1007/s00266-025-04913-w',
+ titulo='Toxina na pálpebra: aplicar mais perto dos cílios funcionou melhor',
+ resumo='Uma revisão com meta-análise publicada em 2025 comparou dois pontos de aplicação da toxina botulínica na pálpebra, em seis estudos com 384 pessoas com espasmo hemifacial ou blefaroespasmo.',
+ pontos=['A aplicação pré-tarsal (na parte da pálpebra mais próxima dos cílios) reduziu mais os espasmos do que a pré-septal (um pouco mais afastada da borda).', 'No espasmo hemifacial, o efeito máximo durou mais com a técnica pré-tarsal.', 'A pálpebra caída (ptose) foi menos frequente com a técnica pré-tarsal.'],
+ numeros=[('6', 'estudos'), ('384', 'pacientes'), ('2.657', 'aplicações no espasmo hemifacial')],
+ secoes=[('O que o estudo fez?', 'Os pesquisadores compararam as duas técnicas com uma escala que mede a intensidade e a frequência dos espasmos, além dos efeitos colaterais. Lacrimejamento, irritação e dificuldade de fechar o olho foram parecidos nas duas. Os autores pedem mais ensaios clínicos para confirmar os resultados.'),
+         ('O que isso significa para você?', 'Se o efeito da toxina dura pouco ou a pálpebra fica caída, pergunte à sua equipe médica sobre o local exato das aplicações ao redor do olho. A toxina controla os sintomas, mas não trata a causa; pergunte também se a descompressão microvascular é uma opção para você.')]),
 ]
