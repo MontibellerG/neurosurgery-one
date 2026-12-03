@@ -17,6 +17,12 @@ Site: www.neurosurgery.one (Cloudflare Pages, projeto `neurosurgery-one`, public
    - espasmo hemifacial → `espasmo`
    - hidrocefalia / ETV / derivação → `hidrocefalia`
 3. Leia o resumo (abstract) do estudo e escreva um artigo para pacientes, em linguagem simples, sem exagerar os resultados. Use só números que estão no resumo.
+   Linguagem clara não é linguagem infantil (orientação do Dr. Montibeller, 02/12/2026). Use o nome médico correto
+   de acessos, estruturas e complicações (por exemplo "craniotomia retrossigmoide", "trombose de seio venoso",
+   "estenose", "hipertensão intracraniana", "tratamento endovascular") e explique o termo na primeira vez, se preciso.
+   Não troque o termo técnico por perífrases vagas como "cirurgia por trás da orelha" ou "grandes veias do cérebro".
+   O título deve dizer o achado principal com a terminologia correta, como faria um neurocirurgião falando com um paciente bem informado.
+   Seja fiel ao escopo do estudo (por exemplo, se a revisão inclui todas as cirurgias da fossa posterior, não diga que é só sobre schwannoma).
 4. Português: acrescente um `dict(...)` ao final da lista `A` em `gerador/artigos/pt_<arquivo>.py` com
    `id` (slug sem acento, único), `data=HOJE`, `tag`, `doi`, `titulo`, `resumo`, `pontos` (3 itens),
    `numeros` (2 ou 3 pares valor/legenda), `secoes` (2 pares: "O que o estudo fez?" e "O que isso significa para você?").
