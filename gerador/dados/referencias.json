@@ -1027,5 +1027,40 @@
   "revista": "Childs Nerv Syst",
   "ano": "2026",
   "pmid": "42829386"
+ },
+ "10.1007/s10143-026-04183-3": {
+  "autor": "Shahbandi et al.",
+  "titulo": "Salvage stereotactic radiosurgery following primary microsurgical resection for vestibular schwannomas: A systematic review & meta-analysis.",
+  "revista": "Neurosurg Rev",
+  "ano": "2026",
+  "pmid": "41840066"
+ },
+ "10.1016/j.ijrobp.2026.03.036": {
+  "autor": "Singh et al.",
+  "titulo": "Improved Progression-Free Survival Following Dose-Escalated Versus Standard-Dose Postoperative Radiation Therapy for High-Risk Meningiomas: An International Multicenter Individual Patient-Level Meta-Analysis (FIRESTORM).",
+  "revista": "Int J Radiat Oncol Biol Phys",
+  "ano": "2026",
+  "pmid": "41956162"
+ },
+ "10.1007/s00701-026-06925-0": {
+  "autor": "Hajikarimloo et al.",
+  "titulo": "Microvascular decompression for trigeminal neuralgia secondary to vertebrobasilar dolichoectasia: a systematic review and meta-analysis.",
+  "revista": "Acta Neurochir (Wien)",
+  "ano": "2026",
+  "pmid": "42207302"
+ },
+ "10.1007/s10143-025-03562-6": {
+  "autor": "Kesumayadi et al.",
+  "titulo": "Which surgical technique has a superior clinical outcome in microvascular decompression? a systematic review and meta-analysis study of transposition versus interposition for trigeminal neuralgia and hemifacial spasm.",
+  "revista": "Neurosurg Rev",
+  "ano": "2025",
+  "pmid": "40338347"
+ },
+ "10.3389/fneur.2026.1763131": {
+  "autor": "Zhao et al.",
+  "titulo": "Comparative efficacy and safety of surgical interventions for communicating hydrocephalus: a systematic review and network meta-analysis of randomized controlled trials.",
+  "revista": "Front Neurol",
+  "ano": "2026",
+  "pmid": "41821633"
  }
 }
