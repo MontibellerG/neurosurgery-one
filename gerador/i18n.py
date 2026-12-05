@@ -13,11 +13,6 @@ def data_fmt(lang, iso):
     y, m, d = iso.split("-"); m = MESES[lang][int(m)-1]; d = int(d)
     return {"pt": f"{d} {m} {y}", "en": f"{m} {d}, {y}", "es": f"{d} {m} {y}", "de": f"{d}. {m} {y}"}[lang]
 
-def hora_fmt(lang, hhmm):
-    """Hora de publicação (sempre no horário de Brasília, UTC−3)."""
-    return {"pt": f"às {hhmm} (horário de Brasília)", "en": f"at {hhmm} (Brasília time, UTC−3)",
-            "es": f"a las {hhmm} (hora de Brasilia, UTC−3)", "de": f"um {hhmm} Uhr (Brasília-Zeit, UTC−3)"}[lang]
-
 T = {
 "pt": dict(
  tab_home="Início", tab_pac="Pacientes e familiares", tab_pro="Profissionais", tab_vid="Vídeos",

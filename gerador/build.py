@@ -5,7 +5,7 @@ import os, sys, json, html, importlib, datetime
 AQUI = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, AQUI)
 from base import GA_TAG, AUTOR, AUTOR_URL, CRM, ALERT_SVG, ARROW, DOENCAS
-from i18n import LANGS, HTML_LANG, OG_LOCALE, LANG_NAME, T, DOENCAS_T, DOENCA_FRASE_PT, data_fmt, hora_fmt
+from i18n import LANGS, HTML_LANG, OG_LOCALE, LANG_NAME, T, DOENCAS_T, DOENCA_FRASE_PT, data_fmt
 
 OUT = os.path.join(AQUI, "..", "site")
 SITE = "https://www.neurosurgery.one/"
@@ -15,18 +15,9 @@ ARQ = {"schwannoma-vestibular": "schwannoma", "meningiomas": "meningiomas", "neu
        "espasmo-hemifacial": "espasmo", "hidrocefalia": "hidrocefalia"}
 FALTANDO = []
 PAGINAS = []  # para o sitemap: (url, lastmod ou None)
-# Hora de publicação: artigos a partir de 05/12/2026 têm hora="HH:MM" (horário de Brasília) e saem com data e hora
-# completas (ISO 8601 com fuso). Os anteriores não têm hora registrada e ficam só com a data (não inventamos hora).
-# modificado="AAAA-MM-DD HH:MM" marca uma revisão posterior do texto.
-FUSO = "-03:00"  # America/Sao_Paulo (o Brasil não tem horário de verão desde 2019)
-
-def publicado(a):
-    return f'{a["data"]}T{a["hora"]}:00{FUSO}' if a.get("hora") else a["data"]
-
-def modificado(a):
-    m = a.get("modificado")
-    if not m: return publicado(a)
-    return f'{m.replace(" ", "T")}:00{FUSO}' if " " in m else m
+# Datas para o Google: datePublished = data; dateModified = modificado="AAAA-MM-DD" (revisão posterior) ou a própria data.
+def publicado(a): return a["data"]
+def modificado(a): return a.get("modificado") or a["data"]
 
 def modulo(nome, lang):
     """Importa o conteúdo do idioma; se a tradução ainda não existir, usa o português e avisa."""
@@ -46,12 +37,12 @@ def artigos(lang, slug):
             tr = {a["id"]: a for a in importlib.import_module(f"artigos.{lang}_{ARQ[slug]}").A}
         except ModuleNotFoundError:
             FALTANDO.append(f"artigos.{lang}_{ARQ[slug]}"); tr = {}
-        lst = [dict(tr[a["id"]], **{k: a[k] for k in ("data", "hora", "modificado", "doi") if k in a}) for a in pt if a["id"] in tr]
+        lst = [dict(tr[a["id"]], **{k: a[k] for k in ("data", "modificado", "doi") if k in a}) for a in pt if a["id"] in tr]
     lst = [a for a in lst if a["data"] <= HOJE]
     return sorted(lst, key=publicado, reverse=True)
 
 def ultima(arts):
-    """Data (e hora, se houver) da novidade mais recente, para o <lastmod> do sitemap."""
+    """Data da novidade mais recente, para o <lastmod> do sitemap."""
     return max((modificado(a) for a in arts), default=None)
 
 def esc(s): return html.escape(s, quote=True)
@@ -60,6 +51,15 @@ def ref_txt(doi):
     r = REFS.get(doi)
     if not r: return f'<a href="https://doi.org/{doi}" rel="noopener">doi:{doi}</a>'
     return f'{r["autor"]} {r["titulo"]}. <i>{r["revista"]}</i>, {r["ano"]}. <a href="https://doi.org/{doi}" rel="noopener">doi:{doi}</a>'
+
+def citacao(doi):
+    """Estudo citado, para o JSON-LD do artigo (identificado pelo DOI)."""
+    c = {"@type": "ScholarlyArticle", "url": "https://doi.org/" + doi, "identifier": {"@type": "PropertyValue", "propertyID": "DOI", "value": doi}}
+    r = REFS.get(doi)
+    if r:
+        c.update(name=r["titulo"], author=r["autor"], isPartOf={"@type": "Periodical", "name": r["revista"]}, datePublished=str(r["ano"]))
+        if r.get("pmid"): c["sameAs"] = f'https://pubmed.ncbi.nlm.nih.gov/{r["pmid"]}/'
+    return c
 
 # ---------------- moldura comum ----------------
 class Pg:
@@ -71,7 +71,7 @@ class Pg:
     def url(s, lang=None):
         lang = lang or s.lang; path = "" if s.path == "index.html" else s.path
         return SITE + ("" if lang == "pt" else lang + "/") + path
-    def head(s, title, desc, extra="", og_type="website"):
+    def head(s, title, desc, extra="", og_type="website", og_image="img/logo-3d.jpg"):
         alt = "".join(f'<link rel="alternate" hreflang="{HTML_LANG[l]}" href="{s.url(l)}">' for l in LANGS) + f'<link rel="alternate" hreflang="x-default" href="{s.url("pt")}">'
         PAGINAS.append((s.url(), s.lastmod))
         return f'''<!DOCTYPE html>
@@ -89,7 +89,7 @@ class Pg:
 {alt}
 <meta property="og:type" content="{og_type}"><meta property="og:locale" content="{OG_LOCALE[s.lang]}">
 <meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(desc)}">
-<meta property="og:image" content="{SITE}img/logo-3d.jpg">
+<meta property="og:image" content="{SITE}{og_image}">
 <link rel="icon" href="{s.a}favicon.png">
 <link rel="apple-touch-icon" href="{s.a}apple-touch-icon.png">
 <link rel="manifest" href="{s.a}site.webmanifest">
@@ -292,12 +292,12 @@ def pagina_artigo(lang, d, x):
           "image": [SITE + "img/" + d["img"]],
           "author": {"@type": "Person", "name": AUTOR, "url": AUTOR_URL, "jobTitle": t["neurocirurgiao"]},
           "publisher": {"@type": "Organization", "name": "Neurosurgery.one", "url": SITE, "logo": {"@type": "ImageObject", "url": SITE + "img/logo-3d.jpg"}},
-          "about": {"@type": "MedicalCondition", "name": d["nome"]}, "citation": "https://doi.org/" + x["doi"]}
+          "about": {"@type": "MedicalCondition", "name": d["nome"]}, "citation": citacao(x["doi"])}
     og = f'<meta property="article:published_time" content="{pub}"><meta property="article:modified_time" content="{mod}">\n'
-    def dh(iso): return f'<time datetime="{iso}">{data_fmt(lang, iso[:10])}</time>' + (f' {hora_fmt(lang, iso[11:16])}' if "T" in iso else "")
+    def dh(iso): return f'<time datetime="{iso}">{data_fmt(lang, iso)}</time>'
     quando = f'{t["publicado"]} {dh(pub)}'
     if mod != pub: quando += f' · {t["atualizado"]} {dh(mod)}'
-    return pg.head(f'{x["titulo"]} · Neurosurgery.one', x["resumo"], og + f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>\n', "article") + pg.header("pac") + subnav(pg, d, "news") + f'''
+    return pg.head(f'{x["titulo"]} · Neurosurgery.one', x["resumo"], og + f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>\n', "article", "img/" + d["img"]) + pg.header("pac") + subnav(pg, d, "news") + f'''
 <section class="band"><article class="article">
  <p class="crumbs"><a href="novidades.html">{t["voltar_news"]}</a> / {d["nome"]}</p>
  <p class="meta"><span class="tag">{x["tag"]}</span> <span>{quando}</span></p>

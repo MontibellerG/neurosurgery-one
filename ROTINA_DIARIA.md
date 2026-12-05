@@ -5,7 +5,6 @@ Site: www.neurosurgery.one (Cloudflare Pages, projeto `neurosurgery-one`, public
 ## Passos
 
 1. Data de hoje (fuso America/Sao_Paulo) = `HOJE`, no formato AAAA-MM-DD.
-   Hora atual no mesmo fuso = `AGORA`, no formato HH:MM (por exemplo `TZ=America/Sao_Paulo date +%H:%M`, logo antes do commit).
 2. Para cada doença, busque no PubMed um **estudo de boa qualidade** que **ainda não esteja** em `gerador/dados/referencias.json`.
    A qualidade vem antes da data (orientação do Dr. Montibeller, 30/11/2026): prefira meta-análises, ensaios randomizados, grandes séries e diretrizes.
    Comece pelos últimos 60 dias; se não houver nada bom, use a literatura anterior, inclusive trabalhos clássicos e de referência, mesmo que mais antigos.
@@ -27,10 +26,10 @@ Site: www.neurosurgery.one (Cloudflare Pages, projeto `neurosurgery-one`, public
    O título deve dizer o achado principal com a terminologia correta, como faria um neurocirurgião falando com um paciente bem informado.
    Seja fiel ao escopo do estudo (por exemplo, se a revisão inclui todas as cirurgias da fossa posterior, não diga que é só sobre schwannoma).
 4. Português: acrescente um `dict(...)` ao final da lista `A` em `gerador/artigos/pt_<arquivo>.py` com
-   `id` (slug sem acento, único), `data=HOJE`, `hora=AGORA`, `tag`, `doi`, `titulo`, `resumo`, `pontos` (3 itens),
+   `id` (slug sem acento, único), `data=HOJE`, `tag`, `doi`, `titulo`, `resumo`, `pontos` (3 itens),
    `numeros` (2 ou 3 pares valor/legenda), `secoes` (2 pares: "O que o estudo fez?" e "O que isso significa para você?").
    A lista é ordenada por data no build, então a posição não importa.
-5. Traduções com o **mesmo `id`** (sem `data`, `hora` e `doi`; o build copia do português): acrescente ao final da lista `A` em
+5. Traduções com o **mesmo `id`** (sem `data` e sem `doi`): acrescente ao final da lista `A` em
    `gerador/artigos/en_<arquivo>.py`, `es_<arquivo>.py` e `de_<arquivo>.py`.
    Siga o estilo dos artigos já existentes em cada idioma (títulos das seções, uso de vírgula decimal em ES/DE).
 6. Acrescente a referência em `gerador/dados/referencias.json`: chave = DOI, com `autor` ("Sobrenome et al."), `titulo`, `revista` (abreviada), `ano`, `pmid`.
@@ -39,7 +38,6 @@ Site: www.neurosurgery.one (Cloudflare Pages, projeto `neurosurgery-one`, public
 
 ## Regras
 
-- A data e a hora de publicação vão para a página (visível e nos dados estruturados para o Google, com fuso -03:00) e para o `sitemap.xml`. Se revisar um artigo já publicado, acrescente `modificado="AAAA-MM-DD HH:MM"` em vez de mudar `data` ou `hora`.
 - Nunca invente estudo, número ou DOI. Se não houver estudo novo adequado para uma doença, pule essa doença hoje.
 - Não dê conselho médico individual. Termine sempre orientando a conversar com a equipe médica.
 - O nome do autor do site aparece só no rodapé (já está no modelo); não o acrescente aos artigos.
