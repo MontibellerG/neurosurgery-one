@@ -13,6 +13,11 @@ def data_fmt(lang, iso):
     y, m, d = iso.split("-"); m = MESES[lang][int(m)-1]; d = int(d)
     return {"pt": f"{d} {m} {y}", "en": f"{m} {d}, {y}", "es": f"{d} {m} {y}", "de": f"{d}. {m} {y}"}[lang]
 
+def hora_fmt(lang, hhmm):
+    """Hora de publicação (sempre no horário de Brasília, UTC−3)."""
+    return {"pt": f"às {hhmm} (horário de Brasília)", "en": f"at {hhmm} (Brasília time, UTC−3)",
+            "es": f"a las {hhmm} (hora de Brasilia, UTC−3)", "de": f"um {hhmm} Uhr (Brasília-Zeit, UTC−3)"}[lang]
+
 T = {
 "pt": dict(
  tab_home="Início", tab_pac="Pacientes e familiares", tab_pro="Profissionais", tab_vid="Vídeos",
@@ -47,7 +52,7 @@ T = {
  news_k="Novidades da pesquisa", news_h1="{d}: <em>o que há de novo</em>", news_lead="Estudos recentes, escolhidos e explicados em linguagem simples. Um novo artigo por dia.",
  news_todas="Todas", ler="Ler", principais="Principais pontos", em_numeros="Em números", referencia="Referência",
  news_aviso="Os resultados de um estudo nem sempre se aplicam a todos os pacientes. Converse com o seu médico antes de mudar qualquer tratamento.",
- voltar_news="Todas as novidades", publicado="Publicado em",
+ voltar_news="Todas as novidades", publicado="Publicado em", atualizado="Atualizado em",
  pro_title="Profissionais e estudantes · Neurosurgery.one",
  pro_desc="Resumos técnicos para neurocirurgiões, profissionais de saúde e estudantes: classificações, condutas, técnica cirúrgica, vídeos e referências.",
  pro_k="Para médicos, neurocirurgiões, profissionais de saúde e estudantes", pro_h1="Resumos técnicos, <em>da classificação à técnica</em>",
@@ -92,7 +97,7 @@ T = {
  news_k="Research news", news_h1="{d}: <em>what's new</em>", news_lead="Recent studies, selected and explained in plain language. A new article every day.",
  news_todas="All", ler="Read", principais="Key points", em_numeros="In numbers", referencia="Reference",
  news_aviso="The results of a study do not always apply to every patient. Talk to your doctor before changing any treatment.",
- voltar_news="All research news", publicado="Published on",
+ voltar_news="All research news", publicado="Published on", atualizado="Updated on",
  pro_title="Professionals and students · Neurosurgery.one",
  pro_desc="Technical summaries for neurosurgeons, health professionals and students: classifications, management, surgical technique, videos and references.",
  pro_k="For physicians, neurosurgeons, health professionals and students", pro_h1="Technical summaries, <em>from grading to technique</em>",
@@ -137,7 +142,7 @@ T = {
  news_k="Novedades de la investigación", news_h1="{d}: <em>lo nuevo</em>", news_lead="Estudios recientes, seleccionados y explicados en lenguaje sencillo. Un artículo nuevo cada día.",
  news_todas="Todas", ler="Leer", principais="Puntos clave", em_numeros="En números", referencia="Referencia",
  news_aviso="Los resultados de un estudio no siempre se aplican a todos los pacientes. Hable con su médico antes de cambiar cualquier tratamiento.",
- voltar_news="Todas las novedades", publicado="Publicado el",
+ voltar_news="Todas las novedades", publicado="Publicado el", atualizado="Actualizado el",
  pro_title="Profesionales y estudiantes · Neurosurgery.one",
  pro_desc="Resúmenes técnicos para neurocirujanos, profesionales de la salud y estudiantes: clasificaciones, manejo, técnica quirúrgica, vídeos y referencias.",
  pro_k="Para médicos, neurocirujanos, profesionales de la salud y estudiantes", pro_h1="Resúmenes técnicos, <em>de la clasificación a la técnica</em>",
@@ -182,7 +187,7 @@ T = {
  news_k="Neues aus der Forschung", news_h1="{d}: <em>was es Neues gibt</em>", news_lead="Aktuelle Studien, ausgewählt und in einfacher Sprache erklärt. Jeden Tag ein neuer Artikel.",
  news_todas="Alle", ler="Lesen", principais="Das Wichtigste", em_numeros="In Zahlen", referencia="Quelle",
  news_aviso="Die Ergebnisse einer Studie gelten nicht immer für alle Patienten. Sprechen Sie mit Ihrem Arzt, bevor Sie eine Behandlung ändern.",
- voltar_news="Alle Forschungsnachrichten", publicado="Veröffentlicht am",
+ voltar_news="Alle Forschungsnachrichten", publicado="Veröffentlicht am", atualizado="Aktualisiert am",
  pro_title="Fachpersonal und Studierende · Neurosurgery.one",
  pro_desc="Fachzusammenfassungen für Neurochirurgen, Gesundheitsberufe und Studierende: Klassifikationen, Therapie, OP-Technik, Videos und Literatur.",
  pro_k="Für Ärztinnen und Ärzte, Neurochirurgen, Gesundheitsberufe und Studierende", pro_h1="Fachzusammenfassungen, <em>von der Klassifikation bis zur Technik</em>",

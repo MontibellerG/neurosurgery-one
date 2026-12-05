@@ -5,7 +5,7 @@ import os, sys, json, html, importlib, datetime
 AQUI = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, AQUI)
 from base import GA_TAG, AUTOR, AUTOR_URL, CRM, ALERT_SVG, ARROW, DOENCAS
-from i18n import LANGS, HTML_LANG, OG_LOCALE, LANG_NAME, T, DOENCAS_T, DOENCA_FRASE_PT, data_fmt
+from i18n import LANGS, HTML_LANG, OG_LOCALE, LANG_NAME, T, DOENCAS_T, DOENCA_FRASE_PT, data_fmt, hora_fmt
 
 OUT = os.path.join(AQUI, "..", "site")
 SITE = "https://www.neurosurgery.one/"
@@ -14,7 +14,19 @@ REFS = json.load(open(os.path.join(AQUI, "dados", "referencias.json"), encoding=
 ARQ = {"schwannoma-vestibular": "schwannoma", "meningiomas": "meningiomas", "neuralgia-do-trigemeo": "neuralgia",
        "espasmo-hemifacial": "espasmo", "hidrocefalia": "hidrocefalia"}
 FALTANDO = []
-PAGINAS = []  # para o sitemap
+PAGINAS = []  # para o sitemap: (url, lastmod ou None)
+# Hora de publicação: artigos a partir de 05/12/2026 têm hora="HH:MM" (horário de Brasília) e saem com data e hora
+# completas (ISO 8601 com fuso). Os anteriores não têm hora registrada e ficam só com a data (não inventamos hora).
+# modificado="AAAA-MM-DD HH:MM" marca uma revisão posterior do texto.
+FUSO = "-03:00"  # America/Sao_Paulo (o Brasil não tem horário de verão desde 2019)
+
+def publicado(a):
+    return f'{a["data"]}T{a["hora"]}:00{FUSO}' if a.get("hora") else a["data"]
+
+def modificado(a):
+    m = a.get("modificado")
+    if not m: return publicado(a)
+    return f'{m.replace(" ", "T")}:00{FUSO}' if " " in m else m
 
 def modulo(nome, lang):
     """Importa o conteúdo do idioma; se a tradução ainda não existir, usa o português e avisa."""
@@ -26,7 +38,7 @@ def modulo(nome, lang):
 
 def artigos(lang, slug):
     pt = importlib.import_module(f"artigos.pt_{ARQ[slug]}").A
-    datas = {a["id"]: a["data"] for a in pt}
+    datas = {a["id"]: a for a in pt}
     if lang == "pt":
         lst = pt
     else:
@@ -34,9 +46,13 @@ def artigos(lang, slug):
             tr = {a["id"]: a for a in importlib.import_module(f"artigos.{lang}_{ARQ[slug]}").A}
         except ModuleNotFoundError:
             FALTANDO.append(f"artigos.{lang}_{ARQ[slug]}"); tr = {}
-        lst = [dict(tr[a["id"]], data=datas[a["id"]], doi=a["doi"]) for a in pt if a["id"] in tr]
+        lst = [dict(tr[a["id"]], **{k: a[k] for k in ("data", "hora", "modificado", "doi") if k in a}) for a in pt if a["id"] in tr]
     lst = [a for a in lst if a["data"] <= HOJE]
-    return sorted(lst, key=lambda a: a["data"], reverse=True)
+    return sorted(lst, key=publicado, reverse=True)
+
+def ultima(arts):
+    """Data (e hora, se houver) da novidade mais recente, para o <lastmod> do sitemap."""
+    return max((modificado(a) for a in arts), default=None)
 
 def esc(s): return html.escape(s, quote=True)
 
@@ -47,17 +63,17 @@ def ref_txt(doi):
 
 # ---------------- moldura comum ----------------
 class Pg:
-    def __init__(s, lang, path):
-        s.lang, s.path = lang, path
+    def __init__(s, lang, path, lastmod=None):
+        s.lang, s.path, s.lastmod = lang, path, lastmod
         s.r = "../" * path.count("/")                        # raiz do idioma
         s.a = s.r + ("" if lang == "pt" else "../")          # raiz do site (imagens, css)
         s.t = T[lang]
     def url(s, lang=None):
         lang = lang or s.lang; path = "" if s.path == "index.html" else s.path
         return SITE + ("" if lang == "pt" else lang + "/") + path
-    def head(s, title, desc, extra=""):
+    def head(s, title, desc, extra="", og_type="website"):
         alt = "".join(f'<link rel="alternate" hreflang="{HTML_LANG[l]}" href="{s.url(l)}">' for l in LANGS) + f'<link rel="alternate" hreflang="x-default" href="{s.url("pt")}">'
-        PAGINAS.append(s.url())
+        PAGINAS.append((s.url(), s.lastmod))
         return f'''<!DOCTYPE html>
 <html lang="{HTML_LANG[s.lang]}">
 <head>
@@ -71,7 +87,7 @@ class Pg:
 <meta name="description" content="{esc(desc)}">
 <link rel="canonical" href="{s.url()}">
 {alt}
-<meta property="og:type" content="website"><meta property="og:locale" content="{OG_LOCALE[s.lang]}">
+<meta property="og:type" content="{og_type}"><meta property="og:locale" content="{OG_LOCALE[s.lang]}">
 <meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(desc)}">
 <meta property="og:image" content="{SITE}img/logo-3d.jpg">
 <link rel="icon" href="{s.a}favicon.png">
@@ -125,12 +141,12 @@ def subnav(pg, d, cur):
 def card_artigo(pg, d, a, mostrar_doenca=False):
     dn = f'<span class="tag">{d["nome"]}</span> ' if mostrar_doenca else ""
     return (f'<a class="post" href="{pg.r}pacientes/{d["slug"]}/{a["id"]}.html" data-tag="{esc(a["tag"])}">'
-            f'<p class="meta">{dn}<span class="tag">{a["tag"]}</span> <time datetime="{a["data"]}">{data_fmt(pg.lang, a["data"])}</time></p>'
+            f'<p class="meta">{dn}<span class="tag">{a["tag"]}</span> <time datetime="{publicado(a)}">{data_fmt(pg.lang, a["data"])}</time></p>'
             f'<h3>{a["titulo"]}</h3><p>{a["resumo"]}</p><span class="more">{pg.t["ler"]} {ARROW}</span></a>')
 
 # ---------------- páginas ----------------
 def pagina_doenca(lang, d, c, arts, faqs):
-    pg = Pg(lang, f'pacientes/{d["slug"]}.html'); t = pg.t; a = pg.a
+    pg = Pg(lang, f'pacientes/{d["slug"]}.html', ultima(arts)); t = pg.t; a = pg.a
     stats = "".join(f'<div class="stat"><b>{v}</b><span>{l}</span></div>' for v, l in c["stats"])
     sint = "".join(f"<li>{s}</li>" for s in c["sintomas"])
     def card(x):
@@ -250,7 +266,7 @@ chips.forEach(c=>c.addEventListener('click',()=>{chips.forEach(x=>x.setAttribute
 '''
 
 def pagina_news(lang, d, arts):
-    pg = Pg(lang, f'pacientes/{d["slug"]}/novidades.html'); t = pg.t
+    pg = Pg(lang, f'pacientes/{d["slug"]}/novidades.html', ultima(arts)); t = pg.t
     tags = list(dict.fromkeys(x["tag"] for x in arts))
     chips = f'<button class="chip" type="button" aria-pressed="true" data-c="*">{t["news_todas"]}</button>' + "".join(f'<button class="chip" type="button" aria-pressed="false" data-c="{esc(c)}">{c}</button>' for c in tags)
     feed = "".join(card_artigo(pg, d, x) for x in arts)
@@ -266,16 +282,25 @@ def pagina_news(lang, d, arts):
 ''' + pg.footer(NEWS_JS)
 
 def pagina_artigo(lang, d, x):
-    pg = Pg(lang, f'pacientes/{d["slug"]}/{x["id"]}.html'); t = pg.t
+    pub, mod = publicado(x), modificado(x)
+    pg = Pg(lang, f'pacientes/{d["slug"]}/{x["id"]}.html', mod); t = pg.t
     pts = "".join(f"<li>{p}</li>" for p in x["pontos"])
     nums = "".join(f'<div class="stat"><b>{v}</b><span>{l}</span></div>' for v, l in x["numeros"])
     sec = "".join(f'<h2>{h}</h2>' + "".join(f"<p>{p}</p>" for p in txt.split("\n\n")) for h, txt in x["secoes"])
-    ld = {"@context": "https://schema.org", "@type": "MedicalScholarlyArticle", "headline": x["titulo"], "description": x["resumo"], "datePublished": x["data"], "inLanguage": HTML_LANG[lang],
-          "author": {"@type": "Physician", "name": AUTOR, "url": AUTOR_URL}, "about": {"@type": "MedicalCondition", "name": d["nome"]}, "citation": "https://doi.org/" + x["doi"]}
-    return pg.head(f'{x["titulo"]} · Neurosurgery.one', x["resumo"], f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>\n') + pg.header("pac") + subnav(pg, d, "news") + f'''
+    ld = {"@context": "https://schema.org", "@type": "MedicalScholarlyArticle", "headline": x["titulo"], "description": x["resumo"],
+          "datePublished": pub, "dateModified": mod, "inLanguage": HTML_LANG[lang], "mainEntityOfPage": pg.url(),
+          "image": [SITE + "img/" + d["img"]],
+          "author": {"@type": "Person", "name": AUTOR, "url": AUTOR_URL, "jobTitle": t["neurocirurgiao"]},
+          "publisher": {"@type": "Organization", "name": "Neurosurgery.one", "url": SITE, "logo": {"@type": "ImageObject", "url": SITE + "img/logo-3d.jpg"}},
+          "about": {"@type": "MedicalCondition", "name": d["nome"]}, "citation": "https://doi.org/" + x["doi"]}
+    og = f'<meta property="article:published_time" content="{pub}"><meta property="article:modified_time" content="{mod}">\n'
+    def dh(iso): return f'<time datetime="{iso}">{data_fmt(lang, iso[:10])}</time>' + (f' {hora_fmt(lang, iso[11:16])}' if "T" in iso else "")
+    quando = f'{t["publicado"]} {dh(pub)}'
+    if mod != pub: quando += f' · {t["atualizado"]} {dh(mod)}'
+    return pg.head(f'{x["titulo"]} · Neurosurgery.one', x["resumo"], og + f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>\n', "article") + pg.header("pac") + subnav(pg, d, "news") + f'''
 <section class="band"><article class="article">
  <p class="crumbs"><a href="novidades.html">{t["voltar_news"]}</a> / {d["nome"]}</p>
- <p class="meta"><span class="tag">{x["tag"]}</span> <time datetime="{x["data"]}">{data_fmt(lang, x["data"])}</time></p>
+ <p class="meta"><span class="tag">{x["tag"]}</span> <span>{quando}</span></p>
  <h1>{x["titulo"]}</h1>
  <p class="lead">{x["resumo"]}</p>
  <div class="pearl key"><h4>{t["principais"]}</h4><ul>{pts}</ul></div>
@@ -288,9 +313,9 @@ def pagina_artigo(lang, d, x):
 ''' + pg.footer()
 
 def pagina_pacientes(lang, todos):
-    pg = Pg(lang, "pacientes.html"); t = pg.t; a = pg.a
+    pg = Pg(lang, "pacientes.html", max((ultima(v) for v in todos.values() if v), default=None)); t = pg.t; a = pg.a
     cards = "".join(f'<div class="entry"><a href="pacientes/{d["slug"]}.html" tabindex="-1"><img src="{a}img/{d["img"]}" width="1000" height="750" loading="lazy" alt=""></a><div><h3><a href="pacientes/{d["slug"]}.html">{d["nome"]}</a></h3><p>{d["resumo"]}</p><p class="links"><a href="pacientes/{d["slug"]}.html">{t["sub_guia"]}</a><a href="pacientes/{d["slug"]}/perguntas.html">{t["sub_faq"]}</a><a href="pacientes/{d["slug"]}/novidades.html">{t["sub_news"]}</a></p></div></div>' for d in doencas(lang))
-    ult = sorted(((d, x) for d in doencas(lang) for x in todos[d["slug"]][:2]), key=lambda p: p[1]["data"], reverse=True)[:6]
+    ult = sorted(((d, x) for d in doencas(lang) for x in todos[d["slug"]][:2]), key=lambda p: publicado(p[1]), reverse=True)[:6]
     feed = "".join(card_artigo(pg, d, x, True) for d, x in ult)
     return pg.head(t["pac_title"], t["pac_desc"]) + pg.header("pac") + f'''
 <section class="hero"><div class="wrap">
@@ -426,7 +451,7 @@ if __name__ == "__main__":
     for lang in LANGS:
         print(f"{lang}: {construir(lang)} artigos publicados (até {HOJE})")
     with open(os.path.join(OUT, "sitemap.xml"), "w", encoding="utf-8") as f:
-        f.write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(f"<url><loc>{u}</loc></url>\n" for u in PAGINAS) + "</urlset>\n")
+        f.write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(f"<url><loc>{u}</loc>" + (f"<lastmod>{m}</lastmod>" if m else "") + "</url>\n" for u, m in PAGINAS) + "</urlset>\n")
     with open(os.path.join(OUT, "robots.txt"), "w") as f:
         f.write(f"User-agent: *\nAllow: /\nSitemap: {SITE}sitemap.xml\n")
     if FALTANDO: print("Ainda sem tradução (usando português):", ", ".join(sorted(set(FALTANDO))))
