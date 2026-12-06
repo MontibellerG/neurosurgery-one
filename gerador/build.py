@@ -47,17 +47,23 @@ def ultima(arts):
 
 def esc(s): return html.escape(s, quote=True)
 
+def titulo_ref(r):
+    """Título do estudo sem o ponto final que o PubMed já traz (evita "..")."""
+    return r["titulo"].strip().rstrip(".").rstrip()
+
 def ref_txt(doi):
     r = REFS.get(doi)
     if not r: return f'<a href="https://doi.org/{doi}" rel="noopener">doi:{doi}</a>'
-    return f'{r["autor"]} {r["titulo"]}. <i>{r["revista"]}</i>, {r["ano"]}. <a href="https://doi.org/{doi}" rel="noopener">doi:{doi}</a>'
+    t = titulo_ref(r)
+    fim = "" if t.endswith(("?", "!")) else "."
+    return f'{r["autor"]} {t}{fim} <i>{r["revista"]}</i>, {r["ano"]}. <a href="https://doi.org/{doi}" rel="noopener">doi:{doi}</a>'
 
 def citacao(doi):
     """Estudo citado, para o JSON-LD do artigo (identificado pelo DOI)."""
     c = {"@type": "ScholarlyArticle", "url": "https://doi.org/" + doi, "identifier": {"@type": "PropertyValue", "propertyID": "DOI", "value": doi}}
     r = REFS.get(doi)
     if r:
-        c.update(name=r["titulo"], author=r["autor"], isPartOf={"@type": "Periodical", "name": r["revista"]}, datePublished=str(r["ano"]))
+        c.update(name=titulo_ref(r), author=r["autor"], isPartOf={"@type": "Periodical", "name": r["revista"]}, datePublished=str(r["ano"]))
         if r.get("pmid"): c["sameAs"] = f'https://pubmed.ncbi.nlm.nih.gov/{r["pmid"]}/'
     return c
 
