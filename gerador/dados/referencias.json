@@ -1097,5 +1097,40 @@
   "revista": "Lancet",
   "ano": "2019",
   "pmid": "31522843"
+ },
+ "10.1007/s10143-025-03181-1": {
+  "autor": "Ansari et al.",
+  "titulo": "Fully endoscopic microvascular decompression for hemifacial spasm: a systematic review.",
+  "revista": "Neurosurg Rev",
+  "ano": "2025",
+  "pmid": "40050528"
+ },
+ "10.1007/s10143-026-04185-1": {
+  "autor": "Fonseca et al.",
+  "titulo": "From microvascular decompression to radiosurgery: a network meta-analysis of interventions for medication-refractory trigeminal neuralgia.",
+  "revista": "Neurosurg Rev",
+  "ano": "2026",
+  "pmid": "41793527"
+ },
+ "10.1097/MAO.0000000000004904": {
+  "autor": "Zalaquett et al.",
+  "titulo": "Current Evidence on Medical Therapy for Sporadic Vestibular Schwannoma: A Systematic Review and Meta-analysis.",
+  "revista": "Otol Neurotol",
+  "ano": "2026",
+  "pmid": "41952108"
+ },
+ "10.1177/19714009251387296": {
+  "autor": "Barbosa Pereira et al.",
+  "titulo": "Comparative benefits of particle embolization versus liquid agents in preoperative management of meningiomas: A Systematic Review and Meta-analysis.",
+  "revista": "Neuroradiol J",
+  "ano": "2026",
+  "pmid": "42184015"
+ },
+ "10.1016/j.clineuro.2026.109557": {
+  "autor": "Arruda Maciel et al.",
+  "titulo": "Clinical response after cerebrospinal fluid shunting in complex versus pure idiopathic normal pressure hydrocephalus: A systematic review and meta-analysis.",
+  "revista": "Clin Neurol Neurosurg",
+  "ano": "2026",
+  "pmid": "42385569"
  }
 }
