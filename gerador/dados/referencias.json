@@ -1132,5 +1132,40 @@
   "revista": "Clin Neurol Neurosurg",
   "ano": "2026",
   "pmid": "42385569"
+ },
+ "10.1007/s11060-026-05629-w": {
+  "autor": "Haddad et al.",
+  "titulo": "Salvage surgery following primary treatment in recurrent vestibular schwannoma: surgical outcomes and progression-free survival- a meta-analysis.",
+  "revista": "J Neurooncol",
+  "ano": "2026",
+  "pmid": "42215714"
+ },
+ "10.3171/2026.3.JNS252398": {
+  "autor": "Broechner et al.",
+  "titulo": "Increased risk of early recurrence after gross-total resection in males with a WHO grade II meningioma: the impact of sex on recurrence and death in 5441 meningioma patients.",
+  "revista": "J Neurosurg",
+  "ano": "2026",
+  "pmid": "42727103"
+ },
+ "10.3171/2025.6.FOCUS25438": {
+  "autor": "Baig Mirza et al.",
+  "titulo": "Recurrent trigeminal neuralgia following MVD: a meta-analysis of second-line treatment strategies.",
+  "revista": "Neurosurg Focus",
+  "ano": "2025",
+  "pmid": "40889405"
+ },
+ "10.1016/j.wneu.2020.04.001": {
+  "autor": "Holste et al.",
+  "titulo": "Spasm Freedom Following Microvascular Decompression for Hemifacial Spasm: Systematic Review and Meta-Analysis.",
+  "revista": "World Neurosurg",
+  "ano": "2020",
+  "pmid": "32305605"
+ },
+ "10.1007/s10143-026-04625-y": {
+  "autor": "Zacher et al.",
+  "titulo": "Injury- and treatment-related factors associated with shunt-dependent post-traumatic hydrocephalus after traumatic brain injury: A systematic review with quantitative synthesis.",
+  "revista": "Neurosurg Rev",
+  "ano": "2026",
+  "pmid": "43142474"
  }
 }
