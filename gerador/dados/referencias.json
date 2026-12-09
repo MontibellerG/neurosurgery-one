@@ -1202,5 +1202,40 @@
   "revista": "Neurochirurgie",
   "ano": "2026",
   "pmid": "42486335"
+ },
+ "10.1007/s10143-026-04256-3": {
+  "autor": "Deeb et al.",
+  "titulo": "The effect of a learning curve on outcomes of vestibular schwannoma surgery: A systematic review.",
+  "revista": "Neurosurg Rev",
+  "ano": "2026",
+  "pmid": "41951889"
+ },
+ "10.1007/s10143-026-04319-5": {
+  "autor": "Wijaya et al.",
+  "titulo": "Effectiveness and safety of proton therapy in intracranial meningioma treatment: a systematic review and meta-analysis.",
+  "revista": "Neurosurg Rev",
+  "ano": "2026",
+  "pmid": "42104122"
+ },
+ "10.1016/j.wneu.2026.124846": {
+  "autor": "Hajikarimloo et al.",
+  "titulo": "Radiofrequency Versus Percutaneous Balloon Compression for Trigeminal Neuralgia: A Systematic Review and Meta-Analysis.",
+  "revista": "World Neurosurg",
+  "ano": "2026",
+  "pmid": "41655636"
+ },
+ "10.1080/02688697.2022.2049701": {
+  "autor": "Sprenghers et al.",
+  "titulo": "Usefulness of intraoperative monitoring in microvascular decompression for hemifacial spasm: a systematic review and meta-analysis.",
+  "revista": "Br J Neurosurg",
+  "ano": "2022",
+  "pmid": "35313771"
+ },
+ "10.1007/s00415-026-14298-8": {
+  "autor": "Huang et al.",
+  "titulo": "Accuracy of post-tap-test assessments for predicting shunt response in idiopathic normal pressure hydrocephalus: a systematic review and comparative diagnostic test accuracy meta-analysis.",
+  "revista": "J Neurol",
+  "ano": "2026",
+  "pmid": "43142468"
  }
 }
