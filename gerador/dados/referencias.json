@@ -1237,5 +1237,40 @@
   "revista": "J Neurol",
   "ano": "2026",
   "pmid": "43142468"
+ },
+ "10.1097/MAO.0000000000001672": {
+  "autor": "Coughlin et al.",
+  "titulo": "Systematic Review of Hearing Preservation After Radiotherapy for Vestibular Schwannoma",
+  "revista": "Otol Neurotol",
+  "ano": "2018",
+  "pmid": "29342035"
+ },
+ "10.2176/nmc.ra.2019-0213": {
+  "autor": "Nakasu et al.",
+  "titulo": "Natural History of Meningiomas: Review with Meta-analyses",
+  "revista": "Neurol Med Chir (Tokyo)",
+  "ano": "2020",
+  "pmid": "32009127"
+ },
+ "10.1007/s10143-026-04635-w": {
+  "autor": "Thaller et al.",
+  "titulo": "Microvascular decompression versus stereotactic radiosurgery for treatment of idiopathic trigeminal neuralgia: systematic review and meta-analysis",
+  "revista": "Neurosurg Rev",
+  "ano": "2026",
+  "pmid": "43153159"
+ },
+ "10.3171/jns.1995.82.2.0201": {
+  "autor": "Barker et al.",
+  "titulo": "Microvascular decompression for hemifacial spasm",
+  "revista": "J Neurosurg",
+  "ano": "1995",
+  "pmid": "7815147"
+ },
+ "10.1016/j.jpeds.2009.02.048": {
+  "autor": "Kulkarni et al.",
+  "titulo": "Endoscopic third ventriculostomy in the treatment of childhood hydrocephalus",
+  "revista": "J Pediatr",
+  "ano": "2009",
+  "pmid": "19446842"
  }
 }
