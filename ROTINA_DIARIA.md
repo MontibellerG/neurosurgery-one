@@ -25,13 +25,23 @@ Site: www.neurosurgery.one (Cloudflare Pages, projeto `neurosurgery-one`, public
    mas também não empilhe termos técnicos sem explicação.
    O título deve dizer o achado principal com a terminologia correta, como faria um neurocirurgião falando com um paciente bem informado.
    Seja fiel ao escopo do estudo (por exemplo, se a revisão inclui todas as cirurgias da fossa posterior, não diga que é só sobre schwannoma).
+   Tom para o paciente (orientação do Dr. Montibeller, 10/12/2026; regras completas em `PADRAO_COMENTARIOS.md`):
+   comece pelo benefício ou pela resposta do estudo; risco e complicação com o tamanho real, no corpo, e não no título,
+   no resumo ou nos "Principais pontos", a não ser que sejam o assunto do estudo; o texto nunca termina com limitação do estudo;
+   não use "incerto", "incerteza", "não sabemos", "colado" nem travessão (traço longo); explique termos pouco conhecidos
+   como a paciente os conhece (por exemplo "injeção anticoncepcional trimestral (acetato de medroxiprogesterona)").
 4. Português: acrescente um `dict(...)` ao final da lista `A` em `gerador/artigos/pt_<arquivo>.py` com
    `id` (slug sem acento, único), `data=HOJE`, `tag`, `doi`, `titulo`, `resumo`, `pontos` (3 itens),
-   `numeros` (2 ou 3 pares valor/legenda), `secoes` (2 pares: "O que o estudo fez?" e "O que isso significa para você?").
+   `numeros` (2 ou 3 pares valor/legenda), `secoes` (1 a 3 pares com títulos que nascem do assunto do artigo, como
+   "Por que esse tumor afeta a visão?"; não repita títulos genéricos em série; a última seção pode continuar sendo
+   "O que isso significa para você?", que é substituída pelo comentário do Dr. quando ele for aprovado).
    A lista é ordenada por data no build, então a posição não importa.
 5. Traduções com o **mesmo `id`** (sem `data` e sem `doi`): acrescente ao final da lista `A` em
    `gerador/artigos/en_<arquivo>.py`, `es_<arquivo>.py` e `de_<arquivo>.py`.
    Siga o estilo dos artigos já existentes em cada idioma (títulos das seções, uso de vírgula decimal em ES/DE).
+5b. Comentário do Dr.: em `gerador/comentarios/pt.py`, acrescente um rascunho com o mesmo `id`,
+   `status="proposto"`, `texto` (45 a 100 palavras, primeira pessoa) e `perguntas` (1 a 3), seguindo `PADRAO_COMENTARIOS.md`.
+   Nunca marque `status="aprovado"`: só o Dr. aprova. O rascunho não aparece no site. Traduções do comentário só depois da aprovação.
 6. Acrescente a referência em `gerador/dados/referencias.json`: chave = DOI, com `autor` ("Sobrenome et al."), `titulo`, `revista` (abreviada), `ano`, `pmid`.
 7. Rode `python3 gerador/build.py`. Confira que cada idioma mostra 5 artigos a mais que ontem e que não aparece aviso de arquivo faltando.
 8. Commit em `main` com a mensagem `Artigos de HOJE` e push. O Cloudflare publica em cerca de 1 minuto.
@@ -39,6 +49,7 @@ Site: www.neurosurgery.one (Cloudflare Pages, projeto `neurosurgery-one`, public
 ## Regras
 
 - Nunca invente estudo, número ou DOI. Se não houver estudo novo adequado para uma doença, pule essa doença hoje.
-- Não dê conselho médico individual. Termine sempre orientando a conversar com a equipe médica.
-- O nome do autor do site aparece só no rodapé (já está no modelo); não o acrescente aos artigos.
+- Não dê conselho médico individual. O aviso fixo no fim de cada artigo já orienta a conversar com o médico; o texto termina com uma mensagem positiva de tratamento, e não com "Converse com sua equipe médica".
+- O nome do autor aparece no cabeçalho, no rodapé e no título do quadro "Comentário do Dr. Guilherme Ramina Montibeller" (já estão no modelo); não o escreva no texto dos artigos.
 - Publique só conteúdo pronto: nada de "em breve", espaço reservado ou item anunciado que ainda não existe.
+- Nunca invente experiência, caso ou número no comentário do Dr.; casos próprios só os que ele fornecer.

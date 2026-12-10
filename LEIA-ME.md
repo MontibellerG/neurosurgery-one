@@ -35,3 +35,5 @@ Também é possível editar os `.html` direto, mas a próxima regeneração sobr
 Qualquer hospedagem de site estático serve (Netlify, Cloudflare Pages, GitHub Pages ou a mesma hospedagem do meningiomas.com.br): suba o conteúdo da pasta `site/` e aponte o DNS do domínio para ela.
 
 **Regra:** o site mostra só conteúdo pronto. Nada de "em breve", espaço reservado ou vídeo que ainda não existe. O `build.py` falha se encontrar esse tipo de texto.
+
+**Comentários assinados do Dr.:** seguem o `PADRAO_COMENTARIOS.md`. Ficam em `gerador/comentarios/` e só aparecem no site com `status="aprovado"`, depois da revisão do Dr. Guilherme Ramina Montibeller.
