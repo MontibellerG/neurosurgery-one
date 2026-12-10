@@ -679,7 +679,7 @@ C = {
 
 'dispositivo-antissifao-hpn': dict(
  status='proposto', 
- texto='Válvulas com dispositivo antissifão, na hidrocefalia de pressão normal, antissifão tornaram o hematoma subdural cerca de três vezes menos frequente. Esse recurso evita que a válvula drene demais quando a pessoa fica em pé. Escolher o modelo e a regulagem certos para cada paciente deixa o tratamento mais seguro e mantém a melhora da marcha.', 
+ texto='Válvulas com dispositivo antissifão, na hidrocefalia de pressão normal, tornaram o hematoma subdural cerca de três vezes menos frequente. Esse recurso evita que a válvula drene demais quando a pessoa fica em pé. Escolher o modelo e a regulagem certos para cada paciente deixa o tratamento mais seguro e mantém a melhora da marcha.', 
  perguntas=['A minha válvula terá dispositivo antissifão?']),
 
 'tap-test-negativo-nao-exclui': dict(
