@@ -293,3 +293,9 @@ h1,h2{overflow-wrap:break-word;-webkit-hyphens:auto;hyphens:auto}
 .hero h1{font-size:clamp(32px,9vw,44px)}
 }
 @media(max-width:360px){.brand{gap:6px}.brand b{font-size:14px}.brand img{width:20px}.langs a{min-width:30px;font-size:12px}}
+
+/* Quadro "Comentário do Dr." nos artigos (PADRAO_COMENTARIOS.md) */
+.pearl.coment{margin-top:28px;border-left:4px solid var(--blue)}
+.pearl.coment p{margin:0 0 10px}
+.pearl.coment .coment-q{margin:14px 0 4px;font:600 14px Inter,sans-serif;color:var(--bluetxt)}
+.pearl.coment ul{margin:0;padding-left:20px}.pearl.coment li{margin:4px 0}

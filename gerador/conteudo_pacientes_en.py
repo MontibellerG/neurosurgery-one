@@ -31,7 +31,7 @@ P["schwannoma-vestibular"] = dict(
  consulta=["How big is the tumor and does it touch the brainstem?","Is it growing?","Can my hearing be preserved?","What is the risk to the facial nerve with each option?","Can I just be monitored with MRI?","What are the pros and cons of radiosurgery in my case?","How will my balance recover?","Should I be tested for a genetic cause?"],
  faq=[("Is it cancer?","No. Vestibular schwannoma is benign: it does not spread to other parts of the body. The problem is compression of nerves and, when large, of the brainstem."),
       ("Will I lose my hearing?","Hearing may worsen over time, even with stable tumors. With small tumors, some techniques try to preserve it. When hearing is lost, there are hearing aids and implants that help."),
-      ("Can surgery paralyze my face?","The facial nerve is attached to the tumor. With the microscope and continuous monitoring, the vast majority of patients keep a normal or near-normal face, especially with small and medium tumors."),
+      ("Can surgery paralyze my face?","The facial nerve lies right next to the tumor. With the microscope and continuous monitoring, the vast majority of patients keep a normal or near-normal face, especially with small and medium tumors."),
       ("Can I wait?","For small tumors with no growth and few symptoms, monitoring with MRI is a safe and common option.")],
 )
 

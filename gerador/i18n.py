@@ -223,3 +223,12 @@ DOENCAS_T = {
 }
 # Nome da doença em minúsculas, usado nas frases "Perguntas sobre {d}"
 DOENCA_FRASE_PT = ["schwannoma vestibular","meningioma","neuralgia do trigêmeo","espasmo hemifacial","hidrocefalia"]
+
+# Quadro assinado "Comentário do Dr." nos artigos (padrão definido em PADRAO_COMENTARIOS.md).
+for _l, _v in dict(
+    pt=dict(coment_h="Comentário do {a}", coment_q="Perguntas para levar à avaliação"),
+    en=dict(coment_h="Comment by {a}", coment_q="Questions to bring to your appointment"),
+    es=dict(coment_h="Comentario del {a}", coment_q="Preguntas para llevar a la evaluación"),
+    de=dict(coment_h="Kommentar von {a}", coment_q="Fragen für Ihr Arztgespräch"),
+).items():
+    T[_l].update(_v)

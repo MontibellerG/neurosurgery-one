@@ -41,6 +41,21 @@ def artigos(lang, slug):
     lst = [a for a in lst if a["data"] <= HOJE]
     return sorted(lst, key=publicado, reverse=True)
 
+# ---------------- comentário assinado do Dr. (ver PADRAO_COMENTARIOS.md) ----------------
+# gerador/comentarios/pt.py guarda os comentários: status "proposto" (rascunho, não vai ao ar) ou "aprovado"
+# (revisado pelo Dr.). en/es/de.py têm só as traduções, com o mesmo id; saem no ar quando o português está aprovado.
+GENERICAS = {"O que isso significa para você?", "What does this mean for you?", "¿Qué significa para usted?",
+             "¿Qué significa esto para usted?", "Was bedeutet das für Sie?"}
+def comentarios(lang):
+    try:
+        return importlib.import_module(f"comentarios.{lang}").C
+    except ModuleNotFoundError:
+        return {}
+def comentario(lang, aid):
+    pt = comentarios("pt").get(aid)
+    if not pt or pt.get("status") != "aprovado": return None
+    return pt if lang == "pt" else comentarios(lang).get(aid)
+
 def ultima(arts):
     """Data da novidade mais recente, para o <lastmod> do sitemap."""
     return max((modificado(a) for a in arts), default=None)
@@ -292,7 +307,14 @@ def pagina_artigo(lang, d, x):
     pg = Pg(lang, f'pacientes/{d["slug"]}/{x["id"]}.html', mod); t = pg.t
     pts = "".join(f"<li>{p}</li>" for p in x["pontos"])
     nums = "".join(f'<div class="stat"><b>{v}</b><span>{l}</span></div>' for v, l in x["numeros"])
-    sec = "".join(f'<h2>{h}</h2>' + "".join(f"<p>{p}</p>" for p in txt.split("\n\n")) for h, txt in x["secoes"])
+    cm = comentario(lang, x["id"])
+    secoes = [(h, txt) for h, txt in x["secoes"] if not (cm and h in GENERICAS)]
+    sec = "".join(f'<h2>{h}</h2>' + "".join(f"<p>{p}</p>" for p in txt.split("\n\n")) for h, txt in secoes)
+    if cm:
+        qs = "".join(f"<li>{q}</li>" for q in cm.get("perguntas", []))
+        sec += (f'<aside class="pearl coment"><h4>{t["coment_h"].format(a=AUTOR)}</h4>'
+                + "".join(f"<p>{p}</p>" for p in cm["texto"].split("\n\n"))
+                + (f'<p class="coment-q">{t["coment_q"]}</p><ul>{qs}</ul>' if qs else "") + "</aside>")
     ld = {"@context": "https://schema.org", "@type": "MedicalScholarlyArticle", "headline": x["titulo"], "description": x["resumo"],
           "datePublished": pub, "dateModified": mod, "inLanguage": HTML_LANG[lang], "mainEntityOfPage": pg.url(),
           "image": [SITE + "img/" + d["img"]],
@@ -417,7 +439,33 @@ def pagina_videos(lang):
 
 # Conteúdo "em breve" / reservado nunca vai ao ar: o build falha se aparecer em alguma página.
 PROIBIDO = ["em breve", "coming soon", "próximamente", "demnächst", "entra aqui", "goes here", "aquí irá", "hier kommt",
-            "em construção", "under construction", "en construcción", "in bearbeitung", 'class="ph"']
+            "em construção", "under construction", "en construcción", "in bearbeitung", 'class="ph"',
+            "—"]  # travessão (traço longo): proibido em todas as línguas (PADRAO_COMENTARIOS.md, regra 11)
+# Regras do PADRAO_COMENTARIOS.md que dá para conferir automaticamente (vale para rascunhos também).
+COMENT_PROIBIDO = {"pt": ["incert", "não sabemos", "colad", "—"], "en": ["uncertain", "we don't know", "we do not know", "—"],
+                   "es": ["incierto", "incertidumbre", "no sabemos", "pegad", "—"], "de": ["unsicher", "ungewiss", "wissen wir nicht", "—"]}
+COMENT_INICIO = {"pt": "na consulta", "en": "at the appointment", "es": "en la consulta", "de": "in der sprechstunde"}
+def checar_comentarios():
+    erros, inicios = [], {}
+    ids = {a["id"] for d in ARQ.values() for a in importlib.import_module(f"artigos.pt_{d}").A}
+    for lang in LANGS:
+        for aid, c in comentarios(lang).items():
+            txt = c["texto"]; low = txt.lower(); n = len(txt.split())
+            if aid not in ids: erros.append(f"{lang}/{aid}: id não existe nos artigos")
+            if lang == "pt" and c.get("status") not in ("proposto", "aprovado"): erros.append(f"pt/{aid}: status inválido")
+            if not 45 <= n <= 100: erros.append(f"{lang}/{aid}: {n} palavras (use 45 a 100)")
+            if len(txt.split("\n\n")) > 2: erros.append(f"{lang}/{aid}: mais de 2 parágrafos")
+            if len(c.get("perguntas", [])) > 3: erros.append(f"{lang}/{aid}: mais de 3 perguntas")
+            for x in COMENT_PROIBIDO[lang]:
+                for parte in [low] + [q.lower() for q in c.get("perguntas", [])]:
+                    if x in parte: erros.append(f"{lang}/{aid}: contém '{x}'"); break
+            if low.startswith(COMENT_INICIO[lang]): erros.append(f"{lang}/{aid}: começa com '{COMENT_INICIO[lang]}'")
+            ini = " ".join(low.split()[:3])
+            if ini in inicios.get(lang, {}): erros.append(f"{lang}/{aid}: mesmo começo de {inicios[lang][ini]} ('{ini}')")
+            inicios.setdefault(lang, {})[ini] = aid
+    if erros:
+        sys.exit("ERRO: comentário fora do padrão (PADRAO_COMENTARIOS.md):\n  " + "\n  ".join(erros))
+
 def checar_pronto():
     erros = []
     for raiz, _, arqs in os.walk(OUT):
@@ -426,7 +474,7 @@ def checar_pronto():
                 c = open(os.path.join(raiz, n), encoding="utf-8").read().lower()
                 erros += [f"{os.path.relpath(os.path.join(raiz, n), OUT)}: {x}" for x in PROIBIDO if x in c]
     if erros:
-        sys.exit("ERRO: conteúdo 'em breve'/reservado no site:\n  " + "\n  ".join(erros))
+        sys.exit("ERRO: conteúdo 'em breve'/reservado ou travessão no site:\n  " + "\n  ".join(erros))
 
 # ---------------- execução ----------------
 def construir(lang):
@@ -462,3 +510,4 @@ if __name__ == "__main__":
         f.write(f"User-agent: *\nAllow: /\nSitemap: {SITE}sitemap.xml\n")
     if FALTANDO: print("Ainda sem tradução (usando português):", ", ".join(sorted(set(FALTANDO))))
     checar_pronto()
+    checar_comentarios()

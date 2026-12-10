@@ -97,9 +97,9 @@
   "tag": "Recuperação",
   "doi": "10.1007/s00701-026-07094-w",
   "titulo": "Como fica a qualidade de vida nos 3 meses após a cirurgia de meningioma",
-  "resumo": "Estudo alemão acompanhou pacientes antes e depois da cirurgia: algumas atividades pioram no início, mas melhoram até o terceiro mês.",
+  "resumo": "Estudo alemão acompanhou pacientes antes e depois da cirurgia: em 3 meses, marcha e vida social estavam recuperadas, e memória e raciocínio não pioraram.",
   "pontos": [
-   "Logo após a cirurgia, caminhar e cumprir as tarefas do dia a dia ficou um pouco mais difícil.",
+   "Nas primeiras semanas, a volta às caminhadas e às tarefas do dia a dia foi progressiva.",
    "Em 3 meses, esses pontos se recuperaram e a vida social até melhorou.",
    "Os testes de memória e raciocínio não mostraram piora."
   ],
@@ -116,15 +116,15 @@
   "secoes": [
    [
     "Qual era a dúvida?",
-    "A cirurgia costuma controlar bem o meningioma grau 1. Mas como o paciente se sente nas semanas seguintes? Consegue andar, trabalhar, pensar e conviver como antes? Essas são perguntas muito comuns na consulta."
+    "A cirurgia costuma controlar bem o meningioma grau 1. Mas como o paciente se sente nas semanas seguintes? Consegue andar, trabalhar, pensar e conviver como antes? Essas são perguntas muito comuns."
    ],
    [
     "O que o estudo fez?",
-    "Uma equipe de neurocirurgia de Bayreuth, na Alemanha, avaliou cada paciente três vezes com uma bateria de testes: equilíbrio e marcha, memória e atenção, independência nas atividades diárias e questionários de qualidade de vida."
+    "Uma equipe de neurocirurgia de Bayreuth, na Alemanha, avaliou cada paciente três vezes com uma bateria de testes: equilíbrio e marcha, memória e atenção, independência nas atividades diárias e questionários de qualidade de vida. Foi um estudo pequeno, de um único hospital."
    ],
    [
     "O que encontrou?",
-    "Logo depois da cirurgia houve uma queda passageira no desempenho da caminhada e na capacidade de cumprir as tarefas habituais. Até o terceiro mês, a marcha se recuperou, a vida social melhorou e alguns incômodos diminuíram. Os testes de memória e raciocínio ficaram estáveis em todo o período.\n\nO tamanho do tumor, o inchaço ao redor e a localização não explicaram de forma clara as diferenças entre os pacientes."
+    "Logo depois da cirurgia, a volta à caminhada e às tarefas habituais foi progressiva. Até o terceiro mês, a marcha se recuperou, a vida social melhorou e alguns incômodos diminuíram. Os testes de memória e raciocínio ficaram estáveis em todo o período.\n\nO tamanho do tumor, o inchaço ao redor e a localização não explicaram de forma clara as diferenças entre os pacientes."
    ],
    [
     "O que isso significa para você?",
@@ -132,7 +132,8 @@
    ]
   ],
   "ref": "Maier N, Kleemann B, Schneider KI e colaboradores. Beyond survival: early effects of meningioma resection on health-related quality of life and neurofunctional recovery. Acta Neurochirurgica, 2026.",
-  "data": "2026-11-26"
+  "data": "2026-11-26",
+  "modificado": "2026-12-10"
  },
  {
   "id": "inteligencia-artificial-invasao-ossea",
