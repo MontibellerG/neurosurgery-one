@@ -31,7 +31,7 @@ P["schwannoma-vestibular"] = dict(
  consulta=["Qual o tamanho do tumor e ele encosta no tronco cerebral?","Ele está crescendo?","É possível preservar a minha audição?","Qual o risco para o nervo do rosto em cada opção?","Posso só acompanhar com ressonância?","Quais os prós e contras da radiocirurgia no meu caso?","Como será a recuperação do equilíbrio?","Preciso investigar uma causa genética?"],
  faq=[("É câncer?","Não. O schwannoma vestibular é benigno: não se espalha para outras partes do corpo. O problema é a compressão de nervos e, quando grande, do tronco cerebral."),
       ("Vou perder a audição?","A audição pode piorar com o tempo, mesmo em tumores estáveis. Em tumores pequenos, algumas técnicas tentam preservá-la. Quando a audição se perde, existem aparelhos e implantes que ajudam."),
-      ("A cirurgia pode paralisar o rosto?","O nervo facial fica colado ao tumor. Com microscópio e monitorização contínua, a grande maioria dos pacientes mantém um rosto normal ou quase normal, principalmente em tumores pequenos e médios."),
+      ("A cirurgia pode paralisar o rosto?","O nervo facial fica junto ao tumor. Com microscópio e monitorização contínua, a grande maioria dos pacientes mantém um rosto normal ou quase normal, principalmente em tumores pequenos e médios."),
       ("Posso esperar?","Em tumores pequenos, sem crescimento e com poucos sintomas, acompanhar com ressonância é uma opção segura e frequente.")],
 )
 
