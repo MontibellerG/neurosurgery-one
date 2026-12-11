@@ -542,4 +542,25 @@ C = {
  texto='Entre los pacientes con tap test positivo que fueron operados, el 84% mejoró con la derivación, y un test negativo, por sí solo, no excluye ese beneficio. Evalúo el resultado junto con la marcha, la memoria, la resonancia y el estado general. Así, incluso quien tuvo un test negativo puede recibir la indicación adecuada y volver a caminar mejor.', 
  perguntas=['¿Qué otras pruebas pueden ayudar si mi tap test fue negativo?']),
 
+
+'hospitais-com-mais-experiencia': dict(
+ texto='Operar un schwannoma vestibular exige un equipo que haga esta cirugía con regularidad, y este estudio nacional muestra el resultado: menos complicaciones, mejor función facial y alta más temprana. Por eso trabajamos con monitorización del nervio facial durante toda la cirugía y con un equipo acostumbrado a cuidar a estos pacientes después. Con este cuidado, la mayoría vuelve a sus actividades de forma progresiva y segura.', 
+ perguntas=['En mi caso, ¿es mejor observar, hacer radiocirugía u operar?', '¿Cómo se protegerá el nervio facial durante la cirugía?']),
+
+'celular-nao-aumenta-risco': dict(
+ texto='Muchos pacientes me preguntan si el celular causó el meningioma, y este estudio con casi medio millón de personas responde con tranquilidad: no hubo aumento del riesgo. Lo que realmente investigamos son factores conocidos, como la radiación previa en la cabeza y el uso de hormonas, porque algunos se pueden ajustar. Saberlo quita un peso innecesario y deja la atención donde importa: seguir el tumor y tratarlo en el momento justo, con excelentes posibilidades de control.', 
+ perguntas=['¿Hay algún factor en mi historia relacionado con el meningioma?', '¿Debo revisar algún medicamento que tomo?']),
+
+'opcoes-minimamente-invasivas-idosos': dict(
+ texto='Tener 70 años o más, por sí solo, no le quita a nadie la posibilidad de librarse del dolor de la neuralgia del trigémino. A esta edad, elegimos el tratamiento según lo que más pesa en ese momento: si el dolor es insoportable, un procedimiento percutáneo da alivio rápido; si se puede esperar algunas semanas, la radiocirugía ofrece un control más duradero. Y, cuando la salud lo permite, la descompresión microvascular sigue siendo una excelente opción también a esta edad.', 
+ perguntas=['¿Mi salud permite la descompresión microvascular?', '¿Necesito alivio inmediato o puedo esperar el efecto de la radiocirugía?']),
+
+'descompressao-86-estudos-momento-da-cirurgia': dict(
+ texto='Este metaanálisis con 86 estudios muestra lo que ofrece la descompresión microvascular: mejoría en el 96% de los pacientes y recidiva rara. También sugiere que aplazar la cirugía muchos años puede reducir un poco el beneficio. Por eso, cuando la toxina botulínica deja de dar el control deseado, conviene hablar de la cirugía sin demora. Durante la operación buscamos todos los vasos que tocan el nervio facial, con microscopio y, cuando es útil, endoscopio, para tratar la causa de una vez.', 
+ perguntas=['¿La toxina todavía controla bien mi espasmo o es momento de pensar en la cirugía?', '¿La resonancia muestra qué vaso comprime el nervio?']),
+
+'valvula-por-videolaparoscopia-criancas': dict(
+ texto='La parte abdominal de la válvula también importa para que funcione durante muchos años, y este metaanálisis con más de 9.000 niños muestra menos revisiones y menos complicaciones cuando el catéter se coloca por videolaparoscopia. Cuando está indicado, hacemos esta etapa junto con la cirugía pediátrica, viendo exactamente dónde queda el catéter. Es un detalle técnico que ayuda al niño a vivir con la válvula de forma tranquila, creciendo y jugando como los demás.', 
+ perguntas=['¿La videolaparoscopia está indicada para mi hijo?', '¿Qué señales indican que hay que revisar la válvula?']),
+
 }

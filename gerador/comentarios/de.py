@@ -542,4 +542,25 @@ C = {
  texto='Von den Patienten mit positivem Liquorablassversuch, die operiert wurden, besserten sich 84% mit dem Shunt, und ein negativer Test allein schließt diesen Nutzen nicht aus. Ich beurteile das Ergebnis zusammen mit Gang, Gedächtnis, MRT und Allgemeinzustand. So kann auch jemand mit negativem Test die richtige Empfehlung erhalten und wieder besser gehen.', 
  perguntas=['Welche weiteren Tests können helfen, wenn mein Ablassversuch negativ war?']),
 
+
+'hospitais-com-mais-experiencia': dict(
+ texto='Die Operation eines Vestibularisschwannoms braucht ein Team, das diesen Eingriff regelmäßig durchführt, und diese landesweite Studie zeigt das Ergebnis: weniger Komplikationen, besser erhaltene Gesichtsfunktion und frühere Entlassung. Deshalb arbeiten wir während der gesamten Operation mit Monitoring des Gesichtsnervs und mit einem Team, das diese Patienten auch danach erfahren betreut. So kehren die meisten schrittweise und sicher zu ihren Aktivitäten zurück.', 
+ perguntas=['Ist in meinem Fall Beobachten, Radiochirurgie oder eine Operation besser?', 'Wie wird der Gesichtsnerv während der Operation geschützt?']),
+
+'celular-nao-aumenta-risco': dict(
+ texto='Viele Patienten fragen mich, ob das Handy ihr Meningeom verursacht hat, und diese Studie mit fast einer halben Million Menschen gibt eine beruhigende Antwort: Das Risiko war nicht erhöht. Was wir wirklich prüfen, sind bekannte Faktoren wie eine frühere Bestrahlung des Kopfes und die Einnahme von Hormonen, denn manche davon lassen sich anpassen. Das nimmt eine unnötige Last und lenkt den Blick auf das Wesentliche: den Tumor zu verfolgen und ihn zum richtigen Zeitpunkt zu behandeln, mit sehr guten Aussichten auf Kontrolle.', 
+ perguntas=['Gibt es in meiner Vorgeschichte etwas, das mit dem Meningeom zusammenhängt?', 'Sollte eines meiner Medikamente überprüft werden?']),
+
+'opcoes-minimamente-invasivas-idosos': dict(
+ texto='Ein Alter von 70 Jahren oder mehr nimmt allein niemandem die Chance, von den Schmerzen der Trigeminusneuralgie frei zu werden. In diesem Alter wählen wir die Behandlung danach, was im Moment am meisten zählt: Ist der Schmerz unerträglich, bringt ein perkutaner Eingriff rasche Linderung; kann man einige Wochen warten, bietet die Radiochirurgie eine länger anhaltende Kontrolle. Und wenn die Gesundheit es erlaubt, bleibt die mikrovaskuläre Dekompression auch in diesem Alter eine sehr gute Option.', 
+ perguntas=['Erlaubt meine Gesundheit eine mikrovaskuläre Dekompression?', 'Brauche ich sofortige Linderung, oder kann ich auf die Wirkung der Radiochirurgie warten?']),
+
+'descompressao-86-estudos-momento-da-cirurgia': dict(
+ texto='Diese Metaanalyse mit 86 Studien zeigt, was die mikrovaskuläre Dekompression bietet: Besserung bei 96 % der Patienten und seltene Rückfälle. Sie deutet außerdem an, dass ein Aufschieben der Operation über viele Jahre den Nutzen etwas verringern kann. Wenn Botulinumtoxin nicht mehr die gewünschte Kontrolle bringt, lohnt es sich daher, ohne Verzögerung über die Operation zu sprechen. Während des Eingriffs suchen wir alle Gefäße, die den Gesichtsnerv berühren, mit dem Mikroskop und, wenn hilfreich, dem Endoskop, um die Ursache auf einmal zu behandeln.', 
+ perguntas=['Kontrolliert das Toxin meinen Spasmus noch gut, oder ist es Zeit, an eine Operation zu denken?', 'Zeigt das MRT, welches Gefäß den Nerv drückt?']),
+
+'valvula-por-videolaparoscopia-criancas': dict(
+ texto='Auch der Bauchteil des Shunts ist wichtig, damit er viele Jahre funktioniert, und diese Metaanalyse mit mehr als 9.000 Kindern zeigt weniger Revisionen und weniger Komplikationen, wenn der Katheter laparoskopisch platziert wird. Wenn es angezeigt ist, führen wir diesen Schritt gemeinsam mit der Kinderchirurgie durch und sehen genau, wo der Katheter liegt. Es ist ein technisches Detail, das dem Kind hilft, ruhig mit dem Shunt zu leben, zu wachsen und zu spielen wie andere Kinder.', 
+ perguntas=['Ist die Laparoskopie für mein Kind angezeigt?', 'Welche Zeichen bedeuten, dass der Shunt überprüft werden muss?']),
+
 }
