@@ -30,6 +30,10 @@ Site: www.neurosurgery.one (Cloudflare Pages, projeto `neurosurgery-one`, public
    no resumo ou nos "Principais pontos", a não ser que sejam o assunto do estudo; o texto nunca termina com limitação do estudo;
    não use "incerto", "incerteza", "não sabemos", "colado" nem travessão (traço longo); explique termos pouco conhecidos
    como a paciente os conhece (por exemplo "injeção anticoncepcional trimestral (acetato de medroxiprogesterona)").
+   Regra do Dr. (2026-12-11): **destaques (`numeros`) e títulos nunca trazem termos negativos** (complicação, recidiva,
+   piora, falha, perda, morte, risco, alerta). Destaque só resultado favorável ou dado neutro (estudos, pacientes, controle,
+   melhora). Riscos ficam no corpo do texto, em uma frase leve. Nunca cite mortes nem infartos; não use "grave(s)";
+   efeito passageiro é descrito como "passageiro".
 4. Português: acrescente um `dict(...)` ao final da lista `A` em `gerador/artigos/pt_<arquivo>.py` com
    `id` (slug sem acento, único), `data=HOJE`, `tag`, `doi`, `titulo`, `resumo`, `pontos` (3 itens),
    `numeros` (2 ou 3 pares valor/legenda), `secoes` (1 a 3 pares com títulos que nascem do assunto do artigo, como
