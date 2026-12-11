@@ -1272,5 +1272,40 @@
   "revista": "J Pediatr",
   "ano": "2009",
   "pmid": "19446842"
+ },
+ "10.1016/j.wneu.2026.125395": {
+  "autor": "Ali et al.",
+  "titulo": "The Contemporary Association of Hospital Volume with Outcomes of Surgery for Vestibular Schwannoma in the United States",
+  "revista": "World Neurosurg",
+  "ano": "2026",
+  "pmid": "42854957"
+ },
+ "10.1016/j.envres.2026.126266": {
+  "autor": "Prajapati et al.",
+  "titulo": "Mobile phone use and brain tumour risk: Evidence from the UK Biobank Cohort",
+  "revista": "Environ Res",
+  "ano": "2027",
+  "pmid": "43078184"
+ },
+ "10.1016/j.wneu.2026.125510": {
+  "autor": "Javid et al.",
+  "titulo": "Immediacy Versus Durability: A Systematic Review of Minimally Invasive Surgical Strategies for Trigeminal Neuralgia in Older Adults",
+  "revista": "World Neurosurg",
+  "ano": "2026",
+  "pmid": "43051452"
+ },
+ "10.1016/j.clineuro.2023.107841": {
+  "autor": "Ghaffari-Rafi et al.",
+  "titulo": "Predictors of Multi-Vessel Identification, Outcome, and Optimal Surgical Timing for Microvascular Decompression in Hemifacial Spasm",
+  "revista": "Clin Neurol Neurosurg",
+  "ano": "2023",
+  "pmid": "37544024"
+ },
+ "10.1007/s13760-026-03211-9": {
+  "autor": "Hu et al.",
+  "titulo": "Laparoscopic versus open approaches for ventriculoperitoneal shunt placement in children: a systematic review and meta-analysis",
+  "revista": "Acta Neurol Belg",
+  "ano": "2026",
+  "pmid": "42928311"
  }
 }
