@@ -542,4 +542,25 @@ C = {
  texto='Among patients with a positive tap test who had surgery, 84% improved with the shunt, and a negative test alone does not rule out this benefit. I assess the result together with walking, memory, the MRI and the general condition. This way, even someone with a negative test can receive the right recommendation and walk better again.', 
  perguntas=['Which other tests can help if my tap test was negative?']),
 
+
+'hospitais-com-mais-experiencia': dict(
+ texto='Operating on a vestibular schwannoma requires a team that performs this surgery regularly, and this national study shows the result: fewer complications, better facial function and earlier discharge. That is why we use facial nerve monitoring throughout the operation and work with a team used to caring for these patients afterwards. With this care, most return to their activities gradually and safely.', 
+ perguntas=['In my case, is it better to observe, have radiosurgery or have surgery?', 'How will the facial nerve be protected during the operation?']),
+
+'celular-nao-aumenta-risco': dict(
+ texto='Many patients ask me whether their mobile phone caused the meningioma, and this study of almost half a million people gives a reassuring answer: there was no increase in risk. What we really look into are known factors, such as previous radiation to the head and hormone use, because some of them can be adjusted. Knowing this removes an unnecessary burden and keeps the focus where it matters: following the tumor and treating it at the right time, with excellent chances of control.', 
+ perguntas=['Is there anything in my history related to the meningioma?', 'Should any medication I take be reviewed?']),
+
+'opcoes-minimamente-invasivas-idosos': dict(
+ texto="Being 70 or older does not, on its own, take away anyone's chance of becoming free of trigeminal neuralgia pain. At this age, we choose the treatment by what matters most at that moment: if the pain is unbearable, a percutaneous procedure brings quick relief; if it is possible to wait a few weeks, radiosurgery offers more lasting control. And when health allows, microvascular decompression remains an excellent option at this age too.", 
+ perguntas=['Does my health allow microvascular decompression?', 'Do I need immediate relief, or can I wait for radiosurgery to take effect?']),
+
+'descompressao-86-estudos-momento-da-cirurgia': dict(
+ texto='This meta-analysis of 86 studies shows what microvascular decompression offers: improvement in 96% of patients and rare recurrence. It also suggests that delaying surgery for many years may slightly reduce the benefit. So when botulinum toxin no longer gives the control you want, it is worth discussing surgery without delay. During the operation, we look for every vessel touching the facial nerve, with the microscope and, when useful, the endoscope, to treat the cause at once.', 
+ perguntas=['Does the toxin still control my spasm well, or is it time to consider surgery?', 'Does the MRI show which vessel is compressing the nerve?']),
+
+'valvula-por-videolaparoscopia-criancas': dict(
+ texto='The abdominal part of the shunt also matters for it to work for many years, and this meta-analysis of more than 9,000 children shows fewer revisions and fewer complications when the catheter is placed by laparoscopy. When indicated, we do this step together with the pediatric surgery team, seeing exactly where the catheter lies. It is a technical detail that helps the child live calmly with the shunt, growing and playing like other children.', 
+ perguntas=['Is laparoscopy indicated for my child?', 'Which signs mean the shunt needs to be checked?']),
+
 }
