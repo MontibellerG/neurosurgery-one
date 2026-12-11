@@ -403,7 +403,7 @@ C = {
  perguntas=['Should I use lubricating eye drops between injections?']),
 
 'sono-no-espasmo': dict(
- texto='Insomnia, restless legs and sleep apnea were more common in people with hemifacial spasm and worsened quality of life. That is why I ask each patient how they sleep and, when needed, we request a sleep assessment. These problems can be treated, and addressing them along with the spasm makes patients feel much better.', 
+ texto='Insomnia, restless legs and sleep apnea were more common in people with hemifacial spasm. That is why I ask each patient how they sleep and, when needed, we request a sleep assessment. These problems can be treated, and addressing them along with the spasm makes patients feel much better.', 
  perguntas=['Do I need a sleep assessment?']),
 
 'toxina-ao-longo-de-decadas': dict(

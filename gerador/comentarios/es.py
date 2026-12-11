@@ -403,7 +403,7 @@ C = {
  perguntas=['¿Debo usar colirio lubricante entre las aplicaciones?']),
 
 'sono-no-espasmo': dict(
- texto='El insomnio, las piernas inquietas y la apnea del sueño fueron más frecuentes en quienes tienen espasmo hemifacial y empeoraron la calidad de vida. Por eso pregunto a cada paciente cómo duerme y, cuando hace falta, solicitamos una evaluación del sueño. Estos problemas tienen tratamiento, y cuidarlos junto con el espasmo hace que el paciente se sienta mucho mejor.', 
+ texto='El insomnio, las piernas inquietas y la apnea del sueño fueron más frecuentes en quienes tienen espasmo hemifacial. Por eso pregunto a cada paciente cómo duerme y, cuando hace falta, solicitamos una evaluación del sueño. Estos problemas tienen tratamiento, y cuidarlos junto con el espasmo hace que el paciente se sienta mucho mejor.', 
  perguntas=['¿Necesito una evaluación del sueño?']),
 
 'toxina-ao-longo-de-decadas': dict(

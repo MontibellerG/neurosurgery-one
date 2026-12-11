@@ -403,7 +403,7 @@ C = {
  perguntas=['Sollte ich zwischen den Injektionen befeuchtende Augentropfen verwenden?']),
 
 'sono-no-espasmo': dict(
- texto='Schlaflosigkeit, unruhige Beine und Schlafapnoe waren bei Menschen mit Spasmus hemifacialis häufiger und minderten die Lebensqualität. Deshalb frage ich jeden Patienten, wie er schläft, und veranlasse bei Bedarf eine Schlafuntersuchung. Diese Probleme sind behandelbar, und wer sie zusammen mit dem Spasmus angeht, fühlt sich deutlich besser.', 
+ texto='Schlaflosigkeit, unruhige Beine und Schlafapnoe waren bei Menschen mit Spasmus hemifacialis häufiger. Deshalb frage ich jeden Patienten, wie er nachts schläft, und veranlasse bei Bedarf eine gezielte Schlafuntersuchung. Diese Probleme sind behandelbar, und wer sie zusammen mit dem Spasmus angeht, fühlt sich deutlich besser.', 
  perguntas=['Brauche ich eine Schlafuntersuchung?']),
 
 'toxina-ao-longo-de-decadas': dict(

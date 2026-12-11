@@ -514,7 +514,7 @@ C = {
 
 'sono-no-espasmo': dict(
  status='proposto', 
- texto='Insônia, pernas inquietas e apneia do sono foram mais comuns em quem tem espasmo hemifacial e pioraram a qualidade de vida. Por isso pergunto como cada paciente dorme e, quando necessário, pedimos avaliação do sono. Esses problemas têm tratamento, e cuidar deles junto com o espasmo faz o paciente se sentir bem melhor.', 
+ texto='Insônia, pernas inquietas e apneia do sono foram mais comuns em quem tem espasmo hemifacial. Por isso pergunto como cada paciente dorme e, quando necessário, pedimos avaliação do sono. Esses problemas têm tratamento, e cuidar deles junto com o espasmo faz o paciente se sentir bem melhor.', 
  perguntas=['Preciso de uma avaliação do sono?']),
 
 'toxina-ao-longo-de-decadas': dict(
