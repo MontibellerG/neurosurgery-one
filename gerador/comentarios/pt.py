@@ -726,11 +726,6 @@ C = {
  texto='A dor da neuralgia do trigêmeo costuma ser confundida com dor de dente, porque o mesmo nervo leva a sensibilidade dos dentes. Choques curtos, que vêm ao mastigar, falar ou tocar o rosto, com dentes normais nos exames, merecem uma avaliação neurológica antes de qualquer extração. Com o diagnóstico certo e uma ressonância dirigida ao nervo, o tratamento adequado costuma trazer alívio importante, e muitas pessoas voltam a comer e falar sem medo da dor.', 
  perguntas=['A minha dor tem as características da neuralgia do trigêmeo?', 'A ressonância mostra algum vaso junto ao nervo?']),
 
-'agulha-mais-fina-toxina': dict(
- status='proposto', 
- texto='Uma agulha mais fina pode tornar a toxina botulínica bem mais confortável, e este estudo duplo-cego mostrou menos dor e menos manchas roxas, com o mesmo efeito sobre o espasmo. Como a aplicação se repete a cada poucos meses, esse conforto faz diferença. Quando a toxina já não traz o controle desejado, a descompressão microvascular trata a causa e pode deixar o rosto livre dos espasmos de forma duradoura.', 
- perguntas=['Que agulha é usada nas minhas aplicações?', 'A toxina ainda controla bem o meu espasmo?']),
-
 'valvula-guiada-por-ultrassom': dict(
  status='proposto', 
  texto='Posicionar bem a ponta do cateter dentro do ventrículo é um dos cuidados que mais ajudam a válvula a funcionar por muitos anos. Este estudo com sorteio mostrou que o ultrassom durante a cirurgia guia o cateter com a mesma precisão da neuronavegação e encurta a operação. Escolhemos o método de navegação conforme o tamanho dos ventrículos e a anatomia de cada paciente, buscando uma válvula que funcione bem desde o primeiro dia.', 
