@@ -563,4 +563,8 @@ C = {
  texto='La parte abdominal de la válvula también importa para que funcione durante muchos años, y este metaanálisis con más de 9.000 niños muestra menos revisiones y menos complicaciones cuando el catéter se coloca por videolaparoscopia. Cuando está indicado, hacemos esta etapa junto con la cirugía pediátrica, viendo exactamente dónde queda el catéter. Es un detalle técnico que ayuda al niño a vivir con la válvula de forma tranquila, creciendo y jugando como los demás.', 
  perguntas=['¿La videolaparoscopia está indicada para mi hijo?', '¿Qué señales indican que hay que revisar la válvula?']),
 
+'valvula-guiada-por-ultrassom': dict(
+ texto='Colocar bien la punta del catéter dentro del ventrículo es uno de los cuidados que más ayudan a que la válvula funcione durante muchos años. Este estudio aleatorizado mostró que la ecografía durante la cirugía guía el catéter con la misma precisión que la neuronavegación y acorta la operación. Elegimos el método de navegación según el tamaño de los ventrículos y la anatomía de cada paciente, buscando una válvula que funcione bien desde el primer día.', 
+ perguntas=['¿Cómo se guiará el catéter en mi cirugía?', '¿Qué válvula está indicada en mi caso?']),
+
 }

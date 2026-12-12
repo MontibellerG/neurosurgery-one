@@ -563,4 +563,8 @@ C = {
  texto='Auch der Bauchteil des Shunts ist wichtig, damit er viele Jahre funktioniert, und diese Metaanalyse mit mehr als 9.000 Kindern zeigt weniger Revisionen und weniger Komplikationen, wenn der Katheter laparoskopisch platziert wird. Wenn es angezeigt ist, führen wir diesen Schritt gemeinsam mit der Kinderchirurgie durch und sehen genau, wo der Katheter liegt. Es ist ein technisches Detail, das dem Kind hilft, ruhig mit dem Shunt zu leben, zu wachsen und zu spielen wie andere Kinder.', 
  perguntas=['Ist die Laparoskopie für mein Kind angezeigt?', 'Welche Zeichen bedeuten, dass der Shunt überprüft werden muss?']),
 
+'valvula-guiada-por-ultrassom': dict(
+ texto='Die Spitze des Katheters gut im Ventrikel zu platzieren, gehört zu den Maßnahmen, die am meisten dazu beitragen, dass ein Shunt viele Jahre funktioniert. Diese randomisierte Studie zeigte, dass Ultraschall während der Operation den Katheter ebenso genau führt wie die Neuronavigation und die Operation verkürzt. Wir wählen das Navigationsverfahren nach der Größe der Ventrikel und der Anatomie jedes Patienten, mit dem Ziel eines Shunts, der vom ersten Tag an gut funktioniert.', 
+ perguntas=['Wie wird der Katheter bei meiner Operation geführt?', 'Welcher Shunt ist in meinem Fall angezeigt?']),
+
 }

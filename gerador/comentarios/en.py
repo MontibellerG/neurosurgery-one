@@ -563,4 +563,8 @@ C = {
  texto='The abdominal part of the shunt also matters for it to work for many years, and this meta-analysis of more than 9,000 children shows fewer revisions and fewer complications when the catheter is placed by laparoscopy. When indicated, we do this step together with the pediatric surgery team, seeing exactly where the catheter lies. It is a technical detail that helps the child live calmly with the shunt, growing and playing like other children.', 
  perguntas=['Is laparoscopy indicated for my child?', 'Which signs mean the shunt needs to be checked?']),
 
+'valvula-guiada-por-ultrassom': dict(
+ texto="Placing the catheter tip well inside the ventricle is one of the measures that most helps a shunt work for many years. This randomised study showed that ultrasound during surgery guides the catheter as accurately as neuronavigation and shortens the operation. We choose the navigation method according to the size of the ventricles and each patient's anatomy, aiming for a shunt that works well from day one.", 
+ perguntas=['How will the catheter be guided in my surgery?', 'Which shunt is indicated in my case?']),
+
 }

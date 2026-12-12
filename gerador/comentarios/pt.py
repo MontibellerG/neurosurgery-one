@@ -727,7 +727,7 @@ C = {
  perguntas=['A minha dor tem as características da neuralgia do trigêmeo?', 'A ressonância mostra algum vaso junto ao nervo?']),
 
 'valvula-guiada-por-ultrassom': dict(
- status='proposto', 
+ status='aprovado', 
  texto='Posicionar bem a ponta do cateter dentro do ventrículo é um dos cuidados que mais ajudam a válvula a funcionar por muitos anos. Este estudo com sorteio mostrou que o ultrassom durante a cirurgia guia o cateter com a mesma precisão da neuronavegação e encurta a operação. Escolhemos o método de navegação conforme o tamanho dos ventrículos e a anatomia de cada paciente, buscando uma válvula que funcione bem desde o primeiro dia.', 
  perguntas=['Como o cateter será guiado na minha cirurgia?', 'Que válvula é indicada no meu caso?']),
 
