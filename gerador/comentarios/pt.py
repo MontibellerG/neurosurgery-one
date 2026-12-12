@@ -711,4 +711,29 @@ C = {
  texto='A parte abdominal da válvula também importa para que ela funcione por muitos anos, e esta meta-análise com mais de 9 mil crianças mostra menos revisões e menos complicações quando o cateter é posicionado por videolaparoscopia. Quando indicado, fazemos essa etapa junto com a cirurgia pediátrica, vendo exatamente onde o cateter fica. É um detalhe técnico que ajuda a criança a viver com a válvula de forma tranquila, crescendo e brincando como as outras.', 
  perguntas=['A videolaparoscopia é indicada para o meu filho?', 'Quais sinais indicam que a válvula precisa ser revista?']),
 
+'schwannoma-cistico-funcao-facial': dict(
+ status='proposto', 
+ texto='Tumores com cistos costumam ser maiores e mais aderidos ao nervo facial, e este estudo com 788 pacientes traz uma boa notícia: em pacientes comparáveis, o rosto e a audição ficaram tão preservados quanto nos tumores sólidos. Durante a cirurgia, a prioridade é a função do nervo facial. Quando um pequeno resto de cápsula fica junto ao nervo, ele pode ser acompanhado com ressonância ou tratado com radiocirurgia, com ótimo controle a longo prazo.', 
+ perguntas=['O meu tumor tem componente cístico?', 'Se ficar um pequeno resto, como ele será acompanhado?']),
+
+'meningioma-5-ala-fluorescencia': dict(
+ status='proposto', 
+ texto='A fluorescência com 5-ALA faz o meningioma brilhar sob a luz azul do microscópio, e esta revisão mostra que isso acontece em 95% dos casos, sem efeitos atribuídos à substância. Esse brilho ajuda a encontrar pequenos restos de tumor na dura-máter, que poderiam passar despercebidos. Uso esse recurso quando ele pode tornar a remoção mais completa, sempre com o objetivo de um controle duradouro do tumor.', 
+ perguntas=['A fluorescência com 5-ALA é útil no meu caso?', 'Qual grau de remoção é possível pela localização do meu tumor?']),
+
+'dor-de-dente-ou-neuralgia': dict(
+ status='proposto', 
+ texto='A dor da neuralgia do trigêmeo costuma ser confundida com dor de dente, porque o mesmo nervo leva a sensibilidade dos dentes. Choques curtos, que vêm ao mastigar, falar ou tocar o rosto, com dentes normais nos exames, merecem uma avaliação neurológica antes de qualquer extração. Com o diagnóstico certo e uma ressonância dirigida ao nervo, o tratamento adequado costuma trazer alívio importante, e muitas pessoas voltam a comer e falar sem medo da dor.', 
+ perguntas=['A minha dor tem as características da neuralgia do trigêmeo?', 'A ressonância mostra algum vaso junto ao nervo?']),
+
+'agulha-mais-fina-toxina': dict(
+ status='proposto', 
+ texto='Uma agulha mais fina pode tornar a toxina botulínica bem mais confortável, e este estudo duplo-cego mostrou menos dor e menos manchas roxas, com o mesmo efeito sobre o espasmo. Como a aplicação se repete a cada poucos meses, esse conforto faz diferença. Quando a toxina já não traz o controle desejado, a descompressão microvascular trata a causa e pode deixar o rosto livre dos espasmos de forma duradoura.', 
+ perguntas=['Que agulha é usada nas minhas aplicações?', 'A toxina ainda controla bem o meu espasmo?']),
+
+'valvula-guiada-por-ultrassom': dict(
+ status='proposto', 
+ texto='Posicionar bem a ponta do cateter dentro do ventrículo é um dos cuidados que mais ajudam a válvula a funcionar por muitos anos. Este estudo com sorteio mostrou que o ultrassom durante a cirurgia guia o cateter com a mesma precisão da neuronavegação e encurta a operação. Escolhemos o método de navegação conforme o tamanho dos ventrículos e a anatomia de cada paciente, buscando uma válvula que funcione bem desde o primeiro dia.', 
+ perguntas=['Como o cateter será guiado na minha cirurgia?', 'Que válvula é indicada no meu caso?']),
+
 }

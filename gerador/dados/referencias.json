@@ -1307,5 +1307,40 @@
   "revista": "Acta Neurol Belg",
   "ano": "2026",
   "pmid": "42928311"
+ },
+ "10.1002/cns.71303": {
+  "autor": "Geng et al.",
+  "titulo": "Cystic Versus Solid Vestibular Schwannomas: Surgical Outcomes and Functional Results in a Large Single-Center Cohort",
+  "revista": "CNS Neurosci Ther",
+  "ano": "2026",
+  "pmid": "43096708"
+ },
+ "10.1007/s10143-025-03699-4": {
+  "autor": "Palavani et al.",
+  "titulo": "Efficacy and safety of 5-aminolevulinic acid in meningioma resection: a systematic review and meta-analysis",
+  "revista": "Neurosurg Rev",
+  "ano": "2025",
+  "pmid": "40619556"
+ },
+ "10.1111/joor.70378": {
+  "autor": "Chouksey et al.",
+  "titulo": "Dental Extractions Prior to Correct Diagnosis in Patients With Trigeminal Neuralgia and Related Orofacial Pain Conditions: A Systematic Review",
+  "revista": "J Oral Rehabil",
+  "ano": "2026",
+  "pmid": "43026728"
+ },
+ "10.1016/j.parkreldis.2023.105950": {
+  "autor": "Maytharakcheep et al.",
+  "titulo": "Does needle size matter? Effects of micro-hypodermic needle injections of botulinum toxin type A in patients with hemifacial spasm",
+  "revista": "Parkinsonism Relat Disord",
+  "ano": "2024",
+  "pmid": "38081119"
+ },
+ "10.1186/s12987-026-00833-2": {
+  "autor": "Leu et al.",
+  "titulo": "Ultrasound-guided versus stereotactically navigated ventriculoperitoneal shunt placement: a randomized clinical trial",
+  "revista": "Fluids Barriers CNS",
+  "ano": "2026",
+  "pmid": "42363276"
  }
 }
