@@ -571,4 +571,8 @@ C = {
  texto='Ich schätze diese Leitlinie, weil sie Ordnung in einen Weg bringt, der Patienten oft verwirrend erscheint. Zuerst die MRT mit hochauflösenden Sequenzen, die den Nerv und die umgebenden Gefäße zeigt. Dann die richtigen Medikamente in der richtigen Dosis. Wenn sie den Schmerz nicht kontrollieren oder Nebenwirkungen verursachen, wird die Operation zur Option, und bei der klassischen Trigeminusneuralgie behandelt die mikrovaskuläre Dekompression die Ursache. Niemand muss mit Schmerzattacken leben, ohne all diese Möglichkeiten zu kennen.', 
  perguntas=['Wurde meine MRT mit Sequenzen durchgeführt, die auf den Trigeminusnerv ausgerichtet sind?', 'Ist meine Neuralgie klassisch, idiopathisch oder sekundär?']),
 
+'meningioma-5-ala-fluorescencia': dict(
+ texto='Die Fluoreszenz mit 5-ALA lässt das Meningeom unter dem blauen Licht des Mikroskops leuchten, und diese Übersicht zeigt, dass dies in 95 % der Fälle gelingt, ohne Wirkungen, die der Substanz zugeschrieben wurden. Dieses Leuchten hilft, kleine Tumorreste an der Dura mater zu finden, die sonst übersehen werden könnten. Ich setze dieses Verfahren in praktisch allen Fällen ein, immer mit dem Ziel einer dauerhaften Kontrolle des Tumors.', 
+ perguntas=['Ist die 5-ALA-Fluoreszenz in meinem Fall sinnvoll?', 'Welcher Grad der Entfernung ist bei der Lage meines Tumors möglich?']),
+
 }

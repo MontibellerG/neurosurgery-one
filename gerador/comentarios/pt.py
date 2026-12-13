@@ -717,8 +717,8 @@ C = {
  perguntas=['O meu tumor tem componente cístico?', 'Se ficar um pequeno resto, como ele será acompanhado?']),
 
 'meningioma-5-ala-fluorescencia': dict(
- status='proposto', 
- texto='A fluorescência com 5-ALA faz o meningioma brilhar sob a luz azul do microscópio, e esta revisão mostra que isso acontece em 95% dos casos, sem efeitos atribuídos à substância. Esse brilho ajuda a encontrar pequenos restos de tumor na dura-máter, que poderiam passar despercebidos. Uso esse recurso quando ele pode tornar a remoção mais completa, sempre com o objetivo de um controle duradouro do tumor.', 
+ status='aprovado', 
+ texto='A fluorescência com 5-ALA faz o meningioma brilhar sob a luz azul do microscópio, e esta revisão mostra que isso acontece em 95% dos casos, sem efeitos atribuídos à substância. Esse brilho ajuda a encontrar pequenos restos de tumor na dura-máter, que poderiam passar despercebidos. Uso esse recurso em praticamente todos os casos, sempre com o objetivo de um controle duradouro do tumor.', 
  perguntas=['A fluorescência com 5-ALA é útil no meu caso?', 'Qual grau de remoção é possível pela localização do meu tumor?']),
 
 'dor-de-dente-ou-neuralgia': dict(

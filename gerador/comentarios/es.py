@@ -571,4 +571,8 @@ C = {
  texto='Me gusta esta guía porque pone orden en un camino que a menudo parece confuso para el paciente. Primero, la resonancia con secuencias de alta resolución, que muestra el nervio y los vasos que lo rodean. Después, los medicamentos adecuados, en la dosis adecuada. Cuando no controlan el dolor o producen efectos secundarios, la cirugía pasa a ser una opción, y en la neuralgia clásica la descompresión microvascular trata la causa. Nadie necesita convivir con crisis de dolor sin conocer todas estas posibilidades.', 
  perguntas=['¿Mi resonancia se hizo con secuencias dirigidas al nervio trigémino?', '¿Mi neuralgia es clásica, idiopática o secundaria?']),
 
+'meningioma-5-ala-fluorescencia': dict(
+ texto='La fluorescencia con 5-ALA hace brillar el meningioma bajo la luz azul del microscopio, y esta revisión muestra que ocurre en el 95% de los casos, sin efectos atribuidos a la sustancia. Ese brillo ayuda a encontrar pequeños restos de tumor en la duramadre que podrían pasar desapercibidos. Uso este recurso en prácticamente todos los casos, siempre con el objetivo de un control duradero del tumor.', 
+ perguntas=['¿Es útil la fluorescencia con 5-ALA en mi caso?', '¿Qué grado de extirpación es posible por la localización de mi tumor?']),
+
 }

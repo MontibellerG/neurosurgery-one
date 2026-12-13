@@ -571,4 +571,8 @@ C = {
  texto='I like this guideline because it brings order to a path that often seems confusing to patients. First, an MRI with high-resolution sequences, which shows the nerve and the vessels around it. Then, the right medicines at the right dose. When they do not control the pain or cause side effects, surgery becomes an option, and in classical trigeminal neuralgia microvascular decompression treats the cause. No one needs to live with attacks of pain without knowing all these possibilities.', 
  perguntas=['Was my MRI done with sequences aimed at the trigeminal nerve?', 'Is my neuralgia classical, idiopathic or secondary?']),
 
+'meningioma-5-ala-fluorescencia': dict(
+ texto="Fluorescence with 5-ALA makes a meningioma glow under the microscope's blue light, and this review shows that it happens in 95% of cases, with no effects attributed to the substance. This glow helps find small tumour remnants in the dura mater that could otherwise go unnoticed. I use this tool in practically every case, always aiming for lasting control of the tumour.", 
+ perguntas=['Is 5-ALA fluorescence useful in my case?', 'What degree of removal is possible given where my tumour is?']),
+
 }
