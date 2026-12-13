@@ -731,4 +731,9 @@ C = {
  texto='Posicionar bem a ponta do cateter dentro do ventrículo é um dos cuidados que mais ajudam a válvula a funcionar por muitos anos. Este estudo com sorteio mostrou que o ultrassom durante a cirurgia guia o cateter com a mesma precisão da neuronavegação e encurta a operação. Escolhemos o método de navegação conforme o tamanho dos ventrículos e a anatomia de cada paciente, buscando uma válvula que funcione bem desde o primeiro dia.', 
  perguntas=['Como o cateter será guiado na minha cirurgia?', 'Que válvula é indicada no meu caso?']),
 
+'diretriz-europeia-ean': dict(
+ status='proposto', 
+ texto='Gosto desta diretriz porque ela coloca ordem em um caminho que muitas vezes parece confuso para o paciente. Primeiro, a ressonância com sequências de alta resolução, que mostra o nervo e os vasos ao redor. Depois, os remédios certos, na dose certa. Quando eles não controlam a dor ou trazem efeitos colaterais, a cirurgia entra como opção, e na neuralgia clássica a descompressão microvascular trata a causa. Ninguém precisa conviver com crises de dor sem conhecer todas essas possibilidades.', 
+ perguntas=['A minha ressonância foi feita com sequências dirigidas ao nervo trigêmeo?', 'A minha neuralgia é clássica, idiopática ou secundária?']),
+
 }
