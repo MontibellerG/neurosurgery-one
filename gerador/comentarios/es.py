@@ -580,7 +580,7 @@ C = {
  perguntas=['¿Mi tumor tiene un componente quístico?', 'Si queda un pequeño resto, ¿cómo se vigilará?']),
 
 'dor-de-dente-ou-neuralgia': dict(
- texto='El dolor de la neuralgia del trigémino suele confundirse con dolor de muelas, porque el mismo nervio lleva la sensibilidad de los dientes. Las descargas cortas que aparecen al masticar, hablar o tocarse la cara, con dientes normales en los exámenes, merecen una evaluación neurológica antes de cualquier extracción. Con el diagnóstico correcto y una resonancia dirigida al nervio, el tratamiento adecuado suele traer un alivio importante, y muchas personas vuelven a comer y hablar sin miedo al dolor.', 
+ texto='Confundir la neuralgia del trigémino con un dolor de muelas es frecuente, porque el mismo nervio lleva la sensibilidad de los dientes. Las descargas cortas que aparecen al masticar, hablar o tocarse la cara, con dientes normales en los exámenes, merecen una evaluación neurológica antes de cualquier extracción. Con el diagnóstico correcto y una resonancia dirigida al nervio, el tratamiento adecuado suele traer un alivio importante, y muchas personas vuelven a comer y hablar sin miedo al dolor.', 
  perguntas=['¿Mi dolor tiene las características de la neuralgia del trigémino?', '¿La resonancia muestra algún vaso junto al nervio?']),
 
 }
