@@ -2,6 +2,8 @@
 
 **Regra do Dr. Montibeller (13/12/2026):** publique **no máximo 1 artigo por dia, somando todas as doenças**, e só quando houver um estudo realmente relevante (meta-análise, ensaio randomizado, grande série, diretriz ou trabalho clássico). Se hoje não houver estudo assim, **não publique nada** e encerre a rotina sem commit. Vale mais um artigo forte por semana do que cinco fracos por dia. Reavaliação em março de 2027, junto com os artigos do gmontibeller.com.
 
+**Esta regra vale mais que o texto antigo da tarefa agendada**, que ainda fala em "um artigo novo por doença (5 doenças)": publique 1 artigo no máximo, e no resumo final diga qual foi a doença escolhida.
+
 Site: www.neurosurgery.one (Cloudflare Pages, projeto `neurosurgery-one`, publica sozinho a cada push em `main`, pasta `site/`).
 
 ## Passos
