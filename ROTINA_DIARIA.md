@@ -1,11 +1,13 @@
-# Rotina diária: 1 artigo novo por doença
+# Rotina diária: no máximo 1 artigo novo por dia
+
+**Regra do Dr. Montibeller (13/12/2026):** publique **no máximo 1 artigo por dia, somando todas as doenças**, e só quando houver um estudo realmente relevante (meta-análise, ensaio randomizado, grande série, diretriz ou trabalho clássico). Se hoje não houver estudo assim, **não publique nada** e encerre a rotina sem commit. Vale mais um artigo forte por semana do que cinco fracos por dia. Reavaliação em março de 2027, junto com os artigos do gmontibeller.com.
 
 Site: www.neurosurgery.one (Cloudflare Pages, projeto `neurosurgery-one`, publica sozinho a cada push em `main`, pasta `site/`).
 
 ## Passos
 
 1. Data de hoje (fuso America/Sao_Paulo) = `HOJE`, no formato AAAA-MM-DD.
-2. Para cada doença, busque no PubMed um **estudo de boa qualidade** que **ainda não esteja** em `gerador/dados/referencias.json`.
+2. Procure no PubMed, entre as 5 doenças abaixo, **o melhor estudo do dia** que **ainda não esteja** em `gerador/dados/referencias.json`. Escolha **um só** (alterne as doenças ao longo dos dias, sem forçar: a relevância vem primeiro). Se nenhum for realmente relevante, pare aqui sem publicar.
    A qualidade vem antes da data (orientação do Dr. Montibeller, 30/11/2026): prefira meta-análises, ensaios randomizados, grandes séries e diretrizes.
    Comece pelos últimos 60 dias; se não houver nada bom, use a literatura anterior, inclusive trabalhos clássicos e de referência, mesmo que mais antigos.
    Evite relatos de caso, estudos pequenos de um só centro e estudos só de laboratório ou em animais.
@@ -47,13 +49,14 @@ Site: www.neurosurgery.one (Cloudflare Pages, projeto `neurosurgery-one`, public
    `status="proposto"`, `texto` (45 a 100 palavras, primeira pessoa) e `perguntas` (1 a 3), seguindo `PADRAO_COMENTARIOS.md`.
    Nunca marque `status="aprovado"`: só o Dr. aprova. O rascunho não aparece no site. Traduções do comentário só depois da aprovação.
 6. Acrescente a referência em `gerador/dados/referencias.json`: chave = DOI, com `autor` ("Sobrenome et al."), `titulo`, `revista` (abreviada), `ano`, `pmid`.
-7. Rode `python3 gerador/build.py`. Confira que cada idioma mostra 5 artigos a mais que ontem e que não aparece aviso de arquivo faltando.
-8. Commit em `main` com a mensagem `Artigos de HOJE` e push. O Cloudflare publica em cerca de 1 minuto.
+7. Rode `python3 gerador/build.py`. Confira que cada idioma mostra no máximo 1 artigo a mais que ontem e que não aparece aviso de arquivo faltando.
+8. Commit em `main` com a mensagem `Artigo de HOJE` e push. O Cloudflare publica em cerca de 1 minuto.
 
 ## Regras
 
-- Nunca invente estudo, número ou DOI. Se não houver estudo novo adequado para uma doença, pule essa doença hoje.
+- Nunca invente estudo, número ou DOI. Se não houver estudo relevante hoje, não publique nada (no máximo 1 artigo por dia).
 - Não dê conselho médico individual. O aviso fixo no fim de cada artigo já orienta a conversar com o médico; o texto termina com uma mensagem positiva de tratamento, e não com "Converse com sua equipe médica".
 - O nome do autor aparece no cabeçalho, no rodapé e no título do quadro "Comentário do Dr. Guilherme Ramina Montibeller" (já estão no modelo); não o escreva no texto dos artigos.
+- Os artigos em EN, ES e DE já mostram, no modelo, um quadro com link para a segunda opinião do gmontibeller.com no mesmo idioma; não o repita no texto.
 - Publique só conteúdo pronto: nada de "em breve", espaço reservado ou item anunciado que ainda não existe.
 - Nunca invente experiência, caso ou número no comentário do Dr.; casos próprios só os que ele fornecer.

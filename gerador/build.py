@@ -308,6 +308,7 @@ def pagina_artigo(lang, d, x):
     pts = "".join(f"<li>{p}</li>" for p in x["pontos"])
     nums = "".join(f'<div class="stat"><b>{v}</b><span>{l}</span></div>' for v, l in x["numeros"])
     cm = comentario(lang, x["id"])
+    so = f'<div class="pearl so" style="margin-top:22px"><h4>{t["so_h"]}</h4><p>{t["so_p"]}</p><p style="margin-top:12px"><a class="btn b" href="{t["so_url"]}">{t["so_btn"]}</a></p></div>' if "so_url" in t else ""
     secoes = [(h, txt) for h, txt in x["secoes"] if not (cm and h in GENERICAS)]
     sec = "".join(f'<h2>{h}</h2>' + "".join(f"<p>{p}</p>" for p in txt.split("\n\n")) for h, txt in secoes)
     if cm:
@@ -334,7 +335,7 @@ def pagina_artigo(lang, d, x):
  <div class="pearl key"><h4>{t["principais"]}</h4><ul>{pts}</ul></div>
  <p class="kicker" style="margin-top:28px">{t["em_numeros"]}</p><div class="stats three">{nums}</div>
  {sec}
- <div class="alert" role="note">{ALERT_SVG}<p>{t["news_aviso"]}</p></div>
+ <div class="alert" role="note">{ALERT_SVG}<p>{t["news_aviso"]}</p></div>{so}
  <p class="ref"><b>{t["referencia"]}:</b> {ref_txt(x["doi"])}</p>
  <p class="cta"><a class="btn o" href="novidades.html">{t["voltar_news"]}</a><a class="btn o" href="../{d["slug"]}.html">{t["sub_guia"]}: {d["nome"]}</a></p>
 </article></section>
