@@ -575,4 +575,12 @@ C = {
  texto='Die Fluoreszenz mit 5-ALA lässt das Meningeom unter dem blauen Licht des Mikroskops leuchten, und diese Übersicht zeigt, dass dies in 95 % der Fälle gelingt, ohne Wirkungen, die der Substanz zugeschrieben wurden. Dieses Leuchten hilft, kleine Tumorreste an der Dura mater zu finden, die sonst übersehen werden könnten. Ich setze dieses Verfahren in praktisch allen Fällen ein, immer mit dem Ziel einer dauerhaften Kontrolle des Tumors.', 
  perguntas=['Ist die 5-ALA-Fluoreszenz in meinem Fall sinnvoll?', 'Welcher Grad der Entfernung ist bei der Lage meines Tumors möglich?']),
 
+'schwannoma-cistico-funcao-facial': dict(
+ texto='Tumoren mit Zysten sind oft größer und haften fester am Gesichtsnerv, und diese Studie mit 788 Patienten bringt eine gute Nachricht: Bei vergleichbaren Patienten blieben Gesicht und Gehör ebenso gut erhalten wie bei soliden Tumoren. Während der Operation hat die Funktion des Gesichtsnervs Vorrang. Bleibt ein kleiner Kapselrest am Nerv, kann er mit MRT kontrolliert oder radiochirurgisch behandelt werden, mit ausgezeichneter Kontrolle auf lange Sicht.', 
+ perguntas=['Hat mein Tumor einen zystischen Anteil?', 'Wie wird ein kleiner Rest kontrolliert, falls einer bleibt?']),
+
+'dor-de-dente-ou-neuralgia': dict(
+ texto='Der Schmerz der Trigeminusneuralgie wird oft mit Zahnschmerz verwechselt, weil derselbe Nerv die Empfindung der Zähne leitet. Kurze Stromstöße beim Kauen, Sprechen oder bei Berührung des Gesichts, bei Zähnen ohne auffälligen Befund, verdienen eine neurologische Abklärung vor jeder Extraktion. Mit der richtigen Diagnose und einer gezielten MRT des Nervs bringt die passende Behandlung meist deutliche Linderung, und viele Menschen können wieder ohne Angst vor dem Schmerz essen und sprechen.', 
+ perguntas=['Hat mein Schmerz die Merkmale einer Trigeminusneuralgie?', 'Zeigt die MRT ein Gefäß am Nerv?']),
+
 }

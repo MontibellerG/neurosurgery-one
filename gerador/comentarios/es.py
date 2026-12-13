@@ -575,4 +575,12 @@ C = {
  texto='La fluorescencia con 5-ALA hace brillar el meningioma bajo la luz azul del microscopio, y esta revisión muestra que ocurre en el 95% de los casos, sin efectos atribuidos a la sustancia. Ese brillo ayuda a encontrar pequeños restos de tumor en la duramadre que podrían pasar desapercibidos. Uso este recurso en prácticamente todos los casos, siempre con el objetivo de un control duradero del tumor.', 
  perguntas=['¿Es útil la fluorescencia con 5-ALA en mi caso?', '¿Qué grado de extirpación es posible por la localización de mi tumor?']),
 
+'schwannoma-cistico-funcao-facial': dict(
+ texto='Los tumores con quistes suelen ser más grandes y estar más adheridos al nervio facial, y este estudio con 788 pacientes trae una buena noticia: en pacientes comparables, la cara y la audición se conservaron tan bien como en los tumores sólidos. Durante la cirugía, la prioridad es la función del nervio facial. Cuando queda un pequeño resto de cápsula junto al nervio, puede vigilarse con resonancia o tratarse con radiocirugía, con un excelente control a largo plazo.', 
+ perguntas=['¿Mi tumor tiene un componente quístico?', 'Si queda un pequeño resto, ¿cómo se vigilará?']),
+
+'dor-de-dente-ou-neuralgia': dict(
+ texto='El dolor de la neuralgia del trigémino suele confundirse con dolor de muelas, porque el mismo nervio lleva la sensibilidad de los dientes. Las descargas cortas que aparecen al masticar, hablar o tocarse la cara, con dientes normales en los exámenes, merecen una evaluación neurológica antes de cualquier extracción. Con el diagnóstico correcto y una resonancia dirigida al nervio, el tratamiento adecuado suele traer un alivio importante, y muchas personas vuelven a comer y hablar sin miedo al dolor.', 
+ perguntas=['¿Mi dolor tiene las características de la neuralgia del trigémino?', '¿La resonancia muestra algún vaso junto al nervio?']),
+
 }

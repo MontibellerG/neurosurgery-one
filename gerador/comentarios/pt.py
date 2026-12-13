@@ -712,7 +712,7 @@ C = {
  perguntas=['A videolaparoscopia é indicada para o meu filho?', 'Quais sinais indicam que a válvula precisa ser revista?']),
 
 'schwannoma-cistico-funcao-facial': dict(
- status='proposto', 
+ status='aprovado', 
  texto='Tumores com cistos costumam ser maiores e mais aderidos ao nervo facial, e este estudo com 788 pacientes traz uma boa notícia: em pacientes comparáveis, o rosto e a audição ficaram tão preservados quanto nos tumores sólidos. Durante a cirurgia, a prioridade é a função do nervo facial. Quando um pequeno resto de cápsula fica junto ao nervo, ele pode ser acompanhado com ressonância ou tratado com radiocirurgia, com ótimo controle a longo prazo.', 
  perguntas=['O meu tumor tem componente cístico?', 'Se ficar um pequeno resto, como ele será acompanhado?']),
 
@@ -722,7 +722,7 @@ C = {
  perguntas=['A fluorescência com 5-ALA é útil no meu caso?', 'Qual grau de remoção é possível pela localização do meu tumor?']),
 
 'dor-de-dente-ou-neuralgia': dict(
- status='proposto', 
+ status='aprovado', 
  texto='A dor da neuralgia do trigêmeo costuma ser confundida com dor de dente, porque o mesmo nervo leva a sensibilidade dos dentes. Choques curtos, que vêm ao mastigar, falar ou tocar o rosto, com dentes normais nos exames, merecem uma avaliação neurológica antes de qualquer extração. Com o diagnóstico certo e uma ressonância dirigida ao nervo, o tratamento adequado costuma trazer alívio importante, e muitas pessoas voltam a comer e falar sem medo da dor.', 
  perguntas=['A minha dor tem as características da neuralgia do trigêmeo?', 'A ressonância mostra algum vaso junto ao nervo?']),
 

@@ -575,4 +575,12 @@ C = {
  texto="Fluorescence with 5-ALA makes a meningioma glow under the microscope's blue light, and this review shows that it happens in 95% of cases, with no effects attributed to the substance. This glow helps find small tumour remnants in the dura mater that could otherwise go unnoticed. I use this tool in practically every case, always aiming for lasting control of the tumour.", 
  perguntas=['Is 5-ALA fluorescence useful in my case?', 'What degree of removal is possible given where my tumour is?']),
 
+'schwannoma-cistico-funcao-facial': dict(
+ texto='Tumours with cysts are often larger and stick more firmly to the facial nerve, and this study of 788 patients brings good news: in comparable patients, the face and hearing were as well preserved as with solid tumours. During surgery, the priority is the function of the facial nerve. When a small piece of capsule remains next to the nerve, it can be followed with MRI or treated with radiosurgery, with excellent long-term control.', 
+ perguntas=['Does my tumour have a cystic component?', 'If a small remnant is left, how will it be followed?']),
+
+'dor-de-dente-ou-neuralgia': dict(
+ texto='The pain of trigeminal neuralgia is often mistaken for toothache, because the same nerve carries sensation from the teeth. Short shocks brought on by chewing, speaking or touching the face, with teeth that look normal on examination, deserve a neurological assessment before any extraction. With the right diagnosis and an MRI aimed at the nerve, proper treatment usually brings major relief, and many people go back to eating and talking without fear of the pain.', 
+ perguntas=['Does my pain have the features of trigeminal neuralgia?', 'Does the MRI show a vessel next to the nerve?']),
+
 }
