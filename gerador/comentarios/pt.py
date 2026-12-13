@@ -732,7 +732,7 @@ C = {
  perguntas=['Como o cateter será guiado na minha cirurgia?', 'Que válvula é indicada no meu caso?']),
 
 'diretriz-europeia-ean': dict(
- status='proposto', 
+ status='aprovado', 
  texto='Gosto desta diretriz porque ela coloca ordem em um caminho que muitas vezes parece confuso para o paciente. Primeiro, a ressonância com sequências de alta resolução, que mostra o nervo e os vasos ao redor. Depois, os remédios certos, na dose certa. Quando eles não controlam a dor ou trazem efeitos colaterais, a cirurgia entra como opção, e na neuralgia clássica a descompressão microvascular trata a causa. Ninguém precisa conviver com crises de dor sem conhecer todas essas possibilidades.', 
  perguntas=['A minha ressonância foi feita com sequências dirigidas ao nervo trigêmeo?', 'A minha neuralgia é clássica, idiopática ou secundária?']),
 

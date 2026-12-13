@@ -567,4 +567,8 @@ C = {
  texto='Colocar bien la punta del catéter dentro del ventrículo es uno de los cuidados que más ayudan a que la válvula funcione durante muchos años. Este estudio aleatorizado mostró que la ecografía durante la cirugía guía el catéter con la misma precisión que la neuronavegación y acorta la operación. Elegimos el método de navegación según el tamaño de los ventrículos y la anatomía de cada paciente, buscando una válvula que funcione bien desde el primer día.', 
  perguntas=['¿Cómo se guiará el catéter en mi cirugía?', '¿Qué válvula está indicada en mi caso?']),
 
+'diretriz-europeia-ean': dict(
+ texto='Me gusta esta guía porque pone orden en un camino que a menudo parece confuso para el paciente. Primero, la resonancia con secuencias de alta resolución, que muestra el nervio y los vasos que lo rodean. Después, los medicamentos adecuados, en la dosis adecuada. Cuando no controlan el dolor o producen efectos secundarios, la cirugía pasa a ser una opción, y en la neuralgia clásica la descompresión microvascular trata la causa. Nadie necesita convivir con crisis de dolor sin conocer todas estas posibilidades.', 
+ perguntas=['¿Mi resonancia se hizo con secuencias dirigidas al nervio trigémino?', '¿Mi neuralgia es clásica, idiopática o secundaria?']),
+
 }

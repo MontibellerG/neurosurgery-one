@@ -567,4 +567,8 @@ C = {
  texto='Die Spitze des Katheters gut im Ventrikel zu platzieren, gehört zu den Maßnahmen, die am meisten dazu beitragen, dass ein Shunt viele Jahre funktioniert. Diese randomisierte Studie zeigte, dass Ultraschall während der Operation den Katheter ebenso genau führt wie die Neuronavigation und die Operation verkürzt. Wir wählen das Navigationsverfahren nach der Größe der Ventrikel und der Anatomie jedes Patienten, mit dem Ziel eines Shunts, der vom ersten Tag an gut funktioniert.', 
  perguntas=['Wie wird der Katheter bei meiner Operation geführt?', 'Welcher Shunt ist in meinem Fall angezeigt?']),
 
+'diretriz-europeia-ean': dict(
+ texto='Ich schätze diese Leitlinie, weil sie Ordnung in einen Weg bringt, der Patienten oft verwirrend erscheint. Zuerst die MRT mit hochauflösenden Sequenzen, die den Nerv und die umgebenden Gefäße zeigt. Dann die richtigen Medikamente in der richtigen Dosis. Wenn sie den Schmerz nicht kontrollieren oder Nebenwirkungen verursachen, wird die Operation zur Option, und bei der klassischen Trigeminusneuralgie behandelt die mikrovaskuläre Dekompression die Ursache. Niemand muss mit Schmerzattacken leben, ohne all diese Möglichkeiten zu kennen.', 
+ perguntas=['Wurde meine MRT mit Sequenzen durchgeführt, die auf den Trigeminusnerv ausgerichtet sind?', 'Ist meine Neuralgie klassisch, idiopathisch oder sekundär?']),
+
 }

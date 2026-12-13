@@ -567,4 +567,8 @@ C = {
  texto="Placing the catheter tip well inside the ventricle is one of the measures that most helps a shunt work for many years. This randomised study showed that ultrasound during surgery guides the catheter as accurately as neuronavigation and shortens the operation. We choose the navigation method according to the size of the ventricles and each patient's anatomy, aiming for a shunt that works well from day one.", 
  perguntas=['How will the catheter be guided in my surgery?', 'Which shunt is indicated in my case?']),
 
+'diretriz-europeia-ean': dict(
+ texto='I like this guideline because it brings order to a path that often seems confusing to patients. First, an MRI with high-resolution sequences, which shows the nerve and the vessels around it. Then, the right medicines at the right dose. When they do not control the pain or cause side effects, surgery becomes an option, and in classical trigeminal neuralgia microvascular decompression treats the cause. No one needs to live with attacks of pain without knowing all these possibilities.', 
+ perguntas=['Was my MRI done with sequences aimed at the trigeminal nerve?', 'Is my neuralgia classical, idiopathic or secondary?']),
+
 }
