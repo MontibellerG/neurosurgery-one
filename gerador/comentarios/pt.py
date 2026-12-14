@@ -736,4 +736,9 @@ C = {
  texto='Gosto desta diretriz porque ela coloca ordem em um caminho que muitas vezes parece confuso para o paciente. Primeiro, a ressonância com sequências de alta resolução, que mostra o nervo e os vasos ao redor. Depois, os remédios certos, na dose certa. Quando eles não controlam a dor ou trazem efeitos colaterais, a cirurgia entra como opção, e na neuralgia clássica a descompressão microvascular trata a causa. Ninguém precisa conviver com crises de dor sem conhecer todas essas possibilidades.', 
  perguntas=['A minha ressonância foi feita com sequências dirigidas ao nervo trigêmeo?', 'A minha neuralgia é clássica, idiopática ou secundária?']),
 
+'radioterapia-dose-escalonada-grau-2-3': dict(
+ status='proposto', 
+ texto='Para o meningioma grau 2 ou 3, a cirurgia é o primeiro passo, e a radioterapia é a aliada que mantém o tumor sob controle nos anos seguintes. Esta diretriz internacional mostra que, em casos selecionados, uma dose mais alta sobre o tumor visível melhora esse controle. Definimos a indicação, a dose e a técnica junto com a radio-oncologia, considerando o grau, o quanto foi retirado e as estruturas ao redor. É um tratamento cada vez mais preciso, com boas chances de controle duradouro.', 
+ perguntas=['Ficou tumor visível na ressonância depois da minha cirurgia?', 'A radioterapia está indicada no meu caso, e com qual dose?']),
+
 }
