@@ -583,4 +583,8 @@ C = {
  texto='Confundir la neuralgia del trigémino con un dolor de muelas es frecuente, porque el mismo nervio lleva la sensibilidad de los dientes. Las descargas cortas que aparecen al masticar, hablar o tocarse la cara, con dientes normales en los exámenes, merecen una evaluación neurológica antes de cualquier extracción. Con el diagnóstico correcto y una resonancia dirigida al nervio, el tratamiento adecuado suele traer un alivio importante, y muchas personas vuelven a comer y hablar sin miedo al dolor.', 
  perguntas=['¿Mi dolor tiene las características de la neuralgia del trigémino?', '¿La resonancia muestra algún vaso junto al nervio?']),
 
+'radioterapia-dose-escalonada-grau-2-3': dict(
+ texto='En el meningioma grado 2 o 3, la cirugía es el primer paso, y la radioterapia es la aliada que mantiene el tumor bajo control en los años siguientes. Esta guía internacional muestra que, en casos seleccionados, una dosis más alta sobre el tumor visible mejora ese control. Definimos la indicación, la dosis y la técnica junto con oncología radioterápica, según el grado, cuánto se extirpó y las estructuras que lo rodean. Es un tratamiento cada vez más preciso, con buenas posibilidades de control duradero.', 
+ perguntas=['¿Quedó tumor visible en la resonancia después de mi cirugía?', '¿Está indicada la radioterapia en mi caso, y con qué dosis?']),
+
 }

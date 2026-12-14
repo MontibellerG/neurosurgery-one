@@ -583,4 +583,8 @@ C = {
  texto='Der Schmerz der Trigeminusneuralgie wird oft mit Zahnschmerz verwechselt, weil derselbe Nerv die Empfindung der Zähne leitet. Kurze Stromstöße beim Kauen, Sprechen oder bei Berührung des Gesichts, bei Zähnen ohne auffälligen Befund, verdienen eine neurologische Abklärung vor jeder Extraktion. Mit der richtigen Diagnose und einer gezielten MRT des Nervs bringt die passende Behandlung meist deutliche Linderung, und viele Menschen können wieder ohne Angst vor dem Schmerz essen und sprechen.', 
  perguntas=['Hat mein Schmerz die Merkmale einer Trigeminusneuralgie?', 'Zeigt die MRT ein Gefäß am Nerv?']),
 
+'radioterapia-dose-escalonada-grau-2-3': dict(
+ texto='Beim Meningeom Grad 2 oder 3 ist die Operation der erste Schritt, und die Strahlentherapie ist die Verbündete, die den Tumor in den folgenden Jahren unter Kontrolle hält. Diese internationale Leitlinie zeigt, dass in ausgewählten Fällen eine höhere Dosis auf den sichtbaren Tumor diese Kontrolle verbessert. Indikation, Dosis und Technik lege ich gemeinsam mit der Radioonkologie fest, abhängig vom Grad, vom Ausmaß der Entfernung und von den umliegenden Strukturen. Es ist eine immer präzisere Behandlung mit guten Chancen auf dauerhafte Kontrolle.', 
+ perguntas=['Ist nach meiner Operation in der MRT noch sichtbarer Tumor verblieben?', 'Ist bei mir eine Strahlentherapie angezeigt, und mit welcher Dosis?']),
+
 }

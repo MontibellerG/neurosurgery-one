@@ -583,4 +583,8 @@ C = {
  texto='The pain of trigeminal neuralgia is often mistaken for toothache, because the same nerve carries sensation from the teeth. Short shocks brought on by chewing, speaking or touching the face, with teeth that look normal on examination, deserve a neurological assessment before any extraction. With the right diagnosis and an MRI aimed at the nerve, proper treatment usually brings major relief, and many people go back to eating and talking without fear of the pain.', 
  perguntas=['Does my pain have the features of trigeminal neuralgia?', 'Does the MRI show a vessel next to the nerve?']),
 
+'radioterapia-dose-escalonada-grau-2-3': dict(
+ texto='For grade 2 or 3 meningioma, surgery is the first step, and radiotherapy is the ally that keeps the tumour under control in the years that follow. This international guideline shows that, in selected cases, a higher dose to the visible tumour improves that control. I decide the indication, the dose and the technique together with radiation oncology, considering the grade, how much was removed and the surrounding structures. It is an increasingly precise treatment, with good chances of lasting control.', 
+ perguntas=['Was any visible tumour left on the MRI after my surgery?', 'Is radiotherapy indicated in my case, and at what dose?']),
+
 }
