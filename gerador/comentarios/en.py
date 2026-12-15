@@ -587,4 +587,8 @@ C = {
  texto='For grade 2 or 3 meningioma, surgery is the first step, and radiotherapy is the ally that keeps the tumour under control in the years that follow. This international guideline shows that, in selected cases, a higher dose to the visible tumour improves that control. I decide the indication, the dose and the technique together with radiation oncology, considering the grade, how much was removed and the surrounding structures. It is an increasingly precise treatment, with good chances of lasting control.', 
  perguntas=['Was any visible tumour left on the MRI after my surgery?', 'Is radiotherapy indicated in my case, and at what dose?']),
 
+'ressonancia-fusao-3d-vaso-compressor': dict(
+ texto='A well-performed MRI is the first step towards treating hemifacial spasm at its cause. This study showed that 3D fusion of MR angiography with high-resolution T2-weighted imaging is the method that best reveals the vessel next to the nerve. That is why I request scans with sequences aimed at the cranial nerves and review the images myself before recommending microvascular decompression. With this planning, surgery has a very good chance of leaving the face free of spasms.', 
+ perguntas=['Was my MRI done with sequences aimed at the facial nerve?', 'Do the images show which vessel is next to the nerve?']),
+
 }

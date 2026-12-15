@@ -587,4 +587,8 @@ C = {
  texto='En el meningioma grado 2 o 3, la cirugía es el primer paso, y la radioterapia es la aliada que mantiene el tumor bajo control en los años siguientes. Esta guía internacional muestra que, en casos seleccionados, una dosis más alta sobre el tumor visible mejora ese control. Definimos la indicación, la dosis y la técnica junto con oncología radioterápica, según el grado, cuánto se extirpó y las estructuras que lo rodean. Es un tratamiento cada vez más preciso, con buenas posibilidades de control duradero.', 
  perguntas=['¿Quedó tumor visible en la resonancia después de mi cirugía?', '¿Está indicada la radioterapia en mi caso, y con qué dosis?']),
 
+'ressonancia-fusao-3d-vaso-compressor': dict(
+ texto='Una resonancia bien hecha es el primer paso para tratar el espasmo hemifacial en su causa. Este estudio mostró que la fusión en 3D de la angiorresonancia con la secuencia T2 de alta resolución es el método que mejor revela el vaso junto al nervio. Por eso solicito estudios con secuencias dirigidas a los nervios craneales y analizo las imágenes personalmente antes de indicar la descompresión microvascular. Con esta planificación, la cirugía tiene muy buenas posibilidades de dejar el rostro libre de espasmos.', 
+ perguntas=['¿Mi resonancia se hizo con secuencias dirigidas al nervio facial?', '¿Las imágenes muestran qué vaso está junto al nervio?']),
+
 }

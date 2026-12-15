@@ -587,4 +587,8 @@ C = {
  texto='Beim Meningeom Grad 2 oder 3 ist die Operation der erste Schritt, und die Strahlentherapie ist die Verbündete, die den Tumor in den folgenden Jahren unter Kontrolle hält. Diese internationale Leitlinie zeigt, dass in ausgewählten Fällen eine höhere Dosis auf den sichtbaren Tumor diese Kontrolle verbessert. Indikation, Dosis und Technik lege ich gemeinsam mit der Radioonkologie fest, abhängig vom Grad, vom Ausmaß der Entfernung und von den umliegenden Strukturen. Es ist eine immer präzisere Behandlung mit guten Chancen auf dauerhafte Kontrolle.', 
  perguntas=['Ist nach meiner Operation in der MRT noch sichtbarer Tumor verblieben?', 'Ist bei mir eine Strahlentherapie angezeigt, und mit welcher Dosis?']),
 
+'ressonancia-fusao-3d-vaso-compressor': dict(
+ texto='Eine gut durchgeführte MRT ist der erste Schritt, um den Spasmus hemifacialis an seiner Ursache zu behandeln. Diese Studie zeigte, dass die 3D-Fusion der MR-Angiographie mit der hochauflösenden T2-Sequenz das Gefäß am Nerv am besten sichtbar macht. Deshalb veranlasse ich Aufnahmen mit Sequenzen, die gezielt auf die Hirnnerven ausgerichtet sind, und werte die Bilder selbst aus, bevor ich eine mikrovaskuläre Dekompression empfehle. Mit dieser Planung hat die Operation sehr gute Aussichten, das Gesicht von den Zuckungen zu befreien.', 
+ perguntas=['Wurde meine MRT mit Sequenzen für den Gesichtsnerv durchgeführt?', 'Zeigen die Bilder, welches Gefäß am Nerv liegt?']),
+
 }
