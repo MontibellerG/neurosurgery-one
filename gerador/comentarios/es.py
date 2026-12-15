@@ -588,7 +588,7 @@ C = {
  perguntas=['¿Quedó tumor visible en la resonancia después de mi cirugía?', '¿Está indicada la radioterapia en mi caso, y con qué dosis?']),
 
 'ressonancia-fusao-3d-vaso-compressor': dict(
- texto='Una resonancia bien hecha es el primer paso para tratar el espasmo hemifacial en su causa. Este estudio mostró que la fusión en 3D de la angiorresonancia con la secuencia T2 de alta resolución es el método que mejor revela el vaso junto al nervio. Por eso solicito estudios con secuencias dirigidas a los nervios craneales y analizo las imágenes personalmente antes de indicar la descompresión microvascular. Con esta planificación, la cirugía tiene muy buenas posibilidades de dejar el rostro libre de espasmos.', 
+ texto='Una buena resonancia es el primer paso para tratar el espasmo hemifacial en su causa. Este estudio mostró que la fusión en 3D de las secuencias es el método que mejor revela el vaso junto al nervio. En 2021 publicamos en World Neurosurgery, con la neurorradiología del Instituto de Neurologia de Curitiba, un <a href="https://gmontibeller.com/es/publicaciones/image-fusion-hemifacial-spasm/">trabajo sobre la fusión de imágenes en el espasmo hemifacial</a>.\n\nPor eso solicito estudios con secuencias dirigidas a los nervios craneales y analizo las imágenes personalmente antes de indicar la descompresión microvascular. Así, la cirugía tiene muy buenas posibilidades de dejar el rostro libre de espasmos.', 
  perguntas=['¿Mi resonancia se hizo con secuencias dirigidas al nervio facial?', '¿Las imágenes muestran qué vaso está junto al nervio?']),
 
 }

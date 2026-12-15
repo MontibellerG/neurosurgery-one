@@ -588,7 +588,7 @@ C = {
  perguntas=['Ist nach meiner Operation in der MRT noch sichtbarer Tumor verblieben?', 'Ist bei mir eine Strahlentherapie angezeigt, und mit welcher Dosis?']),
 
 'ressonancia-fusao-3d-vaso-compressor': dict(
- texto='Eine gut durchgeführte MRT ist der erste Schritt, um den Spasmus hemifacialis an seiner Ursache zu behandeln. Diese Studie zeigte, dass die 3D-Fusion der MR-Angiographie mit der hochauflösenden T2-Sequenz das Gefäß am Nerv am besten sichtbar macht. Deshalb veranlasse ich Aufnahmen mit Sequenzen, die gezielt auf die Hirnnerven ausgerichtet sind, und werte die Bilder selbst aus, bevor ich eine mikrovaskuläre Dekompression empfehle. Mit dieser Planung hat die Operation sehr gute Aussichten, das Gesicht von den Zuckungen zu befreien.', 
+ texto='Eine gut durchgeführte MRT ist der erste Schritt, um den Spasmus hemifacialis an seiner Ursache zu behandeln. Diese Studie zeigte, dass die 3D-Fusion der Sequenzen das Gefäß am Nerv am besten sichtbar macht. 2021 haben wir gemeinsam mit der Neuroradiologie des Instituto de Neurologia de Curitiba in World Neurosurgery eine <a href="https://gmontibeller.com/de/publikationen/image-fusion-hemifacial-spasm/">Arbeit zur Bildfusion beim Spasmus hemifacialis</a> veröffentlicht.\n\nDeshalb veranlasse ich Aufnahmen mit Sequenzen, die gezielt auf die Hirnnerven ausgerichtet sind, und werte die Bilder selbst aus, bevor ich eine mikrovaskuläre Dekompression empfehle. Mit dieser Planung hat die Operation sehr gute Aussichten, das Gesicht von den Zuckungen zu befreien.', 
  perguntas=['Wurde meine MRT mit Sequenzen für den Gesichtsnerv durchgeführt?', 'Zeigen die Bilder, welches Gefäß am Nerv liegt?']),
 
 }
