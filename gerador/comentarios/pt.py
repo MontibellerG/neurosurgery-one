@@ -746,4 +746,9 @@ C = {
  texto='Uma ressonância bem feita é o primeiro passo para tratar o espasmo hemifacial pela causa. Este estudo mostrou que a fusão em 3D das sequências é o método que melhor revela o vaso junto ao nervo. Em 2021, publicamos na World Neurosurgery, com a neurorradiologia do Instituto de Neurologia de Curitiba, um <a href="https://gmontibeller.com/publicacoes/fusao-de-imagens-espasmo-hemifacial/">trabalho sobre a fusão de imagens no espasmo hemifacial</a>.\n\nPor isso, peço exames com sequências dirigidas aos nervos cranianos e analiso as imagens pessoalmente antes de indicar a descompressão microvascular. Com esse planejamento, a cirurgia tem grandes chances de deixar o rosto livre dos espasmos.', 
  perguntas=['A minha ressonância foi feita com sequências dirigidas ao nervo facial?', 'As imagens mostram qual vaso está junto ao nervo?']),
 
+'ressecao-subtotal-planejada-radiocirurgia': dict(
+ status='proposto', 
+ texto='Retirar todo o tumor nem sempre é o objetivo mais importante no schwannoma vestibular grande. Este estudo, que embasou as recomendações da sociedade internacional de radiocirurgia, mostra que retirar a maior parte com segurança e tratar o pequeno resto com radiocirurgia controla o tumor em cerca de 9 em cada 10 pacientes e preserva o movimento do rosto. Planejamos essa estratégia junto com a radio-oncologia, e o resultado é um tratamento eficaz que protege a função.', 
+ perguntas=['O meu tumor é grande o suficiente para precisar de cirurgia antes da radiocirurgia?', 'No meu caso, é mais seguro buscar a retirada completa ou deixar um pequeno resto para a radiocirurgia?']),
+
 }
