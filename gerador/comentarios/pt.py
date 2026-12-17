@@ -751,4 +751,9 @@ C = {
  texto='Retirar todo o tumor nem sempre é o objetivo mais importante no schwannoma vestibular grande. Este estudo, que embasou as recomendações da sociedade internacional de radiocirurgia, mostra que retirar a maior parte com segurança e tratar o pequeno resto com radiocirurgia controla o tumor em cerca de 9 em cada 10 pacientes e preserva o movimento do rosto. Planejamos essa estratégia junto com a radio-oncologia, e o resultado é um tratamento eficaz que protege a função.', 
  perguntas=['O meu tumor é grande o suficiente para precisar de cirurgia antes da radiocirurgia?', 'No meu caso, é mais seguro buscar a retirada completa ou deixar um pequeno resto para a radiocirurgia?']),
 
+'tve-ou-valvula-bebes-5-anos': dict(
+ status='proposto', 
+ texto='Quando um bebê tem hidrocefalia por estenose do aqueduto, os pais costumam perguntar qual cirurgia é melhor. Este estudo internacional acompanhou as crianças até os 5 anos e encontrou saúde e qualidade de vida altas com as duas opções. Isso nos permite escolher com calma, considerando a idade, a anatomia vista na ressonância e a conversa com a família. Por qualquer um dos caminhos, a criança tem ótimas chances de crescer e se desenvolver bem.', 
+ perguntas=['Qual é a chance de a terceiroventriculostomia funcionar no caso do meu filho?', 'Como será o acompanhamento depois da cirurgia?']),
+
 }
