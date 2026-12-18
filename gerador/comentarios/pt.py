@@ -747,7 +747,7 @@ C = {
  perguntas=['A minha ressonância foi feita com sequências dirigidas ao nervo facial?', 'As imagens mostram qual vaso está junto ao nervo?']),
 
 'ressecao-subtotal-planejada-radiocirurgia': dict(
- status='proposto', 
+ status='aprovado', 
  texto='Os números da ressecção subtotal planejada seguida de radiocirurgia são bons, mas o estudo deixa de lado algo que vejo de perto: a ansiedade de quem convive com um resto de tumor e espera, a cada ressonância, saber se ele cresceu.\n\nPor isso, no schwannoma vestibular grande, o meu objetivo, na maioria dos casos, é a retirada completa do tumor, com o cuidado de preservar o nervo facial. Ela traz mais tranquilidade nos exames de controle e ao longo dos anos.', 
  perguntas=['Qual é a chance de retirar o meu tumor por completo?', 'Se ficar um pequeno resto, como ele será acompanhado ou tratado?']),
 

@@ -595,4 +595,8 @@ C = {
  texto='Wenn ein Baby einen Hydrozephalus durch eine Aquäduktstenose hat, fragen die Eltern oft, welche Operation besser ist. Diese internationale Studie begleitete die Kinder bis zum Alter von 5 Jahren und fand mit beiden Möglichkeiten eine hohe Gesundheit und Lebensqualität. So können wir in Ruhe wählen und dabei das Alter, die Anatomie im MRT und das Gespräch mit der Familie berücksichtigen. Auf beiden Wegen hat das Kind ausgezeichnete Chancen, gut zu wachsen und sich zu entwickeln.', 
  perguntas=['Wie groß ist die Chance, dass die endoskopische Drittventrikulostomie bei meinem Kind funktioniert?', 'Wie wird die Nachsorge nach der Operation aussehen?']),
 
+'ressecao-subtotal-planejada-radiocirurgia': dict(
+ texto='Die Ergebnisse der geplanten subtotalen Resektion mit anschließender Radiochirurgie sind gut, doch die Studie lässt etwas außer Acht, das ich aus nächster Nähe erlebe: die Anspannung, mit einem Tumorrest zu leben und bei jeder MRT abzuwarten, ob er gewachsen ist.\n\nDeshalb ist mein Ziel beim großen Vestibularisschwannom in den meisten Fällen die vollständige Entfernung des Tumors, mit größter Sorgfalt für den Gesichtsnerv. Das gibt bei den Kontrolluntersuchungen und über die Jahre mehr Ruhe.', 
+ perguntas=['Wie groß ist die Chance, meinen Tumor vollständig zu entfernen?', 'Wenn ein kleiner Rest bleibt, wie wird er kontrolliert oder behandelt?']),
+
 }

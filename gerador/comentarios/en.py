@@ -595,4 +595,8 @@ C = {
  texto="When a baby has hydrocephalus from aqueductal stenosis, parents often ask which operation is better. This international study followed the children up to age 5 and found high health and quality of life with both options. This lets us choose calmly, taking into account the baby's age, the anatomy seen on MRI and the conversation with the family. Whichever path is taken, the child has excellent chances of growing and developing well.", 
  perguntas=["What is the chance that endoscopic third ventriculostomy will work in my child's case?", 'What follow-up will be needed after surgery?']),
 
+'ressecao-subtotal-planejada-radiocirurgia': dict(
+ texto='The figures for planned subtotal resection followed by radiosurgery are good, but the study leaves out something I see up close: the anxiety of living with a tumour remnant and waiting, at every MRI, to find out whether it has grown.\n\nThat is why, for a large vestibular schwannoma, my goal in most cases is complete removal of the tumour, taking care to preserve the facial nerve. It brings more peace of mind at follow-up scans and over the years.', 
+ perguntas=['What is the chance of removing my tumour completely?', 'If a small remnant is left, how will it be monitored or treated?']),
+
 }

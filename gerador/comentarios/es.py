@@ -595,4 +595,8 @@ C = {
  texto='Cuando un bebé tiene hidrocefalia por estenosis del acueducto, los padres suelen preguntar qué cirugía es mejor. Este estudio internacional siguió a los niños hasta los 5 años y encontró una salud y una calidad de vida altas con las dos opciones. Esto nos permite elegir con calma, teniendo en cuenta la edad, la anatomía vista en la resonancia y la conversación con la familia. Por cualquiera de los dos caminos, el niño tiene excelentes posibilidades de crecer y desarrollarse bien.', 
  perguntas=['¿Qué probabilidad tiene la tercerventriculostomía de funcionar en el caso de mi hijo?', '¿Cómo será el seguimiento después de la cirugía?']),
 
+'ressecao-subtotal-planejada-radiocirurgia': dict(
+ texto='Los resultados de la resección subtotal planificada seguida de radiocirugía son buenos, pero el estudio deja de lado algo que veo de cerca: la ansiedad de quien convive con un resto de tumor y espera, en cada resonancia, saber si ha crecido.\n\nPor eso, en el schwannoma vestibular grande, mi objetivo, en la mayoría de los casos, es la extirpación completa del tumor, con el cuidado de preservar el nervio facial. Eso da más tranquilidad en los controles de imagen y a lo largo de los años.', 
+ perguntas=['¿Qué probabilidad hay de retirar mi tumor por completo?', 'Si queda un pequeño resto, ¿cómo se vigilará o tratará?']),
+
 }
