@@ -591,4 +591,8 @@ C = {
  texto='A good MRI is the first step to treating hemifacial spasm at its cause. This study showed that 3D fusion of the sequences is the method that best reveals the vessel next to the nerve. In 2021, together with the neuroradiology team at the Instituto de Neurologia de Curitiba, we published a <a href="https://gmontibeller.com/en/publications/image-fusion-hemifacial-spasm/">paper on image fusion in hemifacial spasm</a> in World Neurosurgery.\n\nThat is why I request scans with sequences aimed at the cranial nerves and review the images myself before recommending microvascular decompression. With this planning, surgery has a very good chance of freeing the face from spasms.', 
  perguntas=['Was my MRI done with sequences aimed at the facial nerve?', 'Do the images show which vessel is next to the nerve?']),
 
+'tve-ou-valvula-bebes-5-anos': dict(
+ texto="When a baby has hydrocephalus from aqueductal stenosis, parents often ask which operation is better. This international study followed the children up to age 5 and found high health and quality of life with both options. This lets us choose calmly, taking into account the baby's age, the anatomy seen on MRI and the conversation with the family. Whichever path is taken, the child has excellent chances of growing and developing well.", 
+ perguntas=["What is the chance that endoscopic third ventriculostomy will work in my child's case?", 'What follow-up will be needed after surgery?']),
+
 }

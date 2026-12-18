@@ -591,4 +591,8 @@ C = {
  texto='Una buena resonancia es el primer paso para tratar el espasmo hemifacial en su causa. Este estudio mostró que la fusión en 3D de las secuencias es el método que mejor revela el vaso junto al nervio. En 2021 publicamos en World Neurosurgery, con la neurorradiología del Instituto de Neurologia de Curitiba, un <a href="https://gmontibeller.com/es/publicaciones/image-fusion-hemifacial-spasm/">trabajo sobre la fusión de imágenes en el espasmo hemifacial</a>.\n\nPor eso solicito estudios con secuencias dirigidas a los nervios craneales y analizo las imágenes personalmente antes de indicar la descompresión microvascular. Así, la cirugía tiene muy buenas posibilidades de dejar el rostro libre de espasmos.', 
  perguntas=['¿Mi resonancia se hizo con secuencias dirigidas al nervio facial?', '¿Las imágenes muestran qué vaso está junto al nervio?']),
 
+'tve-ou-valvula-bebes-5-anos': dict(
+ texto='Cuando un bebé tiene hidrocefalia por estenosis del acueducto, los padres suelen preguntar qué cirugía es mejor. Este estudio internacional siguió a los niños hasta los 5 años y encontró una salud y una calidad de vida altas con las dos opciones. Esto nos permite elegir con calma, teniendo en cuenta la edad, la anatomía vista en la resonancia y la conversación con la familia. Por cualquiera de los dos caminos, el niño tiene excelentes posibilidades de crecer y desarrollarse bien.', 
+ perguntas=['¿Qué probabilidad tiene la tercerventriculostomía de funcionar en el caso de mi hijo?', '¿Cómo será el seguimiento después de la cirugía?']),
+
 }

@@ -591,4 +591,8 @@ C = {
  texto='Eine gut durchgeführte MRT ist der erste Schritt, um den Spasmus hemifacialis an seiner Ursache zu behandeln. Diese Studie zeigte, dass die 3D-Fusion der Sequenzen das Gefäß am Nerv am besten sichtbar macht. 2021 haben wir gemeinsam mit der Neuroradiologie des Instituto de Neurologia de Curitiba in World Neurosurgery eine <a href="https://gmontibeller.com/de/publikationen/image-fusion-hemifacial-spasm/">Arbeit zur Bildfusion beim Spasmus hemifacialis</a> veröffentlicht.\n\nDeshalb veranlasse ich Aufnahmen mit Sequenzen, die gezielt auf die Hirnnerven ausgerichtet sind, und werte die Bilder selbst aus, bevor ich eine mikrovaskuläre Dekompression empfehle. Mit dieser Planung hat die Operation sehr gute Aussichten, das Gesicht von den Zuckungen zu befreien.', 
  perguntas=['Wurde meine MRT mit Sequenzen für den Gesichtsnerv durchgeführt?', 'Zeigen die Bilder, welches Gefäß am Nerv liegt?']),
 
+'tve-ou-valvula-bebes-5-anos': dict(
+ texto='Wenn ein Baby einen Hydrozephalus durch eine Aquäduktstenose hat, fragen die Eltern oft, welche Operation besser ist. Diese internationale Studie begleitete die Kinder bis zum Alter von 5 Jahren und fand mit beiden Möglichkeiten eine hohe Gesundheit und Lebensqualität. So können wir in Ruhe wählen und dabei das Alter, die Anatomie im MRT und das Gespräch mit der Familie berücksichtigen. Auf beiden Wegen hat das Kind ausgezeichnete Chancen, gut zu wachsen und sich zu entwickeln.', 
+ perguntas=['Wie groß ist die Chance, dass die endoskopische Drittventrikulostomie bei meinem Kind funktioniert?', 'Wie wird die Nachsorge nach der Operation aussehen?']),
+
 }
