@@ -756,4 +756,9 @@ C = {
  texto='Quando um bebê tem hidrocefalia por estenose do aqueduto, os pais costumam perguntar qual cirurgia é melhor. Este estudo internacional acompanhou as crianças até os 5 anos e encontrou saúde e qualidade de vida altas com as duas opções. Isso nos permite escolher com calma, considerando a idade, a anatomia vista na ressonância e a conversa com a família. Por qualquer um dos caminhos, a criança tem ótimas chances de crescer e se desenvolver bem.', 
  perguntas=['Qual é a chance de a terceiroventriculostomia funcionar no caso do meu filho?', 'Como será o acompanhamento depois da cirurgia?']),
 
+'contato-neurovascular-lado-da-dor': dict(
+ status='proposto', 
+ texto='A maioria das pessoas com neuralgia do trigêmeo tem alguma artéria encostando no nervo, inclusive do lado sem dor, e este estudo mostra por que isso não basta para explicar a dor. O que conta é a artéria que desloca ou afina o nervo junto ao tronco cerebral. Por isso avalio pessoalmente as sequências de ressonância próprias para nervos cranianos e comparo os dois lados. Quando esse conflito aparece do lado da dor, a descompressão microvascular trata a causa e oferece alívio duradouro.', 
+ perguntas=['A minha ressonância mostra uma artéria deslocando ou afinando o nervo do lado da dor?', 'A descompressão microvascular é uma boa opção no meu caso?']),
+
 }
