@@ -748,7 +748,7 @@ C = {
 
 'ressecao-subtotal-planejada-radiocirurgia': dict(
  status='proposto', 
- texto='No schwannoma vestibular grande, o meu objetivo, na maioria dos casos, é a retirada completa do tumor. Este estudo mostra que, quando uma pequena parte está muito aderida ao nervo facial, deixar esse resto e tratá-lo com radiocirurgia também controla o tumor em cerca de 9 em cada 10 pacientes, com o movimento do rosto preservado. É bom saber que existe essa alternativa segura, que protege a função sem abrir mão do controle da doença.', 
+ texto='Os números da ressecção subtotal planejada seguida de radiocirurgia são bons, mas o estudo deixa de lado algo que vejo de perto: a ansiedade de quem convive com um resto de tumor e espera, a cada ressonância, saber se ele cresceu.\n\nPor isso, no schwannoma vestibular grande, o meu objetivo, na maioria dos casos, é a retirada completa do tumor, com o cuidado de preservar o nervo facial. Ela traz mais tranquilidade nos exames de controle e ao longo dos anos.', 
  perguntas=['Qual é a chance de retirar o meu tumor por completo?', 'Se ficar um pequeno resto, como ele será acompanhado ou tratado?']),
 
 'tve-ou-valvula-bebes-5-anos': dict(
