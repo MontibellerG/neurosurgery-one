@@ -599,4 +599,8 @@ C = {
  texto='Die Ergebnisse der geplanten subtotalen Resektion mit anschließender Radiochirurgie sind gut, doch die Studie lässt etwas außer Acht, das ich aus nächster Nähe erlebe: die Anspannung, mit einem Tumorrest zu leben und bei jeder MRT abzuwarten, ob er gewachsen ist.\n\nDeshalb ist mein Ziel beim großen Vestibularisschwannom in den meisten Fällen die vollständige Entfernung des Tumors, mit größter Sorgfalt für den Gesichtsnerv. Das gibt bei den Kontrolluntersuchungen und über die Jahre mehr Ruhe.', 
  perguntas=['Wie groß ist die Chance, meinen Tumor vollständig zu entfernen?', 'Wenn ein kleiner Rest bleibt, wie wird er kontrolliert oder behandelt?']),
 
+'contato-neurovascular-lado-da-dor': dict(
+ texto='Die meisten Menschen mit Trigeminusneuralgie haben irgendeine Arterie, die den Nerv berührt, sogar auf der schmerzfreien Seite, und diese Studie zeigt, warum das allein den Schmerz nicht erklärt. Entscheidend ist die Arterie, die den Nerv am Hirnstamm verdrängt oder verschmälert. Deshalb beurteile ich die MRT-Sequenzen speziell für die Hirnnerven persönlich und vergleiche beide Seiten. Zeigt sich dieser Konflikt auf der Schmerzseite, behandelt die mikrovaskuläre Dekompression die Ursache und bringt eine dauerhafte Linderung.', 
+ perguntas=['Zeigt mein MRT eine Arterie, die den Nerv auf der Schmerzseite verdrängt oder verschmälert?', 'Ist die mikrovaskuläre Dekompression in meinem Fall eine gute Option?']),
+
 }

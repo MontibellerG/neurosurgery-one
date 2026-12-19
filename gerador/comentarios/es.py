@@ -599,4 +599,8 @@ C = {
  texto='Los resultados de la resección subtotal planificada seguida de radiocirugía son buenos, pero el estudio deja de lado algo que veo de cerca: la ansiedad de quien convive con un resto de tumor y espera, en cada resonancia, saber si ha crecido.\n\nPor eso, en el schwannoma vestibular grande, mi objetivo, en la mayoría de los casos, es la extirpación completa del tumor, con el cuidado de preservar el nervio facial. Eso da más tranquilidad en los controles de imagen y a lo largo de los años.', 
  perguntas=['¿Qué probabilidad hay de retirar mi tumor por completo?', 'Si queda un pequeño resto, ¿cómo se vigilará o tratará?']),
 
+'contato-neurovascular-lado-da-dor': dict(
+ texto='La mayoría de las personas con neuralgia del trigémino tiene alguna arteria que toca el nervio, incluso del lado sin dolor, y este estudio muestra por qué eso no basta para explicar el dolor. Lo que cuenta es la arteria que desplaza o adelgaza el nervio junto al tronco cerebral. Por eso reviso personalmente las secuencias de resonancia específicas para los nervios craneales y comparo los dos lados. Cuando ese conflicto aparece del lado del dolor, la descompresión microvascular trata la causa y ofrece un alivio duradero.', 
+ perguntas=['¿Mi resonancia muestra una arteria que desplaza o adelgaza el nervio del lado del dolor?', '¿La descompresión microvascular es una buena opción en mi caso?']),
+
 }

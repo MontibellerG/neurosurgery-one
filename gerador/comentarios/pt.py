@@ -757,7 +757,7 @@ C = {
  perguntas=['Qual é a chance de a terceiroventriculostomia funcionar no caso do meu filho?', 'Como será o acompanhamento depois da cirurgia?']),
 
 'contato-neurovascular-lado-da-dor': dict(
- status='proposto', 
+ status='aprovado', 
  texto='A maioria das pessoas com neuralgia do trigêmeo tem alguma artéria encostando no nervo, inclusive do lado sem dor, e este estudo mostra por que isso não basta para explicar a dor. O que conta é a artéria que desloca ou afina o nervo junto ao tronco cerebral. Por isso avalio pessoalmente as sequências de ressonância próprias para nervos cranianos e comparo os dois lados. Quando esse conflito aparece do lado da dor, a descompressão microvascular trata a causa e oferece alívio duradouro.', 
  perguntas=['A minha ressonância mostra uma artéria deslocando ou afinando o nervo do lado da dor?', 'A descompressão microvascular é uma boa opção no meu caso?']),
 
