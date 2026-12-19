@@ -1377,5 +1377,12 @@
   "revista": "Brain",
   "ano": "2015",
   "pmid": "25541189"
+ },
+ "10.1093/neuonc/noab150": {
+  "autor": "Goldbrunner et al.",
+  "titulo": "EANO guideline on the diagnosis and management of meningiomas",
+  "revista": "Neuro Oncol",
+  "ano": "2021",
+  "pmid": "34181733"
  }
 }
