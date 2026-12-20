@@ -761,4 +761,9 @@ C = {
  texto='A maioria das pessoas com neuralgia do trigêmeo tem alguma artéria encostando no nervo, inclusive do lado sem dor, e este estudo mostra por que isso não basta para explicar a dor. O que conta é a artéria que desloca ou afina o nervo junto ao tronco cerebral. Por isso avalio pessoalmente as sequências de ressonância próprias para nervos cranianos e comparo os dois lados. Quando esse conflito aparece do lado da dor, a descompressão microvascular trata a causa e oferece alívio duradouro.', 
  perguntas=['A minha ressonância mostra uma artéria deslocando ou afinando o nervo do lado da dor?', 'A descompressão microvascular é uma boa opção no meu caso?']),
 
+'radiocirurgia-imediata-ou-observacao-sorteio': dict(
+ status='proposto', 
+ texto='Tratar agora ou esperar? Essa é a pergunta mais comum quando o schwannoma vestibular é pequeno e a audição ainda é boa. Este é um dos poucos estudos com sorteio sobre o tema, e ele mostra que a radiocirurgia logo no diagnóstico controlou todos os tumores tratados, enquanto metade dos pacientes acompanhados acabou precisando de tratamento. Os dois caminhos são seguros, e a decisão pode ser tomada com calma, olhando o tamanho do tumor, a audição e o que cada paciente prefere.', 
+ perguntas=['Qual é a chance de o meu tumor crescer se eu optar por acompanhar com ressonâncias?', 'A radiocirurgia agora ajudaria a proteger a minha audição?']),
+
 }
