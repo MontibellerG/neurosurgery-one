@@ -372,7 +372,7 @@ def pagina_5ala(lang, d):
  <h2>{c["perg_h"]}</h2><ul>{lista(c["perguntas"])}</ul>
  <h2>{c["est_h"]}</h2><p>{c["est_p"].format(a=AUTOR)}</p>
  <ol class="refs">{est}</ol>
- <p><a href="meningioma-5-ala-fluorescencia.html">{c["rev_link"]}</a> · <a href="{pg.r}profissionais.html#meningiomas">{c["pro_link"]}</a></p>
+ <p><a href="meningioma-5-ala-fluorescencia.html">{c["rev_link"]}</a> · <a href="{pg.r}profissionais.html#meningiomas">{c["pro_link"]}</a> · <a href="{ALA.MENINGIOMAS}">{c["men_link"]}</a></p>
  <div class="alert" role="note">{ALERT_SVG}<p>{t["aviso"]}</p></div>{so}
  <p class="cta"><a class="btn o" href="../{d["slug"]}.html">{t["sub_guia"]}: {d["nome"]}</a></p>
 </article></section>
