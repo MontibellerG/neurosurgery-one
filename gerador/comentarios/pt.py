@@ -55,7 +55,7 @@ C = {
 
 'monitorizacao-intraoperatoria': dict(
  status='aprovado', 
- texto='A monitorização da audição durante a descompressão microvascular avisa o cirurgião a tempo de corrigir uma manobra, e este estudo confirma que ela funciona. Por isso usamos de rotina os potenciais evocados auditivos e a resposta lateral do nervo facial, acompanhados em tempo real por um neurofisiologista. Com essa proteção, a perda auditiva é pouco comum, e cerca de 95% dos pacientes ficam livres do espasmo a longo prazo.', 
+ texto='A monitorização da audição durante a descompressão microvascular avisa o cirurgião a tempo de corrigir uma manobra, e este estudo confirma que ela funciona. Por isso usamos de rotina os potenciais evocados auditivos e a monitorização do nervo facial, acompanhados em tempo real por um neurofisiologista. Com essa proteção, a perda auditiva é pouco comum, e cerca de 95% dos pacientes ficam livres do espasmo a longo prazo.', 
  perguntas=['A minha cirurgia terá monitorização neurofisiológica?', 'Preciso fazer uma audiometria antes da cirurgia?']),
 
 'escore-de-sucesso-da-endoscopia-criancas': dict(
@@ -499,8 +499,8 @@ C = {
 
 'prever-recidiva': dict(
  status='aprovado', 
- texto='O espasmo voltou em cerca de 12% dos pacientes, e a queda do sinal elétrico anormal do nervo durante a cirurgia previu quem ficaria curado. Usamos essa monitorização em tempo real para confirmar que a descompressão foi completa antes de terminar a operação. Ela aumenta a chance de cura já na primeira cirurgia e orienta o acompanhamento de cada paciente.', 
- perguntas=['A minha cirurgia terá monitorização da resposta lateral?']),
+ texto='O espasmo voltou em cerca de 12% dos pacientes, e a queda do sinal elétrico anormal do nervo durante a cirurgia previu quem ficaria curado. Esse resultado ajuda a orientar o acompanhamento de cada paciente. Na cirurgia, monitorizamos de rotina o nervo facial e o nervo coclear, para proteger o rosto e a audição. A grande maioria fica livre do espasmo já com a primeira operação.', 
+ perguntas=['Como os nervos serão monitorizados na minha cirurgia?']),
 
 'duas-toxinas-comparadas': dict(
  status='aprovado', 
@@ -770,6 +770,6 @@ C = {
 
 'resposta-lateral-7479-pacientes': dict(
  status='proposto', 
- texto='Durante a descompressão microvascular, o próprio nervo facial nos dá um retorno. A resposta lateral, medida com o paciente dormindo, costuma desaparecer quando o vaso é afastado, e este estudo mostra que esse é um ótimo sinal para o longo prazo. Se ela persiste, revisamos todo o trajeto do nervo junto ao tronco cerebral antes de encerrar. E, quando o rosto ainda se contrai nos primeiros dias, há boas razões para esperar com tranquilidade, porque a melhora costuma continuar nos meses seguintes.', 
- perguntas=['A resposta lateral será monitorizada na minha cirurgia?', 'Em quanto tempo o espasmo costuma desaparecer depois da operação?']),
+ texto='A descompressão microvascular trata a causa do espasmo hemifacial, e este estudo, com mais de 7 mil pacientes, mostra que a grande maioria fica livre das contrações. Durante a cirurgia, monitorizamos de rotina o nervo facial e o nervo coclear, para proteger os movimentos do rosto e a audição. Quando o rosto ainda se contrai nos primeiros dias, há boas razões para esperar com tranquilidade, porque a melhora costuma continuar nos meses seguintes.', 
+ perguntas=['Como o nervo facial e a audição serão protegidos na minha cirurgia?', 'Em quanto tempo o espasmo costuma desaparecer depois da operação?']),
 }
