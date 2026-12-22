@@ -3,59 +3,55 @@
   "id": "radioterapia-meningioma-atipico-roam",
   "tag": "Tratamento",
   "doi": "10.1016/S0140-6736(26)01804-0",
-  "titulo": "Radioterapia após a cirurgia reduz a volta do meningioma atípico",
-  "resumo": "Primeiro estudo randomizado sobre o tema mostra que, no grau 2 retirado por completo, a radioterapia diminui o risco de o tumor voltar.",
+  "titulo": "Meningioma atípico totalmente retirado: o que o estudo ROAM mostra sobre radioterapia e observação depois da cirurgia",
+  "resumo": "Publicado na revista The Lancet em 2026, o ensaio clínico randomizado ROAM/EORTC-1308 comparou a radioterapia com a observação por ressonância em 157 pacientes com meningioma grau 2 totalmente retirado.",
   "pontos": [
-   "Vale para meningiomas de grau 2 (atípicos) que foram totalmente retirados na cirurgia.",
-   "Quem fez radioterapia teve menos recidivas em 5 anos do que quem foi apenas acompanhado.",
-   "A decisão continua individual: converse sobre benefícios e efeitos colaterais no seu caso."
+   "Aos cinco anos, 79,9% dos pacientes do grupo da radioterapia estavam livres da doença, e 64,3% dos pacientes em observação.",
+   "O tratamento foi feito em 30 sessões, ao longo de seis semanas.",
+   "O resultado vale para o meningioma grau 2 recém-diagnosticado e retirado por completo."
   ],
   "numeros": [
    [
     "157",
-    "pacientes em 58 hospitais de 11 países"
+    "pacientes randomizados, em 11 países"
    ],
    [
     "79,9%",
-    "sem recidiva em 5 anos com radioterapia"
+    "livres da doença em 5 anos com radioterapia"
    ],
    [
-    "64,3%",
-    "sem recidiva em 5 anos só com acompanhamento"
+    "64 meses",
+    "de acompanhamento mediano"
    ]
   ],
   "secoes": [
    [
-    "Qual era a dúvida?",
-    "Quando um meningioma atípico (grau 2) é retirado por completo, os médicos ficavam entre duas condutas: fazer radioterapia logo em seguida, para tentar evitar que o tumor volte, ou apenas acompanhar com ressonâncias e tratar só se ele reaparecer. Até agora não havia um estudo de alta qualidade comparando as duas opções."
+    "Por que o grau 2 pede um plano para depois da cirurgia?",
+    "O meningioma atípico, classificado como grau 2 pela Organização Mundial da Saúde, pode voltar mesmo quando o cirurgião retira todo o tumor. Por isso, com o resultado da patologia em mãos, surge a pergunta: irradiar logo ou observar com ressonâncias? Entre 2016 e 2021, o ROAM randomizou 78 pacientes para radioterapia de intensidade modulada (IMRT), técnica que ajusta a dose ao formato da área tratada, e 79 para observação."
    ],
    [
-    "O que o estudo fez?",
-    "O estudo internacional ROAM/EORTC-1308 randomizou 157 pacientes operados em dois grupos. Metade recebeu radioterapia, em 30 sessões, e a outra metade foi acompanhada com exames de imagem regulares."
+    "Como ler a diferença entre os grupos",
+    "A diferença foi de 15,6 pontos percentuais: em cada 100 pacientes irradiados, cerca de 16 a mais estavam livres da doença aos cinco anos. O tumor voltou em 11 dos 78 pacientes do grupo da radioterapia e em 24 dos 79 em observação. Visto pelo outro lado, 55 dos 79 pacientes em observação não tiveram recidiva durante o estudo."
    ],
    [
-    "O que encontrou?",
-    "Depois de 5 anos, cerca de 8 em cada 10 pacientes que fizeram radioterapia estavam sem sinal de volta do tumor, contra cerca de 6 em cada 10 no grupo apenas acompanhado. O risco de recidiva caiu aproximadamente pela metade com a radioterapia.\n\nO tempo até precisar de um segundo tratamento foi parecido entre os grupos, o que mostra que o acompanhamento cuidadoso também é uma estratégia segura para quem não faz radioterapia de imediato."
-   ],
-   [
-    "O que isso significa para você?",
-    "Se você teve um meningioma grau 2 retirado por completo, este estudo deve mudar as diretrizes e reforça a indicação de radioterapia. Mesmo assim, idade, localização do tumor, outros problemas de saúde e a sua preferência entram na decisão. Leve a pergunta para a sua equipe médica.\n\nEste estudo não se aplica aos meningiomas grau 1, que são a grande maioria."
+    "O que entra na decisão",
+    "Os autores recomendam considerar a radioterapia quando evitar a volta do tumor pesa mais, para o paciente, do que os possíveis efeitos tardios do tratamento. Efeitos importantes ligados à radiação ocorreram em 5 dos 66 pacientes avaliados que receberam o tratamento. As duas condutas incluem ressonâncias periódicas, que permitem agir cedo se for preciso."
    ]
   ],
   "ref": "Jenkinson MD e colaboradores. Ensaio ROAM/EORTC-1308. The Lancet, 2026. Comentário em Nature Reviews Clinical Oncology, dezembro de 2026.",
-  "data": "2026-11-28"
+  "data": "2026-11-28",
+  "modificado": "2026-12-22"
  },
  {
   "id": "progestagenos-meningioma-esfeno-orbitario",
   "tag": "Hormônios",
   "doi": "10.1111/ene.70830",
-  "titulo": "Anticoncepcionais e meningioma atrás dos olhos: o que mostra um grande estudo francês",
-  "resumo": "Dados de toda a França ligam o uso prolongado de progestagênios ao meningioma esfeno-orbitário. O risco é baixo com pílulas comuns e bem maior com doses altas.",
+  "titulo": "Meningioma esfeno-orbitário e hormônios: o tipo, a dose e o tempo de uso fazem diferença",
+  "resumo": "Um estudo nacional francês publicado em 2026 comparou 4.023 pacientes operados de meningioma esfeno-orbitário com 40.230 pessoas sem o tumor e separou o efeito de cada progestagênio.",
   "pontos": [
-   "O meningioma esfeno-orbitário fica na base do crânio, atrás dos olhos, e é rico em receptores de progesterona.",
-   "Com pílulas anticoncepcionais comuns, usadas por mais de 5 anos, o aumento de risco foi pequeno.",
-   "Progestagênios em doses altas, como o acetato de ciproterona, foram associados a um risco muito maior.",
-   "Não suspenda nenhum remédio por conta própria: converse com o seu médico."
+   "O tumor é raro: cerca de 5 cirurgias por ano para cada milhão de pessoas na França.",
+   "As pílulas de baixa dose e os progestagênios de alta dose tiveram resultados muito diferentes.",
+   "O tempo de uso contou: a associação se concentrou em quem usou por cinco anos ou mais."
   ],
   "numeros": [
    [
@@ -63,45 +59,42 @@
     "pacientes operados entre 2011 e 2023"
    ],
    [
-    "80%",
-    "dos casos eram mulheres"
+    "40.230",
+    "pessoas no grupo de comparação"
    ],
    [
-    "40.230",
-    "pessoas sem o tumor usadas para comparação"
+    "13 anos",
+    "de dados de saúde de toda a França"
    ]
   ],
   "secoes": [
    [
-    "Qual era a dúvida?",
-    "Nos últimos anos, vários estudos mostraram que o uso prolongado de alguns hormônios do tipo progesterona, em doses altas, aumenta o risco de meningioma. Os pesquisadores quiseram saber se isso também vale para as doses baixas das pílulas anticoncepcionais, olhando para um tipo específico de tumor: o esfeno-orbitário, que fica atrás dos olhos."
+    "Por que os hormônios importam neste tumor?",
+    "O meningioma esfeno-orbitário nasce na asa do osso esfenoide, na parede da órbita, e pode empurrar o olho para a frente ou comprimir o nervo óptico. Suas células têm muitos receptores de progesterona, estruturas que reconhecem esse hormônio e os progestagênios, suas versões sintéticas."
    ],
    [
-    "O que o estudo fez?",
-    "A agência francesa de medicamentos usou o banco de dados de saúde de todo o país. Comparou todas as pessoas operadas desse tipo de meningioma com pessoas da mesma idade e região sem o tumor, verificando quais remédios hormonais cada grupo tinha usado."
+    "O que muda de um medicamento para outro?",
+    "Entre as mulheres, a chance de ter sido operada foi 1,7 vez a de quem não usava, com a pílula combinada de levonorgestrel, e 2,5 vezes com a minipílula de desogestrel. Como o tumor é muito raro, isso representa poucos casos a mais. Com progestagênios de alta dose a associação foi bem mais forte: cerca de 11 vezes com nomegestrol, 12 vezes com clormadinona e 39 vezes com acetato de ciproterona, que também mostrou associação em homens. O acetato de medroxiprogesterona também apareceu associado, com uma estimativa menos precisa."
    ],
    [
-    "O que encontrou?",
-    "Pílulas combinadas com levonorgestrel e minipílulas com desogestrel foram associadas a um aumento pequeno do risco, principalmente quando usadas por 5 anos ou mais. Como esse tipo de tumor é raro, o número de casos a mais por causa da pílula é baixo.\n\nJá progestagênios em doses altas, como o acetato de ciproterona e outros usados em ginecologia, mostraram um risco muitas vezes maior. O acetato de ciproterona também aumentou o risco em homens."
-   ],
-   [
-    "O que isso significa para você?",
-    "Se você usa ou usou um desses medicamentos por muitos anos, conte isso ao seu médico. Em quem já tem um meningioma, a suspensão de progestagênios em dose alta muitas vezes faz parte do tratamento, e em alguns casos o tumor até diminui.\n\nNunca interrompa um anticoncepcional ou tratamento hormonal sem orientação: existem alternativas, e a troca deve ser planejada com o seu ginecologista."
+    "Como usar essa informação",
+    "Vale anotar o nome, a dose e os anos de uso de cada hormônio, incluindo os que já foram suspensos, e levar essa lista ao ginecologista ou ao endocrinologista e ao neurocirurgião. A troca de um anticoncepcional é planejada com o médico, sem interrupção por conta própria. Para a maioria das pessoas que usam pílulas de baixa dose, a chance de ter este tumor continua muito pequena."
    ]
   ],
   "ref": "Assureur J, Kolla E, Zureik M e colaboradores. Use of Progestogens and Risk of Sphenoorbital Meningioma: A National Case-Control Study. European Journal of Neurology, 2026.",
-  "data": "2026-11-27"
+  "data": "2026-11-27",
+  "modificado": "2026-12-22"
  },
  {
   "id": "qualidade-de-vida-apos-cirurgia",
   "tag": "Recuperação",
   "doi": "10.1007/s00701-026-07094-w",
-  "titulo": "Como fica a qualidade de vida nos 3 meses após a cirurgia de meningioma",
-  "resumo": "Estudo alemão acompanhou pacientes antes e depois da cirurgia: em 3 meses, marcha e vida social estavam recuperadas, e memória e raciocínio não pioraram.",
+  "titulo": "Os três primeiros meses depois da cirurgia de meningioma: marcha, memória e vida social",
+  "resumo": "Um estudo prospectivo alemão publicado em 2026 avaliou 23 pacientes com meningioma grau 1 antes da cirurgia, perto da alta e três meses depois.",
   "pontos": [
-   "Nas primeiras semanas, a volta às caminhadas e às tarefas do dia a dia foi progressiva.",
-   "Em 3 meses, esses pontos se recuperaram e a vida social até melhorou.",
-   "Os testes de memória e raciocínio não mostraram piora."
+   "O desempenho nos testes de passos se recuperou até o terceiro mês.",
+   "A vida social melhorou entre a avaliação perto da alta e a de três meses.",
+   "Os testes de memória e raciocínio não mostraram mudança significativa."
   ],
   "numeros": [
    [
@@ -110,41 +103,41 @@
    ],
    [
     "3",
-    "avaliações: antes, na alta e após 3 meses"
+    "avaliações de cada paciente"
+   ],
+   [
+    "3 meses",
+    "de acompanhamento após a cirurgia"
    ]
   ],
   "secoes": [
    [
-    "Qual era a dúvida?",
-    "A cirurgia costuma controlar bem o meningioma grau 1. Mas como o paciente se sente nas semanas seguintes? Consegue andar, trabalhar, pensar e conviver como antes? Essas são perguntas muito comuns."
+    "O que foi medido em cada etapa?",
+    "Em vez de olhar apenas para a ressonância, os pesquisadores do Hospital de Bayreuth mediram o desempenho em uma caminhada de 10 metros, aplicaram testes de memória e atenção e usaram questionários sobre tarefas habituais, convívio e qualidade de vida. Repetir as mesmas medidas permite comparar cada paciente com ele mesmo."
    ],
    [
-    "O que o estudo fez?",
-    "Uma equipe de neurocirurgia de Bayreuth, na Alemanha, avaliou cada paciente três vezes com uma bateria de testes: equilíbrio e marcha, memória e atenção, independência nas atividades diárias e questionários de qualidade de vida. Foi um estudo pequeno, de um único hospital."
+    "Cada função tem o seu ritmo",
+    "Perto da alta, os passos e a capacidade de cumprir as tarefas habituais estavam abaixo do nível de antes da cirurgia, o que é esperado nos primeiros dias. No terceiro mês, os passos tinham se recuperado e o convívio social estava melhor do que na alta. Memória e raciocínio se mantiveram estáveis nas três avaliações."
    ],
    [
-    "O que encontrou?",
-    "Logo depois da cirurgia, a volta à caminhada e às tarefas habituais foi progressiva. Até o terceiro mês, a marcha se recuperou, a vida social melhorou e alguns incômodos diminuíram. Os testes de memória e raciocínio ficaram estáveis em todo o período.\n\nO tamanho do tumor, o inchaço ao redor e a localização não explicaram de forma clara as diferenças entre os pacientes."
-   ],
-   [
-    "O que isso significa para você?",
-    "É esperado precisar de algumas semanas para retomar o ritmo normal após a cirurgia. A recuperação costuma ser progressiva. Como o estudo é pequeno e de um único hospital, os resultados ainda precisam ser confirmados em grupos maiores."
+    "O que ajuda a planejar a volta à rotina",
+    "O tamanho do tumor, o edema ao redor dele e a localização não tiveram relação clara com o desempenho nos testes de memória e raciocínio. Como o grupo era pequeno, os números servem como orientação geral, e o ritmo de cada pessoa é acompanhado nas revisões. Caminhar um pouco mais a cada dia e retomar as atividades por etapas são metas simples para esse período."
    ]
   ],
   "ref": "Maier N, Kleemann B, Schneider KI e colaboradores. Beyond survival: early effects of meningioma resection on health-related quality of life and neurofunctional recovery. Acta Neurochirurgica, 2026.",
   "data": "2026-11-26",
-  "modificado": "2026-12-10"
+  "modificado": "2026-12-22"
  },
  {
   "id": "inteligencia-artificial-invasao-ossea",
   "tag": "Diagnóstico",
   "doi": "10.1016/j.mri.2026.110819",
-  "titulo": "Inteligência artificial ajuda a prever se o meningioma invadiu o osso",
-  "resumo": "Um modelo treinado com ressonâncias de 438 pacientes acertou bem quando o osso NÃO estava invadido, o que pode ajudar a planejar cirurgias menores.",
+  "titulo": "Meningioma e osso do crânio: o que a inteligência artificial consegue ver na ressonância antes da cirurgia",
+  "resumo": "Um modelo de inteligência artificial avaliou ressonâncias de 438 pacientes com meningioma e se mostrou mais útil para indicar quando o osso está preservado.",
   "pontos": [
-   "Saber antes da cirurgia se o tumor invadiu o osso ajuda a planejar quanto osso retirar.",
-   "O modelo foi muito confiável para descartar invasão (acertou 96% das vezes em que disse que não havia).",
-   "Ainda é pesquisa: não está em uso na rotina."
+   "O modelo foi testado em 179 pacientes de um segundo hospital, que não participaram do treinamento.",
+   "Quando indicou osso preservado, estava certo em 96% dos casos.",
+   "Quando apontou invasão, a tomografia ou a biópsia durante a cirurgia continuou necessária para confirmar."
   ],
   "numeros": [
    [
@@ -152,33 +145,30 @@
     "pacientes em dois hospitais"
    ],
    [
-    "96%",
-    "de acerto ao descartar invasão óssea"
+    "179",
+    "pacientes no teste externo"
    ],
    [
-    "11%",
-    "dos tumores tinham invasão do osso"
+    "96%",
+    "de acerto ao indicar osso preservado"
    ]
   ],
   "secoes": [
    [
-    "Qual era a dúvida?",
-    "Alguns meningiomas invadem o osso do crânio. Quando isso acontece, o cirurgião precisa retirar também a parte do osso afetada. Hoje essa avaliação antes da cirurgia depende muito da interpretação visual dos exames."
+    "Por que o osso entra no planejamento?",
+    "O meningioma nasce nas meninges, as membranas que ficam entre o cérebro e o crânio, e em alguns casos cresce para dentro do osso. Retirar osso de menos pode deixar tumor, e retirar demais aumenta a reconstrução. Por isso o neurocirurgião procura definir esse limite antes de operar."
    ],
    [
-    "O que o estudo fez?",
-    "Pesquisadores chineses treinaram um programa de inteligência artificial com três tipos de imagem da ressonância e testaram o resultado em pacientes de outro hospital, que o programa nunca tinha visto."
+    "Como o programa foi testado",
+    "A equipe usou três sequências da ressonância: T1 com contraste, T2 e difusão, que mede o movimento da água nos tecidos. O modelo aprendeu com pacientes de um hospital e depois foi avaliado em outro, uma etapa que mostra se o resultado se mantém fora do lugar onde foi criado. Ele identificou 75% dos tumores com invasão e 77% dos que não tinham."
    ],
    [
-    "O que encontrou?",
-    "O modelo foi melhor do que métodos anteriores e, principalmente, muito confiável para dizer quando o osso não estava invadido. Quando ele apontava invasão, havia mais alarmes falsos, então esses casos ainda precisam de confirmação com tomografia ou durante a cirurgia."
-   ],
-   [
-    "O que isso significa para você?",
-    "No futuro, ferramentas assim podem ajudar a planejar cirurgias mais precisas. Por enquanto, a avaliação do osso continua sendo feita com ressonância, tomografia e a experiência da equipe."
+    "O que significa acertar 96%?",
+    "No hospital do teste, só 11% dos tumores tinham invasão óssea, ou seja, 89% já tinham o osso preservado. O número de 96% deve ser lido a partir daí: o programa acrescenta segurança a uma situação que já era a mais comum. É um apoio ao planejamento, que se soma à tomografia e à avaliação do cirurgião, e abre caminho para cirurgias que preservem mais osso saudável."
    ]
   ],
   "ref": "Wei Z, Hu W, Tang F e colaboradores. Multicenter external validation of a multimodal MRI deep-learning model to predict meningioma bone invasion. Magnetic Resonance Imaging, 2026.",
-  "data": "2026-11-25"
+  "data": "2026-11-25",
+  "modificado": "2026-12-22"
  }
 ]

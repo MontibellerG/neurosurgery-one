@@ -43,20 +43,20 @@ C = {
  perguntas=['¿Está indicada la prueba de punción lumbar en mi caso?', '¿Cuáles de mis síntomas tienen más probabilidad de mejorar con la válvula?']),
 
 'radioterapia-meningioma-atipico-roam': dict(
- texto='Este es el primer ensayo aleatorizado sobre el tema y responde a una pregunta antigua: en el meningioma de grado 2 extirpado por completo, la radioterapia poco después de la cirugía reduce la probabilidad de que el tumor reaparezca. Es una información que fortalece el tratamiento de estos pacientes. La indicación sigue siendo individual, teniendo en cuenta la localización, la edad y la salud de cada persona, y se decide junto con el equipo de radioterapia.', 
- perguntas=['¿Mi tumor fue de grado 2 y se extirpó por completo?', '¿Cuáles son los beneficios y los efectos esperados de la radioterapia en mi caso?']),
+ texto='Con el meningioma de grado 2 totalmente extirpado, la conversación pasa a ser cómo mantener ese buen resultado. El ROAM da una base sólida para la decisión, porque la radioterapia aumentó la proporción de pacientes libres de enfermedad a los cinco años. El estudio también muestra que la mayoría de los pacientes en observación no tuvo recidiva. Por eso analizo el informe de patología, la resonancia posoperatoria y las prioridades de cada persona, y definimos el plan junto con el oncólogo radioterápico.', 
+ perguntas=['¿La resonancia después de la cirugía confirma la extirpación completa?', 'En mi caso, ¿qué pesa a favor de la radioterapia y qué pesa a favor de la observación?']),
 
 'progestagenos-meningioma-esfeno-orbitario': dict(
- texto='El meningioma esfeno-orbitario es uno de los más sensibles a las hormonas, por eso siempre pregunto por el uso actual y pasado de progestágenos, sobre todo en dosis altas, como el acetato de ciproterona. Ese conocimiento cambió el tratamiento: suspender la hormona, cuando es posible y junto con el ginecólogo, puede frenar el crecimiento y a veces reducir el tumor. Cuando la cirugía está indicada, alivia la compresión sobre el ojo y el nervio óptico.', 
- perguntas=['¿Las hormonas que uso o usé pueden tener relación con mi meningioma?', 'Si suspendo la hormona, ¿cuándo repetimos la resonancia?']),
+ texto='Una lista completa de las hormonas ya usadas, con dosis y tiempo de uso, ayuda mucho en la evaluación del meningioma esfeno-orbitario. Cuando en esa historia hay un progestágeno de dosis alta, conversamos con el ginecólogo o el endocrinólogo sobre alternativas, y en algunos pacientes el tumor se estabiliza o disminuye tras la suspensión. También evaluamos la visión y la posición del ojo. Si la cirugía es el mejor camino, el objetivo es proteger el nervio óptico y aliviar la presión en la órbita.', 
+ perguntas=['¿Cuáles de las hormonas que ya usé son de dosis alta?', '¿Necesito una evaluación de la visión antes de definir el tratamiento?']),
 
 'qualidade-de-vida-apos-cirurgia': dict(
- texto='Este estudio trae un mensaje positivo: tres meses después de la cirugía de meningioma, los pacientes habían retomado las actividades cotidianas, la vida social mejoró y las pruebas de memoria y razonamiento no empeoraron. La recuperación es progresiva, y acordamos con cada paciente la vuelta al trabajo, a la conducción y al ejercicio según su evolución.', 
- perguntas=['¿Cuándo puedo volver a trabajar, conducir y hacer ejercicio?']),
+ texto='Organizar la recuperación por etapas ayuda al paciente y a la familia a percibir el progreso. En las primeras semanas, la atención está en la marcha, el sueño y la cicatrización; después, en la vuelta al trabajo, a la conducción y al ejercicio, según la evolución de cada uno. Es alentador ver que, en este estudio, la memoria y el razonamiento se mantuvieron estables y la vida social mejoró hasta el tercer mes. Cuando es necesario, la fisioterapia ayuda a recuperar la confianza para caminar.', 
+ perguntas=['¿Qué metas son realistas para mi primer mes?', '¿La fisioterapia puede ayudarme en la recuperación?']),
 
 'inteligencia-artificial-invasao-ossea': dict(
- texto='Saber antes de la cirugía si el meningioma invadió el hueso ayuda a planificar exactamente cuánto hueso retirar y cómo reconstruir el cráneo. Hoy hacemos esa evaluación con resonancia y tomografía, confirmada durante la operación. La inteligencia artificial debería hacer esa planificación aún más precisa, ayudando a preservar el hueso sano siempre que sea posible.', 
- perguntas=['¿Necesitaré una tomografía además de la resonancia?', 'Si hay que retirar hueso, ¿cómo será la reconstrucción?']),
+ texto='Preservar el hueso sano y retirar todo el hueso enfermo son objetivos que van juntos en la cirugía del meningioma. La resonancia muestra bien el tumor y la tomografía detalla el hueso, y la combinación de las dos orienta el tamaño de la apertura y el tipo de reconstrucción. Veo la inteligencia artificial como una segunda lectura de esos exámenes, que puede reforzar la planificación. La confirmación final llega durante la operación y con el análisis de patología.', 
+ perguntas=['¿Mis exámenes muestran alguna alteración en el hueso junto al tumor?', '¿Qué material se usaría si necesito una reconstrucción del cráneo?']),
 
 'radioterapia-pela-segunda-vez': dict(
  texto='Cuando un meningioma reaparece después de la radioterapia, todavía hay caminos de tratamiento. Esta revisión muestra que un segundo curso de radiación controló cerca de la mitad de los tumores, y puede combinarse con una nueva cirugía. La elección tiene en cuenta el grado del tumor, la localización y el tiempo desde la primera radioterapia, y se hace junto con el equipo de radioterapia para equilibrar el control del tumor y la protección del cerebro.', 

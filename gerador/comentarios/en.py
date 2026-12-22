@@ -43,20 +43,20 @@ C = {
  perguntas=['Is the lumbar tap test indicated in my case?', 'Which of my symptoms are most likely to improve with a shunt?']),
 
 'radioterapia-meningioma-atipico-roam': dict(
- texto="This is the first randomised trial on the subject and it answers a long-standing question: in a grade 2 meningioma that has been completely removed, radiotherapy soon after surgery lowers the chance of the tumour coming back. It is information that strengthens the treatment of these patients. The decision remains individual, taking into account location, age and each person's health, and is made together with the radiotherapy team.", 
- perguntas=['Was my tumour grade 2, and was it completely removed?', 'What are the expected benefits and effects of radiotherapy in my case?']),
+ texto="With a grade 2 meningioma completely removed, the conversation turns to how to maintain that good result. ROAM gives a solid basis for the decision, because radiotherapy increased the proportion of patients free of disease at five years. The study also shows that most patients under observation had no recurrence. That is why I review the pathology report, the postoperative MRI and each person's priorities, and we define the plan together with the radiation oncologist.", 
+ perguntas=['Does the MRI after surgery confirm complete removal?', 'In my case, what favors radiotherapy and what favors observation?']),
 
 'progestagenos-meningioma-esfeno-orbitario': dict(
- texto='Spheno-orbital meningioma is one of the most hormone-sensitive types, which is why I always ask about current and past use of progestogens, especially in high doses, such as cyproterone acetate. This knowledge has changed treatment: stopping the hormone, when possible and together with the gynaecologist, can slow growth and sometimes shrink the tumour. When surgery is needed, it relieves pressure on the eye and the optic nerve.', 
- perguntas=['Could the hormones I use or have used be related to my meningioma?', 'If I stop the hormone, when should we repeat the MRI?']),
+ texto='A complete list of the hormones already used, with dose and duration, helps a great deal when assessing spheno-orbital meningioma. When that history includes a high-dose progestogen, we talk with the gynecologist or endocrinologist about alternatives, and in some patients the tumor stabilizes or shrinks after it is stopped. We also assess vision and the position of the eye. If surgery is the best path, the goal is to protect the optic nerve and relieve pressure in the orbit.', 
+ perguntas=['Which of the hormones I have used are high-dose?', 'Do I need an eye examination before treatment is decided?']),
 
 'qualidade-de-vida-apos-cirurgia': dict(
- texto='This study brings a positive message: three months after meningioma surgery, patients had resumed their everyday activities, their social life had improved and tests of memory and thinking had not worsened. Recovery is gradual, and we agree with each patient on returning to work, driving and exercise according to their progress.', 
- perguntas=['When can I go back to work, driving and exercise?']),
+ texto="Organizing recovery in stages helps patients and families see the progress. In the first weeks, attention is on walking, sleep and wound healing; later, on the return to work, driving and exercise, according to each person's progress. It is encouraging to see that, in this study, memory and thinking remained stable and social life improved by the third month. When necessary, physiotherapy helps rebuild confidence in walking.", 
+ perguntas=['Which goals are realistic for my first month?', 'Could physiotherapy help my recovery?']),
 
 'inteligencia-artificial-invasao-ossea': dict(
- texto='Knowing before surgery whether a meningioma has invaded the bone helps plan exactly how much bone to remove and how to reconstruct the skull. Today we assess this with MRI and CT, confirmed during the operation. Artificial intelligence should make this planning even more precise, helping to spare healthy bone whenever possible.', 
- perguntas=['Will I need a CT scan as well as an MRI?', 'If bone has to be removed, how will it be reconstructed?']),
+ texto='Preserving healthy bone and removing all the diseased bone are goals that go together in meningioma surgery. MRI shows the tumor well and CT details the bone, and combining the two guides the size of the opening and the type of reconstruction. I see artificial intelligence as a second reading of these scans, one that can strengthen the planning. Final confirmation comes during the operation and from the pathology analysis.', 
+ perguntas=['Do my scans show any change in the bone next to the tumor?', 'Which material would be used if I need skull reconstruction?']),
 
 'radioterapia-pela-segunda-vez': dict(
  texto='When a meningioma returns after radiotherapy, there are still treatment paths. This review shows that a second course of radiation controlled about half of the tumours, and it can be combined with further surgery. The choice takes into account the tumour grade, its location and the time since the first radiotherapy, and is made together with the radiotherapy team to balance tumour control and protection of the brain.', 

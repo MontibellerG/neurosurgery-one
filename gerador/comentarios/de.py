@@ -43,20 +43,20 @@ C = {
  perguntas=['Ist der Lumbalpunktionstest bei mir sinnvoll?', 'Welche meiner Beschwerden bessern sich mit einem Shunt am ehesten?']),
 
 'radioterapia-meningioma-atipico-roam': dict(
- texto='Dies ist die erste randomisierte Studie zu diesem Thema, und sie beantwortet eine alte Frage: Beim vollständig entfernten Meningeom Grad 2 senkt eine Strahlentherapie kurz nach der Operation die Wahrscheinlichkeit, dass der Tumor wiederkommt. Diese Erkenntnis stärkt die Behandlung dieser Patienten. Die Entscheidung bleibt individuell, berücksichtigt Lage, Alter und Gesundheit jedes Menschen und wird gemeinsam mit der Strahlentherapie getroffen.', 
- perguntas=['War mein Tumor Grad 2 und wurde er vollständig entfernt?', 'Welchen Nutzen und welche Wirkungen sind von einer Strahlentherapie in meinem Fall zu erwarten?']),
+ texto='Ist ein Meningeom Grad 2 vollständig entfernt, geht es im Gespräch darum, dieses gute Ergebnis zu erhalten. ROAM bietet dafür eine solide Grundlage, denn die Strahlentherapie erhöhte den Anteil der Patienten, die nach fünf Jahren krankheitsfrei waren. Die Studie zeigt auch, dass die meisten beobachteten Patienten kein Rezidiv hatten. Deshalb prüfe ich den pathologischen Befund, das MRT nach der Operation und die Prioritäten jedes Menschen, und wir legen den Plan gemeinsam mit der Strahlentherapie fest.', 
+ perguntas=['Bestätigt das MRT nach der Operation die vollständige Entfernung?', 'Was spricht in meinem Fall für die Strahlentherapie und was für die Beobachtung?']),
 
 'progestagenos-meningioma-esfeno-orbitario': dict(
- texto='Das sphenoorbitale Meningeom gehört zu den hormonempfindlichsten Formen, deshalb frage ich immer nach der aktuellen und früheren Einnahme von Gestagenen, vor allem in hoher Dosis wie Cyproteronacetat. Dieses Wissen hat die Behandlung verändert: Das Absetzen des Hormons, wenn möglich und gemeinsam mit der Frauenärztin oder dem Frauenarzt, kann das Wachstum bremsen und den Tumor manchmal verkleinern. Ist eine Operation nötig, entlastet sie Auge und Sehnerv.', 
- perguntas=['Können die Hormone, die ich nehme oder genommen habe, mit meinem Meningeom zusammenhängen?', 'Wann wiederholen wir die MRT, wenn ich das Hormon absetze?']),
+ texto='Eine vollständige Liste der bisher eingenommenen Hormone mit Dosis und Dauer hilft bei der Beurteilung des sphenoorbitalen Meningeoms sehr. Gehört ein hoch dosiertes Gestagen zu dieser Vorgeschichte, besprechen wir mit der Gynäkologie oder Endokrinologie Alternativen, und bei einigen Patienten bleibt der Tumor nach dem Absetzen stabil oder wird kleiner. Wir prüfen auch das Sehen und die Stellung des Auges. Ist die Operation der beste Weg, wollen wir den Sehnerv schützen und den Druck in der Augenhöhle senken.', 
+ perguntas=['Welche der Hormone, die ich genommen habe, sind hoch dosiert?', 'Brauche ich eine Augenuntersuchung, bevor die Behandlung festgelegt wird?']),
 
 'qualidade-de-vida-apos-cirurgia': dict(
- texto='Diese Studie hat eine positive Botschaft: Drei Monate nach der Meningeom-Operation hatten die Patienten ihren Alltag wieder aufgenommen, das soziale Leben hatte sich verbessert, und Gedächtnis- und Denktests hatten sich nicht verschlechtert. Die Erholung verläuft schrittweise, und mit jedem Patienten stimmen wir die Rückkehr zu Arbeit, Autofahren und Sport nach dem individuellen Verlauf ab.', 
- perguntas=['Wann kann ich wieder arbeiten, Auto fahren und Sport treiben?']),
+ texto='Die Erholung in Etappen zu gliedern, hilft Patienten und Familien, den Fortschritt zu erkennen. In den ersten Wochen geht es um Gehen, Schlaf und Wundheilung, danach um die Rückkehr zu Arbeit, Autofahren und Sport, je nach persönlichem Verlauf. Ermutigend ist, dass Gedächtnis und Denken in dieser Studie stabil blieben und sich das soziale Leben bis zum dritten Monat verbesserte. Wenn nötig, hilft Physiotherapie dabei, wieder Vertrauen beim Gehen zu gewinnen.', 
+ perguntas=['Welche Ziele sind für meinen ersten Monat realistisch?', 'Kann Physiotherapie meine Erholung unterstützen?']),
 
 'inteligencia-artificial-invasao-ossea': dict(
- texto='Zu wissen, ob ein Meningeom in den Knochen eingewachsen ist, hilft schon vor der Operation zu planen, wie viel Knochen entfernt und wie der Schädel wiederhergestellt wird. Heute beurteilen wir das mit MRT und CT und bestätigen es während der Operation. Künstliche Intelligenz dürfte diese Planung noch genauer machen und helfen, gesunden Knochen wann immer möglich zu erhalten.', 
- perguntas=['Brauche ich zusätzlich zur MRT eine CT?', 'Wie wird der Schädel wiederhergestellt, falls Knochen entfernt werden muss?']),
+ texto='Gesunden Knochen zu erhalten und den erkrankten vollständig zu entfernen, gehört in der Meningeomchirurgie zusammen. Das MRT zeigt den Tumor gut, das CT zeigt den Knochen im Detail, und beide zusammen bestimmen die Größe der Öffnung und die Art der Rekonstruktion. Künstliche Intelligenz sehe ich als zweite Befundung dieser Aufnahmen, die die Planung stärken kann. Die endgültige Bestätigung liefern die Operation und die pathologische Untersuchung.', 
+ perguntas=['Zeigen meine Aufnahmen eine Veränderung am Knochen neben dem Tumor?', 'Welches Material würde verwendet, wenn ich eine Schädelrekonstruktion brauche?']),
 
 'radioterapia-pela-segunda-vez': dict(
  texto='Wenn ein Meningeom nach einer Strahlentherapie wiederkommt, gibt es weiterhin Behandlungswege. Diese Übersichtsarbeit zeigt, dass eine zweite Bestrahlung etwa die Hälfte der Tumoren kontrollierte, und sie lässt sich mit einer erneuten Operation kombinieren. Die Entscheidung berücksichtigt Tumorgrad, Lage und den Abstand zur ersten Bestrahlung und wird gemeinsam mit der Strahlentherapie getroffen, um Tumorkontrolle und Schutz des Gehirns abzuwägen.', 
