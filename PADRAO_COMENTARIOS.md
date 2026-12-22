@@ -5,12 +5,12 @@ Vale para todo texto em que o Dr. fala em primeira pessoa no site, em todas as l
 
 ## Formato neste site
 
-- Cada artigo de "Novidades da pesquisa" pode ter um quadro **"Comentário do Dr. Guilherme Ramina Montibeller"**.
+- Todo artigo de "Novidades da pesquisa" só vai ao ar com um quadro **"Comentário do Dr. Guilherme Ramina Montibeller"**.
 - Texto livre em 1 ou 2 parágrafos, de **45 a 100 palavras**, sem subtítulos fixos.
 - **Perguntas opcionais, de 1 a 3**, que o paciente leva à avaliação.
 - O quadro fica no fim do artigo, no lugar da seção genérica "O que isso significa para você?", que deixa de aparecer quando o comentário está aprovado.
 - Os comentários ficam em `gerador/comentarios/pt.py` (traduções em `en.py`, `es.py`, `de.py`, com o mesmo id do artigo).
-- `status="proposto"`: rascunho para revisão, não aparece no site. `status="aprovado"`: revisado pelo Dr., vai ao ar.
+- `status="proposto"`: rascunho para revisão; nem ele nem o artigo aparecem no site. `status="aprovado"`: revisado pelo Dr., vai ao ar.
 - A tradução só aparece quando o português está aprovado. Cada língua é escrita na própria língua, não traduzida palavra por palavra.
 
 ## Regras

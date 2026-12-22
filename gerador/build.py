@@ -1,5 +1,6 @@
 # Gera o site estático em ../site a partir dos arquivos de conteúdo.  Uso: python3 build.py
 # Português fica na raiz do site; inglês, espanhol e alemão em /en, /es e /de.
+# Artigo só vai ao ar com o comentário do Dr. aprovado e nas 4 línguas (regra de 22/12/2026).
 # Artigos com data futura não são publicados até o dia (a data de hoje pode ser forçada com HOJE=AAAA-MM-DD).
 import os, sys, json, html, importlib, datetime
 AQUI = os.path.dirname(os.path.abspath(__file__))
@@ -39,7 +40,7 @@ def artigos(lang, slug):
         except ModuleNotFoundError:
             FALTANDO.append(f"artigos.{lang}_{ARQ[slug]}"); tr = {}
         lst = [dict(tr[a["id"]], **{k: a[k] for k in ("data", "modificado", "doi") if k in a}) for a in pt if a["id"] in tr]
-    lst = [a for a in lst if a["data"] <= HOJE]
+    lst = [a for a in lst if a["data"] <= HOJE and liberado(a["id"])]
     return sorted(lst, key=publicado, reverse=True)
 
 # ---------------- comentário assinado do Dr. (ver PADRAO_COMENTARIOS.md) ----------------
@@ -56,6 +57,9 @@ def comentario(lang, aid):
     pt = comentarios("pt").get(aid)
     if not pt or pt.get("status") != "aprovado": return None
     return pt if lang == "pt" else comentarios(lang).get(aid)
+def liberado(aid):
+    """Artigo sem comentário aprovado do Dr. fica fora do site em todas as línguas (Dr. Montibeller, 22/12/2026)."""
+    return (comentarios("pt").get(aid) or {}).get("status") == "aprovado"
 
 def ultima(arts):
     """Data da novidade mais recente, para o <lastmod> do sitemap."""
@@ -494,6 +498,9 @@ def checar_comentarios():
         for aid, c in comentarios(lang).items():
             txt = c["texto"]; low = txt.lower(); n = len(txt.split())
             if aid not in ids: erros.append(f"{lang}/{aid}: id não existe nos artigos")
+            if lang != "pt" and aid not in comentarios("pt"): erros.append(f"{lang}/{aid}: tradução sem comentário em português")
+            if lang == "pt" and c.get("status") == "aprovado":
+                erros += [f"{l}/{aid}: comentário aprovado sem tradução" for l in LANGS if aid not in comentarios(l)]
             if lang == "pt" and c.get("status") not in ("proposto", "aprovado"): erros.append(f"pt/{aid}: status inválido")
             if not 45 <= n <= 100: erros.append(f"{lang}/{aid}: {n} palavras (use 45 a 100)")
             if len(txt.split("\n\n")) > 2: erros.append(f"{lang}/{aid}: mais de 2 parágrafos")
@@ -551,6 +558,8 @@ if __name__ == "__main__":
         f.write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(f"<url><loc>{u}</loc>" + (f"<lastmod>{m}</lastmod>" if m else "") + "</url>\n" for u, m in PAGINAS) + "</urlset>\n")
     with open(os.path.join(OUT, "robots.txt"), "w") as f:
         f.write(f"User-agent: *\nAllow: /\nSitemap: {SITE}sitemap.xml\n")
+    espera = [a["id"] for d in ARQ.values() for a in importlib.import_module(f"artigos.pt_{d}").A if not liberado(a["id"])]
+    if espera: print("Fora do site, aguardando o comentário aprovado do Dr.:", ", ".join(espera))
     if FALTANDO: print("Ainda sem tradução (usando português):", ", ".join(sorted(set(FALTANDO))))
     checar_pronto()
     checar_comentarios()
