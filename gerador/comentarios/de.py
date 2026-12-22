@@ -522,10 +522,6 @@ C = {
  texto='Bei etwa 1 von 8 Kindern versagte der Shunt im ersten Monat, häufiger, wenn er erneuert wurde. Wir erklären den Familien die Warnzeichen wie Erbrechen, Schläfrigkeit, Reizbarkeit oder eine gespannte Fontanelle. Früh erkannt, werden diese Probleme rasch behoben, und dem Kind geht es wieder gut.', 
  perguntas=['Auf welche Warnzeichen sollte ich in den ersten Wochen achten?']),
 
-'hidrocefalia-comunicante-derivacao-lombar': dict(
- texto='Beim kommunizierenden Hydrozephalus hatte der lumboperitoneale Shunt, der Hirnwasser aus der Lendenwirbelsäule in den Bauchraum leitet, mehr günstige Ergebnisse und weniger Komplikationen als der ventrikuloperitoneale Shunt. Die Wahl hängt von der Ursache des Hydrozephalus und der Anatomie der Wirbelsäule ab. Mehr als eine gute Alternative zu haben, erlaubt, jedem Menschen den sichersten Weg anzubieten.', 
- perguntas=['Ist ein lumboperitonealer Shunt für mich eine Option?']),
-
 'valvula-com-antibiotico-basics': dict(
  texto='In einer großen randomisierten Studie senkte der antibiotikabeschichtete Katheter Shuntinfektionen von 6% auf 2%; der silberbeschichtete Katheter brachte diesen Vorteil nicht. Die Infektion ist eine der wichtigsten Komplikationen eines Shunts, und Vorbeugung ist immer besser. Das Material gut zu wählen, ist ein einfacher Weg, den Patienten schon bei der ersten Operation zu schützen.', 
  perguntas=['Welcher Kathetertyp wird bei meinem Shunt verwendet?']),

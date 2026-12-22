@@ -522,10 +522,6 @@ C = {
  texto='About 1 in 8 children had shunt failure in the first month, more often when the shunt was being replaced. We guide families on the warning signs, such as vomiting, drowsiness, irritability or a tense soft spot. Recognized early, these problems are corrected quickly, and the child is well again.', 
  perguntas=['Which warning signs should I watch for in the first weeks?']),
 
-'hidrocefalia-comunicante-derivacao-lombar': dict(
- texto="In communicating hydrocephalus, the lumboperitoneal shunt, which drains cerebrospinal fluid from the lower spine to the abdomen, had more favorable results and fewer complications than the ventriculoperitoneal shunt. The choice depends on the cause of the hydrocephalus and the anatomy of each patient's spine. Having more than one good alternative allows us to offer the safest path for each person.", 
- perguntas=['Is a lumboperitoneal shunt an option for me?']),
-
 'valvula-com-antibiotico-basics': dict(
  texto='In a large randomized study, the antibiotic-impregnated catheter reduced shunt infection from 6% to 2%; the silver catheter did not bring this advantage. Infection is one of the most important complications of a shunt, and prevention is always better. Choosing the material well is a simple way to protect the patient from the very first operation.', 
  perguntas=['What type of catheter will be used in my shunt?']),

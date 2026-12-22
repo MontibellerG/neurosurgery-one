@@ -662,11 +662,6 @@ C = {
  texto='Cerca de 1 em cada 8 crianças teve falha da válvula no primeiro mês, mais vezes quando a válvula era recolocada. Orientamos a família sobre os sinais de alerta, como vômitos, sonolência, irritabilidade ou moleira tensa. Reconhecidos cedo, esses problemas são corrigidos com rapidez, e a criança volta a ficar bem.', 
  perguntas=['Quais sinais de alerta devo observar nas primeiras semanas?']),
 
-'hidrocefalia-comunicante-derivacao-lombar': dict(
- status='aprovado', 
- texto='Na hidrocefalia comunicante, a derivação lomboperitoneal, que drena o líquor da coluna lombar para o abdome, teve mais resultados favoráveis e menos complicações do que a ventriculoperitoneal. A escolha depende da causa da hidrocefalia e da anatomia da coluna de cada paciente. Ter mais de uma boa alternativa permite oferecer o caminho mais seguro para cada pessoa.', 
- perguntas=['A derivação lomboperitoneal é uma opção para mim?']),
-
 'valvula-com-antibiotico-basics': dict(
  status='aprovado', 
  texto='Em um grande estudo randomizado, o cateter impregnado de antibióticos reduziu a infecção da válvula de 6% para 2%; o cateter com prata não trouxe essa vantagem. A infecção é uma das complicações mais importantes da válvula, e prevenir é sempre melhor. Escolher bem o material é uma forma simples de proteger o paciente desde a primeira cirurgia.', 

@@ -522,10 +522,6 @@ C = {
  texto='Cerca de 1 de cada 8 niños tuvo falla de la válvula en el primer mes, más a menudo cuando la válvula se recolocaba. Orientamos a la familia sobre las señales de alerta, como vómitos, somnolencia, irritabilidad o fontanela tensa. Reconocidos temprano, estos problemas se corrigen con rapidez, y el niño vuelve a estar bien.', 
  perguntas=['¿Qué señales de alerta debo observar en las primeras semanas?']),
 
-'hidrocefalia-comunicante-derivacao-lombar': dict(
- texto='En casos de hidrocefalia comunicante, la derivación lumboperitoneal, que drena el líquido cefalorraquídeo de la columna lumbar al abdomen, tuvo más resultados favorables y menos complicaciones que la ventriculoperitoneal. La elección depende de la causa de la hidrocefalia y de la anatomía de la columna de cada paciente. Tener más de una buena alternativa permite ofrecer el camino más seguro para cada persona.', 
- perguntas=['¿La derivación lumboperitoneal es una opción para mí?']),
-
 'valvula-com-antibiotico-basics': dict(
  texto='En un gran estudio aleatorizado, el catéter impregnado de antibióticos redujo la infección de la válvula del 6% al 2%; el catéter con plata no trajo esa ventaja. La infección es una de las complicaciones más importantes de la válvula, y prevenir siempre es mejor. Elegir bien el material es una forma sencilla de proteger al paciente desde la primera cirugía.', 
  perguntas=['¿Qué tipo de catéter se usará en mi válvula?']),
