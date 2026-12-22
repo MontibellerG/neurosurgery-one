@@ -5,6 +5,7 @@ DATA = "2026-12-22"          # publicação
 MODIFICADO = "2026-12-22"    # mude ao revisar o texto
 # DOI de cada estudo, do mais recente ao mais antigo, e o endereço do resumo no gmontibeller.com em cada língua.
 _G = "https://gmontibeller.com/"
+MENINGIOMAS = "https://meningiomas.com.br/cirurgia-5-ala"  # página para pacientes no site irmão (só em português)
 ESTUDOS = [
  ("10.1227/neu.0000000000004209", dict(pt=_G+"publicacoes/5-ala-classificacao-binaria-simpson-meningioma/", en=_G+"en/publications/5-ala-binary-classification-simpson-meningioma/",
    es=_G+"es/publicaciones/5-ala-binary-classification-simpson-meningioma/", de=_G+"de/publikationen/5-ala-binary-classification-simpson-meningioma/")),
@@ -33,7 +34,7 @@ C = {
  perg_h="Perguntas para levar à avaliação",
  perguntas=["A fluorescência com 5-ALA é indicada para o meu tumor?", "Que grau de retirada é possível na localização do meu meningioma?", "Como o resultado da cirurgia vai orientar o meu acompanhamento?"],
  est_h="Os estudos desta página", est_p="Trabalhos do {a}, que introduziu a cirurgia de meningioma com 5-ALA no Instituto de Neurologia de Curitiba (INC) em 2018, e da equipe do INC.",
- resumo_link="Resumo em gmontibeller.com", rev_link="Revisão de 9 estudos sobre o 5-ALA no meningioma", pro_link="Resumo técnico para profissionais",
+ resumo_link="Resumo em gmontibeller.com", rev_link="Revisão de 9 estudos sobre o 5-ALA no meningioma", pro_link="Resumo técnico para profissionais", men_link="Guia para pacientes sobre o 5-ALA em meningiomas.com.br",
  saiba="Como funciona a cirurgia com 5-ALA", guia_frase='A <a href="{u}">fluorescência com 5-ALA</a> ajuda a ver o tumor durante a operação.'),
 "en": dict(
  titulo="Meningioma surgery with 5-ALA: how fluorescence helps the surgeon see the tumor",
@@ -54,7 +55,7 @@ C = {
  perg_h="Questions to bring to your assessment",
  perguntas=["Is 5-ALA fluorescence suitable for my tumor?", "What degree of removal is possible where my meningioma is?", "How will the result of surgery guide my follow-up?"],
  est_h="The studies behind this page", est_p="Work by {a}, who introduced 5-ALA meningioma surgery at the Instituto de Neurologia de Curitiba (INC), Brazil, in 2018, and the INC team.",
- resumo_link="Summary at gmontibeller.com", rev_link="Review of 9 studies on 5-ALA in meningioma", pro_link="Technical summary for professionals",
+ resumo_link="Summary at gmontibeller.com", rev_link="Review of 9 studies on 5-ALA in meningioma", pro_link="Technical summary for professionals", men_link="Patient guide to 5-ALA at meningiomas.com.br (in Portuguese)",
  saiba="How surgery with 5-ALA works", guia_frase='<a href="{u}">5-ALA fluorescence</a> helps the surgeon see the tumor during the operation.'),
 "es": dict(
  titulo="Cirugía del meningioma con 5-ALA: cómo la fluorescencia ayuda a ver el tumor",
@@ -75,7 +76,7 @@ C = {
  perg_h="Preguntas para llevar a la evaluación",
  perguntas=["¿Está indicada la fluorescencia con 5-ALA para mi tumor?", "¿Qué grado de extirpación es posible en la localización de mi meningioma?", "¿Cómo orientará el resultado de la cirugía mi seguimiento?"],
  est_h="Los estudios de esta página", est_p="Trabajos del {a}, que introdujo la cirugía del meningioma con 5-ALA en el Instituto de Neurologia de Curitiba (INC), Brasil, en 2018, y del equipo del INC.",
- resumo_link="Resumen en gmontibeller.com", rev_link="Revisión de 9 estudios sobre el 5-ALA en el meningioma", pro_link="Resumen técnico para profesionales",
+ resumo_link="Resumen en gmontibeller.com", rev_link="Revisión de 9 estudios sobre el 5-ALA en el meningioma", pro_link="Resumen técnico para profesionales", men_link="Guía para pacientes sobre el 5-ALA en meningiomas.com.br (en portugués)",
  saiba="Cómo funciona la cirugía con 5-ALA", guia_frase='La <a href="{u}">fluorescencia con 5-ALA</a> ayuda a ver el tumor durante la operación.'),
 "de": dict(
  titulo="Meningeom-Operation mit 5-ALA: Wie Fluoreszenz hilft, den Tumor zu sehen",
@@ -96,7 +97,7 @@ C = {
  perg_h="Fragen für das Arztgespräch",
  perguntas=["Ist die 5-ALA-Fluoreszenz für meinen Tumor geeignet?", "Welcher Grad der Entfernung ist bei der Lage meines Meningeoms möglich?", "Wie wird das Operationsergebnis meine Nachsorge bestimmen?"],
  est_h="Die Studien zu dieser Seite", est_p="Arbeiten aus dem Instituto de Neurologia de Curitiba (INC), Brasilien, von {a}, der die Meningeom-Operation mit 5-ALA dort 2018 eingeführt hat, und dem INC-Team.",
- resumo_link="Zusammenfassung auf gmontibeller.com", rev_link="Übersicht über 9 Studien zu 5-ALA beim Meningeom", pro_link="Fachliche Zusammenfassung",
+ resumo_link="Zusammenfassung auf gmontibeller.com", rev_link="Übersicht über 9 Studien zu 5-ALA beim Meningeom", pro_link="Fachliche Zusammenfassung", men_link="Patientenratgeber zu 5-ALA auf meningiomas.com.br (auf Portugiesisch)",
  saiba="So funktioniert die Operation mit 5-ALA", guia_frase='Die <a href="{u}">5-ALA-Fluoreszenz</a> hilft, den Tumor während der Operation zu sehen.'),
 }
 # Quadro técnico na página de profissionais (perola extra de meningiomas).
