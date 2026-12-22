@@ -55,7 +55,7 @@ C = {
 
 'monitorizacao-intraoperatoria': dict(
  status='aprovado', 
- texto='A monitorização da audição durante a descompressão microvascular avisa o cirurgião a tempo de corrigir uma manobra, e este estudo confirma que ela funciona. Por isso usamos de rotina os potenciais evocados auditivos e a monitorização do nervo facial, acompanhados em tempo real por um neurofisiologista. Com essa proteção, a perda auditiva é pouco comum, e cerca de 95% dos pacientes ficam livres do espasmo a longo prazo.', 
+ texto='A monitorização da audição durante a descompressão microvascular avisa o cirurgião a tempo de corrigir uma manobra, e este estudo confirma que ela funciona. Por isso usamos de rotina os potenciais evocados auditivos e a resposta lateral do nervo facial, acompanhados em tempo real por um neurofisiologista. Com essa proteção, a perda auditiva é pouco comum, e cerca de 95% dos pacientes ficam livres do espasmo a longo prazo.', 
  perguntas=['A minha cirurgia terá monitorização neurofisiológica?', 'Preciso fazer uma audiometria antes da cirurgia?']),
 
 'escore-de-sucesso-da-endoscopia-criancas': dict(
@@ -499,8 +499,8 @@ C = {
 
 'prever-recidiva': dict(
  status='aprovado', 
- texto='O espasmo voltou em cerca de 12% dos pacientes, e a queda do sinal elétrico anormal do nervo durante a cirurgia previu quem ficaria curado. Esse resultado ajuda a orientar o acompanhamento de cada paciente. Na cirurgia, monitorizamos de rotina o nervo facial e o nervo coclear, para proteger o rosto e a audição. A grande maioria fica livre do espasmo já com a primeira operação.', 
- perguntas=['Como os nervos serão monitorizados na minha cirurgia?']),
+ texto='O espasmo voltou em cerca de 12% dos pacientes, e a queda do sinal elétrico anormal do nervo durante a cirurgia previu quem ficaria curado. Usamos essa monitorização em tempo real para confirmar que a descompressão foi completa antes de terminar a operação. Ela aumenta a chance de cura já na primeira cirurgia e orienta o acompanhamento de cada paciente.', 
+ perguntas=['A minha cirurgia terá monitorização da resposta lateral?']),
 
 'duas-toxinas-comparadas': dict(
  status='aprovado', 
@@ -764,11 +764,12 @@ C = {
 'diretriz-europeia-eano-meningiomas': dict(**{'status': 'proposto', 'texto': 'Esta diretriz europeia organiza bem o caminho do meningioma: nem todo tumor precisa de cirurgia, e muitos podem ser acompanhados com ressonâncias periódicas. Quando a operação está indicada, o meu objetivo é retirar o tumor por completo, junto com a dura-máter onde ele se apoia. Em praticamente todos os casos, uso a fluorescência com 5-ALA, que ajuda a enxergar o tecido tumoral durante a cirurgia. Com esse planejamento, a cirurgia oferece grande chance de cura.', 'perguntas': ['O meu meningioma pode ser apenas acompanhado com ressonâncias?', 'Se eu operar, qual é a chance de retirar o tumor por completo?']}),
 'radiocirurgia-imediata-ou-observacao-sorteio': dict(
  status='proposto', 
- texto='Tratar agora ou acompanhar? Essa pergunta surge quando o schwannoma vestibular é pequeno e a audição ainda é boa. Este é um dos poucos estudos randomizados sobre o tema: a radiocirurgia logo no diagnóstico controlou todos os tumores tratados, e metade dos pacientes acompanhados precisou de tratamento ao longo de 5 anos. A microcirurgia, que retira o tumor, também é uma opção. Decidimos com calma, pelo tamanho do tumor, pela audição e pela preferência de cada paciente, e hoje há bons caminhos para controlar a doença.', 
- perguntas=['Observação, radiocirurgia ou microcirurgia: o que é mais indicado para o meu tumor?', 'O que cada opção representa para a minha audição?']),
+ texto='Tratar agora ou esperar? Essa é a pergunta mais comum quando o schwannoma vestibular é pequeno e a audição ainda é boa. Este é um dos poucos estudos randomizados sobre o tema, e ele mostra que a radiocirurgia logo no diagnóstico controlou todos os tumores tratados, enquanto metade dos pacientes acompanhados acabou precisando de tratamento. Os dois caminhos são seguros, e a decisão pode ser tomada com calma, olhando o tamanho do tumor, a audição e o que cada paciente prefere.', 
+ perguntas=['Qual é a chance de o meu tumor crescer se eu optar por acompanhar com ressonâncias?', 'A radiocirurgia agora ajudaria a proteger a minha audição?']),
+'valvula-lomboperitoneal-hpn-sinphoni-2': dict(**{'status': 'proposto', 'texto': 'A hidrocefalia de pressão normal é uma das causas de dificuldade para andar e de esquecimento que a cirurgia consegue melhorar, e este ensaio clínico randomizado mostra isso com clareza: dois em cada três pacientes ganharam independência em poucos meses. A derivação lomboperitoneal tem a vantagem de não passar cateter pelo cérebro. A escolha entre ela e a válvula ventriculoperitoneal leva em conta a ressonância e a anatomia da coluna, e com o tratamento certo muitos pacientes voltam a caminhar com mais segurança.', 'perguntas': ['A derivação lomboperitoneal é uma opção no meu caso?', 'Que sinais de melhora devo observar nos primeiros meses depois da cirurgia?']}),
 
 'resposta-lateral-7479-pacientes': dict(
  status='proposto', 
- texto='A descompressão microvascular trata a causa do espasmo hemifacial, e este estudo, com mais de 7 mil pacientes, mostra que a grande maioria fica livre das contrações. Durante a cirurgia, monitorizamos de rotina o nervo facial e o nervo coclear, para proteger os movimentos do rosto e a audição. Quando o rosto ainda se contrai nos primeiros dias, há boas razões para esperar com tranquilidade, porque a melhora costuma continuar nos meses seguintes.', 
- perguntas=['Como o nervo facial e a audição serão protegidos na minha cirurgia?', 'Em quanto tempo o espasmo costuma desaparecer depois da operação?']),
+ texto='Durante a descompressão microvascular, o próprio nervo facial nos dá um retorno. A resposta lateral, medida com o paciente dormindo, costuma desaparecer quando o vaso é afastado, e este estudo mostra que esse é um ótimo sinal para o longo prazo. Se ela persiste, revisamos todo o trajeto do nervo junto ao tronco cerebral antes de encerrar. E, quando o rosto ainda se contrai nos primeiros dias, há boas razões para esperar com tranquilidade, porque a melhora costuma continuar nos meses seguintes.', 
+ perguntas=['A resposta lateral será monitorizada na minha cirurgia?', 'Em quanto tempo o espasmo costuma desaparecer depois da operação?']),
 }

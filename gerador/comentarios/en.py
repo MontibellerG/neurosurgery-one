@@ -31,7 +31,7 @@ C = {
  perguntas=['Does the MRI show which vessel is compressing my facial nerve?', 'What are my chances of no longer needing the toxin?']),
 
 'monitorizacao-intraoperatoria': dict(
- texto='Monitoring hearing during microvascular decompression warns the surgeon in time to correct a maneuver, and this study confirms that it works. That is why we routinely use auditory evoked potentials and facial nerve monitoring, followed in real time by a neurophysiologist. With this protection, hearing loss is uncommon, and about 95% of patients are free of the spasm in the long term.', 
+ texto='Monitoring hearing during microvascular decompression warns the surgeon in time to correct a maneuver, and this study confirms that it works. That is why we routinely use auditory evoked potentials and the lateral spread response of the facial nerve, followed in real time by a neurophysiologist. With this protection, hearing loss is uncommon, and about 95% of patients are free of the spasm in the long term.', 
  perguntas=['Will my surgery include neurophysiological monitoring?', 'Should I have a hearing test before surgery?']),
 
 'escore-de-sucesso-da-endoscopia-criancas': dict(
@@ -391,8 +391,8 @@ C = {
  perguntas=['Do I need an audiogram before surgery?', 'Will my surgery include hearing monitoring?']),
 
 'prever-recidiva': dict(
- texto="The spasm returned in about 12% of patients, and the disappearance of the nerve's abnormal electrical signal during surgery predicted who would be cured. This finding helps guide each patient's follow-up. During surgery, we routinely monitor the facial and cochlear nerves to protect the face and hearing. The vast majority are free of the spasm after the first operation.", 
- perguntas=['How will the nerves be monitored during my surgery?']),
+ texto="The spasm returned in about 12% of patients, and the disappearance of the nerve's abnormal electrical signal during surgery predicted who would be cured. We use this real-time monitoring to confirm that decompression is complete before ending the operation. It increases the chance of cure with the first surgery and guides each patient's follow-up.", 
+ perguntas=['Will my surgery include monitoring of the lateral spread response?']),
 
 'duas-toxinas-comparadas': dict(
  texto='One of the toxin formulations left more patients free of spasm in the first weeks, with similar duration and satisfaction for both. When the effect wears off quickly or the eyelid droops, we adjust the dose or switch the formulation. This individual adjustment keeps the spasm well controlled between injections.', 

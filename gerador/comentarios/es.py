@@ -31,7 +31,7 @@ C = {
  perguntas=['¿La resonancia muestra qué vaso comprime mi nervio facial?', '¿Qué probabilidad tengo de no necesitar más la toxina?']),
 
 'monitorizacao-intraoperatoria': dict(
- texto='La monitorización de la audición durante la descompresión microvascular avisa al cirujano a tiempo para corregir una maniobra, y este estudio confirma que funciona. Por eso usamos de rutina los potenciales evocados auditivos y la monitorización del nervio facial, seguidos en tiempo real por un neurofisiólogo. Con esta protección, la pérdida auditiva es poco frecuente, y cerca del 95% de los pacientes queda libre del espasmo a largo plazo.', 
+ texto='La monitorización de la audición durante la descompresión microvascular avisa al cirujano a tiempo para corregir una maniobra, y este estudio confirma que funciona. Por eso usamos de rutina los potenciales evocados auditivos y la respuesta lateral del nervio facial, seguidos en tiempo real por un neurofisiólogo. Con esta protección, la pérdida auditiva es poco frecuente, y cerca del 95% de los pacientes queda libre del espasmo a largo plazo.', 
  perguntas=['¿Mi cirugía tendrá monitorización neurofisiológica?', '¿Debo hacerme una audiometría antes de la cirugía?']),
 
 'escore-de-sucesso-da-endoscopia-criancas': dict(
@@ -391,8 +391,8 @@ C = {
  perguntas=['¿Necesito una audiometría antes de la cirugía?', '¿Mi cirugía tendrá monitorización de la audición?']),
 
 'prever-recidiva': dict(
- texto='El espasmo volvió en cerca del 12% de los pacientes, y la desaparición de la señal eléctrica anormal del nervio durante la cirugía predijo quién quedaría curado. Este resultado ayuda a orientar el seguimiento de cada paciente. En la cirugía, monitorizamos de rutina el nervio facial y el nervio coclear, para proteger la cara y la audición. La gran mayoría queda libre del espasmo ya con la primera operación.', 
- perguntas=['¿Cómo se monitorizarán los nervios en mi cirugía?']),
+ texto='El espasmo volvió en cerca del 12% de los pacientes, y la desaparición de la señal eléctrica anormal del nervio durante la cirugía predijo quién quedaría curado. Usamos esta monitorización en tiempo real para confirmar que la descompresión fue completa antes de terminar la operación. Aumenta la posibilidad de curación ya en la primera cirugía y orienta el seguimiento de cada paciente.', 
+ perguntas=['¿Mi cirugía tendrá monitorización de la respuesta lateral?']),
 
 'duas-toxinas-comparadas': dict(
  texto='Una de las formulaciones de toxina dejó a más pacientes sin espasmo en las primeras semanas, con duración y satisfacción parecidas entre las dos. Cuando el efecto dura poco o el párpado cae, ajustamos la dosis o cambiamos la formulación. Este ajuste individual mantiene el espasmo bien controlado entre las aplicaciones.', 
