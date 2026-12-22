@@ -31,7 +31,7 @@ C = {
  perguntas=['Zeigt das MRT, welches Gefäß meinen Gesichtsnerv drückt?', 'Wie groß ist meine Chance, kein Botulinumtoxin mehr zu brauchen?']),
 
 'monitorizacao-intraoperatoria': dict(
- texto='Die Überwachung des Gehörs während der mikrovaskulären Dekompression warnt den Operateur rechtzeitig, um ein Manöver zu korrigieren, und diese Studie bestätigt, dass sie wirkt. Deshalb nutzen wir routinemäßig akustisch evozierte Potenziale und die laterale Ausbreitungsantwort des Gesichtsnervs, in Echtzeit verfolgt von einem Neurophysiologen. Mit diesem Schutz ist ein Hörverlust selten, und etwa 95 % der Patienten sind langfristig frei vom Spasmus.', 
+ texto='Die Überwachung des Gehörs während der mikrovaskulären Dekompression warnt den Operateur rechtzeitig, um ein Manöver zu korrigieren, und diese Studie bestätigt, dass sie wirkt. Deshalb nutzen wir routinemäßig akustisch evozierte Potenziale und das Monitoring des Gesichtsnervs, in Echtzeit verfolgt von einem Neurophysiologen. Mit diesem Schutz ist ein Hörverlust selten, und etwa 95 % der Patienten sind langfristig frei vom Spasmus.', 
  perguntas=['Wird meine Operation mit neurophysiologischem Monitoring durchgeführt?', 'Sollte ich vor der Operation einen Hörtest machen?']),
 
 'escore-de-sucesso-da-endoscopia-criancas': dict(
@@ -391,8 +391,8 @@ C = {
  perguntas=['Brauche ich vor der Operation ein Audiogramm?', 'Wird bei meiner Operation das Hören überwacht?']),
 
 'prever-recidiva': dict(
- texto='Der Spasmus kehrte bei etwa 12% der Patienten zurück, und das Verschwinden des abnormen elektrischen Nervensignals während der Operation sagte voraus, wer geheilt sein würde. Wir nutzen dieses Echtzeit-Monitoring, um vor Ende der Operation zu bestätigen, dass die Dekompression vollständig ist. Es erhöht die Heilungschance schon beim ersten Eingriff und leitet die Nachsorge jedes Patienten.', 
- perguntas=['Wird bei meiner Operation die laterale Ausbreitungsantwort überwacht?']),
+ texto='Der Spasmus kehrte bei etwa 12% der Patienten zurück, und das Verschwinden des abnormen elektrischen Nervensignals während der Operation sagte voraus, wer geheilt sein würde. Dieses Ergebnis hilft, die Nachsorge jedes Patienten zu planen. Während der Operation überwachen wir routinemäßig den Gesichtsnerv und den Hörnerv, um Gesicht und Gehör zu schützen. Die große Mehrheit ist schon nach dem ersten Eingriff frei vom Spasmus.', 
+ perguntas=['Wie werden die Nerven bei meiner Operation überwacht?']),
 
 'duas-toxinas-comparadas': dict(
  texto='Eine der Toxin-Formulierungen machte in den ersten Wochen mehr Patienten spasmusfrei, bei ähnlicher Wirkdauer und Zufriedenheit mit beiden. Wenn die Wirkung schnell nachlässt oder das Lid hängt, passen wir die Dosis an oder wechseln die Formulierung. Diese individuelle Anpassung hält den Spasmus zwischen den Injektionen gut unter Kontrolle.', 
