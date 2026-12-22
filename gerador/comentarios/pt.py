@@ -762,5 +762,9 @@ C = {
  perguntas=['A minha ressonância mostra uma artéria deslocando ou afinando o nervo do lado da dor?', 'A descompressão microvascular é uma boa opção no meu caso?']),
 
 'diretriz-europeia-eano-meningiomas': dict(**{'status': 'proposto', 'texto': 'Esta diretriz europeia organiza bem o caminho do meningioma: nem todo tumor precisa de cirurgia, e muitos podem ser acompanhados com ressonâncias periódicas. Quando a operação está indicada, o meu objetivo é retirar o tumor por completo, junto com a dura-máter onde ele se apoia. Em praticamente todos os casos, uso a fluorescência com 5-ALA, que ajuda a enxergar o tecido tumoral durante a cirurgia. Com esse planejamento, a cirurgia oferece grande chance de cura.', 'perguntas': ['O meu meningioma pode ser apenas acompanhado com ressonâncias?', 'Se eu operar, qual é a chance de retirar o tumor por completo?']}),
+'radiocirurgia-imediata-ou-observacao-sorteio': dict(
+ status='proposto', 
+ texto='Tratar agora ou esperar? Essa é a pergunta mais comum quando o schwannoma vestibular é pequeno e a audição ainda é boa. Este é um dos poucos estudos com sorteio sobre o tema, e ele mostra que a radiocirurgia logo no diagnóstico controlou todos os tumores tratados, enquanto metade dos pacientes acompanhados acabou precisando de tratamento. Os dois caminhos são seguros, e a decisão pode ser tomada com calma, olhando o tamanho do tumor, a audição e o que cada paciente prefere.', 
+ perguntas=['Qual é a chance de o meu tumor crescer se eu optar por acompanhar com ressonâncias?', 'A radiocirurgia agora ajudaria a proteger a minha audição?']),
 
 }
