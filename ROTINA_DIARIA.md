@@ -21,7 +21,10 @@ Site: www.neurosurgery.one (Cloudflare Pages, projeto `neurosurgery-one`, public
    - espasmo hemifacial → `espasmo`
    - hidrocefalia / ETV / derivação → `hidrocefalia`
    Artigos retirados pelo Dr. (não publicar de novo; a referência continua em `referencias.json` para o estudo não ser escolhido):
-   derivação lomboperitoneal na HPN, SINPHONI-2 (retirado em 22/12/2026).
+   derivação lomboperitoneal na HPN, SINPHONI-2 (retirado em 22/12/2026);
+   hidrocefalia comunicante, meta-análise em rede de Zhao et al. (retirado em 22/12/2026).
+   Não escolha estudos cujo tema ou achado principal seja a derivação lomboperitoneal (lumboperitoneal shunt, LPS):
+   o Dr. retirou os dois artigos sobre essa cirurgia.
 3. Leia o resumo (abstract) do estudo e escreva um artigo para pacientes, em linguagem simples, sem exagerar os resultados. Use só números que estão no resumo.
    Tom: meio-termo entre o leigo e o técnico (orientação do Dr. Montibeller, 03/12/2026). Linguagem totalmente leiga
    enfraquece o texto; jargão sem explicação afasta o paciente. Use o nome médico correto de acessos, estruturas e
