@@ -1396,5 +1396,33 @@
   "revista": "Brain",
   "ano": "2015",
   "pmid": "25541189"
+ },
+ "10.1093/neuonc/noab150": {
+  "autor": "Goldbrunner et al.",
+  "titulo": "EANO guideline on the diagnosis and management of meningiomas",
+  "revista": "Neuro Oncol",
+  "ano": "2021",
+  "pmid": "34181733"
+ },
+ "10.1227/neu.0000000000004016": {
+  "autor": "Bartek et al.",
+  "titulo": "Hearing Preservation After Upfront Gamma Knife Radiosurgery Versus Initial Conservative Management in Patients With Newly Diagnosed Vestibular Schwannoma: Results From a Prospective Randomized Study",
+  "revista": "Neurosurgery",
+  "ano": "2027",
+  "pmid": "41925729"
+ },
+ "10.1016/S1474-4422(15)00046-0": {
+  "autor": "Kazui et al.",
+  "titulo": "Lumboperitoneal shunt surgery for idiopathic normal pressure hydrocephalus (SINPHONI-2): an open-label randomised trial",
+  "revista": "Lancet Neurol",
+  "ano": "2015",
+  "pmid": "25934242"
+ },
+ "10.1093/neuros/nyaa069": {
+  "autor": "Thirumala et al.",
+  "titulo": "The Utility of Intraoperative Lateral Spread Recording in Microvascular Decompression for Hemifacial Spasm: A Systematic Review and Meta-Analysis",
+  "revista": "Neurosurgery",
+  "ano": "2020",
+  "pmid": "32297629"
  }
 }
