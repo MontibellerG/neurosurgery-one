@@ -2,7 +2,7 @@
 # Português fica na raiz do site; inglês, espanhol e alemão em /en, /es e /de.
 # Artigo só vai ao ar com o comentário do Dr. aprovado e nas 4 línguas (regra de 22/12/2026).
 # Artigos com data futura não são publicados até o dia (a data de hoje pode ser forçada com HOJE=AAAA-MM-DD).
-import os, sys, json, html, importlib, datetime
+import os, sys, re, json, html, importlib, datetime
 AQUI = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, AQUI)
 from base import GA_TAG, AUTOR, AUTOR_URL, CRM, ALERT_SVG, ARROW, DOENCAS
@@ -95,7 +95,7 @@ class Pg:
         s.a = s.r + ("" if lang == "pt" else "../")          # raiz do site (imagens, css)
         s.t = T[lang]
     def url(s, lang=None):
-        lang = lang or s.lang; path = "" if s.path == "index.html" else s.path
+        lang = lang or s.lang; path = "" if s.path == "index.html" else s.path.removesuffix(".html")
         return SITE + ("" if lang == "pt" else lang + "/") + path
     def head(s, title, desc, extra="", og_type="website", og_image="img/logo-3d.jpg"):
         alt = "".join(f'<link rel="alternate" hreflang="{HTML_LANG[l]}" href="{s.url(l)}">' for l in LANGS) + f'<link rel="alternate" hreflang="x-default" href="{s.url("pt")}">'
@@ -149,7 +149,17 @@ class Pg:
 </html>
 '''
 
+# Links internos sem ".html" (endereço final, igual ao canonical e ao sitemap). LINKS_HTML=1 mantém o ".html" para abrir os arquivos localmente.
+LINK_INTERNO = re.compile(r'href="(?!https?:|//|mailto:|tel:)([^"#?]*)\.html([#?][^"]*)?"')
+def sem_html(s):
+    def troca(m):
+        c = m.group(1)
+        if c == "index" or c.endswith("/index"): c = c[:-5] or "./"
+        return f'href="{c}{m.group(2) or ""}"'
+    return LINK_INTERNO.sub(troca, s)
+
 def w(lang, path, s):
+    if not os.environ.get("LINKS_HTML"): s = sem_html(s)
     full = os.path.join(OUT, "" if lang == "pt" else lang, path)
     os.makedirs(os.path.dirname(full), exist_ok=True)
     with open(full, "w", encoding="utf-8") as f: f.write(s)
