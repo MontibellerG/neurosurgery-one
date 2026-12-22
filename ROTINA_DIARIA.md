@@ -2,14 +2,17 @@
 
 **Regra do Dr. Montibeller (13/12/2026):** publique **no máximo 1 artigo por dia, somando todas as doenças**, e só quando houver um estudo realmente relevante (meta-análise, ensaio randomizado, grande série, diretriz ou trabalho clássico). Se hoje não houver estudo assim, **não publique nada** e encerre a rotina sem commit. Vale mais um artigo forte por semana do que cinco fracos por dia. Reavaliação em março de 2027, junto com os artigos do gmontibeller.com.
 
-**Esta regra vale mais que o texto antigo da tarefa agendada**, que ainda fala em "um artigo novo por doença (5 doenças)": publique 1 artigo no máximo, e no resumo final diga qual foi a doença escolhida.
+**Pausa em hidrocefalia (Dr. Montibeller, 22/12/2026):** não publique artigos novos sobre hidrocefalia, ETV ou derivação
+até o Dr. pedir para retomar. Escolha só entre as outras quatro doenças. As páginas de hidrocefalia que já estão no site continuam como estão.
+
+**Estas duas regras valem mais que o texto antigo da tarefa agendada**, que ainda fala em "um artigo novo por doença (5 doenças)": publique 1 artigo no máximo, e no resumo final diga qual foi a doença escolhida.
 
 Site: www.neurosurgery.one (Cloudflare Pages, projeto `neurosurgery-one`, publica sozinho a cada push em `main`, pasta `site/`).
 
 ## Passos
 
 1. Data de hoje (fuso America/Sao_Paulo) = `HOJE`, no formato AAAA-MM-DD.
-2. Procure no PubMed, entre as 5 doenças abaixo, **o melhor estudo do dia** que **ainda não esteja** em `gerador/dados/referencias.json`. Escolha **um só** (alterne as doenças ao longo dos dias, sem forçar: a relevância vem primeiro). Se nenhum for realmente relevante, pare aqui sem publicar.
+2. Procure no PubMed, entre as doenças abaixo que não estão em pausa, **o melhor estudo do dia** que **ainda não esteja** em `gerador/dados/referencias.json`. Escolha **um só** (alterne as doenças ao longo dos dias, sem forçar: a relevância vem primeiro). Se nenhum for realmente relevante, pare aqui sem publicar.
    A qualidade vem antes da data (orientação do Dr. Montibeller, 30/11/2026): prefira meta-análises, ensaios randomizados, grandes séries e diretrizes.
    Comece pelos últimos 60 dias; se não houver nada bom, use a literatura anterior, inclusive trabalhos clássicos e de referência, mesmo que mais antigos.
    Evite relatos de caso, estudos pequenos de um só centro e estudos só de laboratório ou em animais.
@@ -19,7 +22,7 @@ Site: www.neurosurgery.one (Cloudflare Pages, projeto `neurosurgery-one`, public
    - meningiomas → `meningiomas`
    - neuralgia do trigêmeo → `neuralgia`
    - espasmo hemifacial → `espasmo`
-   - hidrocefalia / ETV / derivação → `hidrocefalia`
+   - hidrocefalia / ETV / derivação → `hidrocefalia` (**em pausa desde 22/12/2026: não escolher**)
    Artigos retirados pelo Dr. (não publicar de novo; a referência continua em `referencias.json` para o estudo não ser escolhido):
    derivação lomboperitoneal na HPN, SINPHONI-2 (retirado em 22/12/2026);
    hidrocefalia comunicante, meta-análise em rede de Zhao et al. (retirado em 22/12/2026).
