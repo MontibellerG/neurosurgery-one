@@ -1391,5 +1391,12 @@
   "revista": "Neurosurgery",
   "ano": "2027",
   "pmid": "41925729"
+ },
+ "10.1016/S1474-4422(15)00046-0": {
+  "autor": "Kazui et al.",
+  "titulo": "Lumboperitoneal shunt surgery for idiopathic normal pressure hydrocephalus (SINPHONI-2): an open-label randomised trial",
+  "revista": "Lancet Neurol",
+  "ano": "2015",
+  "pmid": "25934242"
  }
 }
