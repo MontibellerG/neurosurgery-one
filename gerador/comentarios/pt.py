@@ -768,4 +768,8 @@ C = {
  perguntas=['Qual é a chance de o meu tumor crescer se eu optar por acompanhar com ressonâncias?', 'A radiocirurgia agora ajudaria a proteger a minha audição?']),
 'valvula-lomboperitoneal-hpn-sinphoni-2': dict(**{'status': 'proposto', 'texto': 'A hidrocefalia de pressão normal é uma das causas de dificuldade para andar e de esquecimento que a cirurgia consegue melhorar, e este ensaio com sorteio mostra isso com clareza: dois em cada três pacientes ganharam independência em poucos meses. A derivação lomboperitoneal tem a vantagem de não passar cateter pelo cérebro. A escolha entre ela e a válvula ventriculoperitoneal leva em conta a ressonância e a anatomia da coluna, e com o tratamento certo muitos pacientes voltam a caminhar com mais segurança.', 'perguntas': ['A derivação lomboperitoneal é uma opção no meu caso?', 'Que sinais de melhora devo observar nos primeiros meses depois da cirurgia?']}),
 
+'resposta-lateral-7479-pacientes': dict(
+ status='proposto', 
+ texto='Durante a descompressão microvascular, o próprio nervo facial nos dá um retorno. A resposta lateral, medida com o paciente dormindo, costuma desaparecer quando o vaso é afastado, e este estudo mostra que esse é um ótimo sinal para o longo prazo. Se ela persiste, revisamos todo o trajeto do nervo junto ao tronco cerebral antes de encerrar. E, quando o rosto ainda se contrai nos primeiros dias, há boas razões para esperar com tranquilidade, porque a melhora costuma continuar nos meses seguintes.', 
+ perguntas=['A resposta lateral será monitorizada na minha cirurgia?', 'Em quanto tempo o espasmo costuma desaparecer depois da operação?']),
 }
