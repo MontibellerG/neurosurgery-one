@@ -603,4 +603,15 @@ C = {
  texto='Die meisten Menschen mit Trigeminusneuralgie haben irgendeine Arterie, die den Nerv berührt, sogar auf der schmerzfreien Seite, und diese Studie zeigt, warum das allein den Schmerz nicht erklärt. Entscheidend ist die Arterie, die den Nerv am Hirnstamm verdrängt oder verschmälert. Deshalb beurteile ich die MRT-Sequenzen speziell für die Hirnnerven persönlich und vergleiche beide Seiten. Zeigt sich dieser Konflikt auf der Schmerzseite, behandelt die mikrovaskuläre Dekompression die Ursache und bringt eine dauerhafte Linderung.', 
  perguntas=['Zeigt mein MRT eine Arterie, die den Nerv auf der Schmerzseite verdrängt oder verschmälert?', 'Ist die mikrovaskuläre Dekompression in meinem Fall eine gute Option?']),
 
+'diretriz-europeia-eano-meningiomas': dict(
+ texto='Diese europäische Leitlinie ordnet den Weg beim Meningeom klar: Nicht jeder Tumor muss operiert werden, und viele lassen sich mit regelmäßigen MRT-Kontrollen beobachten. Ist eine Operation angezeigt, ist es mein Ziel, den Tumor vollständig zu entfernen, zusammen mit der Dura mater, an der er ansetzt. In praktisch allen Fällen nutze ich die 5-ALA-Fluoreszenz, die das Tumorgewebe während der Operation besser sichtbar macht. Mit dieser Planung bietet die Operation eine große Chance auf Heilung.', 
+ perguntas=['Kann mein Meningeom einfach mit MRT-Kontrollen beobachtet werden?', 'Wie groß ist bei einer Operation die Chance, den Tumor vollständig zu entfernen?']),
+
+'radiocirurgia-imediata-ou-observacao-sorteio': dict(
+ texto='Jetzt behandeln oder beobachten? Diese Frage stellt sich, wenn das Vestibularisschwannom klein und das Gehör noch gut ist. Dies ist eine der wenigen randomisierten Studien zum Thema: Die Radiochirurgie bald nach der Diagnose kontrollierte alle behandelten Tumoren, und die Hälfte der beobachteten Patienten brauchte innerhalb von 5 Jahren eine Behandlung. Auch die Mikrochirurgie, die den Tumor entfernt, ist eine Möglichkeit. Wir entscheiden in Ruhe, nach Tumorgröße, Gehör und den Wünschen des Patienten, und heute gibt es gute Wege, die Erkrankung zu kontrollieren.', 
+ perguntas=['Beobachtung, Radiochirurgie oder Mikrochirurgie: Was ist für meinen Tumor am besten geeignet?', 'Was bedeutet jede Möglichkeit für mein Gehör?']),
+
+'resposta-lateral-7479-pacientes': dict(
+ texto='Die mikrovaskuläre Dekompression behandelt die Ursache des Spasmus hemifacialis, und diese Studie mit mehr als 7.000 Patienten zeigt, dass die große Mehrheit frei von den Zuckungen wird. Während der Operation überwachen wir routinemäßig den Gesichtsnerv und den Hörnerv, um die Bewegungen des Gesichts und das Gehör zu schützen. Wenn das Gesicht in den ersten Tagen noch zuckt, gibt es gute Gründe, gelassen abzuwarten, denn die Besserung setzt sich in den folgenden Monaten oft fort.', 
+ perguntas=['Wie werden der Gesichtsnerv und das Gehör bei meiner Operation geschützt?', 'Wie lange dauert es meist, bis der Spasmus nach der Operation verschwindet?']),
 }

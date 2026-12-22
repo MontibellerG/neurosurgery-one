@@ -603,4 +603,15 @@ C = {
  texto='La mayoría de las personas con neuralgia del trigémino tiene alguna arteria que toca el nervio, incluso del lado sin dolor, y este estudio muestra por qué eso no basta para explicar el dolor. Lo que cuenta es la arteria que desplaza o adelgaza el nervio junto al tronco cerebral. Por eso reviso personalmente las secuencias de resonancia específicas para los nervios craneales y comparo los dos lados. Cuando ese conflicto aparece del lado del dolor, la descompresión microvascular trata la causa y ofrece un alivio duradero.', 
  perguntas=['¿Mi resonancia muestra una arteria que desplaza o adelgaza el nervio del lado del dolor?', '¿La descompresión microvascular es una buena opción en mi caso?']),
 
+'diretriz-europeia-eano-meningiomas': dict(
+ texto='Esta guía europea ordena bien el camino del meningioma: no todos los tumores necesitan cirugía, y muchos pueden seguirse con resonancias periódicas. Cuando la operación está indicada, mi objetivo es extirpar el tumor por completo, junto con la duramadre donde se apoya. En prácticamente todos los casos uso la fluorescencia con 5-ALA, que ayuda a ver el tejido tumoral durante la cirugía. Con esta planificación, la cirugía ofrece una gran posibilidad de curación.', 
+ perguntas=['¿Mi meningioma puede seguirse solo con resonancias?', 'Si me opero, ¿qué posibilidad hay de extirpar el tumor por completo?']),
+
+'radiocirurgia-imediata-ou-observacao-sorteio': dict(
+ texto='¿Tratar ahora o hacer seguimiento? Esta pregunta surge cuando el schwannoma vestibular es pequeño y la audición todavía es buena. Este es uno de los pocos estudios aleatorizados sobre el tema: la radiocirugía poco después del diagnóstico controló todos los tumores tratados, y la mitad de los pacientes en seguimiento necesitó tratamiento a lo largo de 5 años. La microcirugía, que extirpa el tumor, también es una opción. Decidimos con calma, según el tamaño del tumor, la audición y la preferencia de cada paciente, y hoy hay buenos caminos para controlar la enfermedad.', 
+ perguntas=['Observación, radiocirugía o microcirugía: ¿qué es lo más indicado para mi tumor?', '¿Qué supone cada opción para mi audición?']),
+
+'resposta-lateral-7479-pacientes': dict(
+ texto='La descompresión microvascular trata la causa del espasmo hemifacial, y este estudio, con más de 7.000 pacientes, muestra que la gran mayoría queda libre de las contracciones. Durante la cirugía, monitorizamos de rutina el nervio facial y el nervio coclear, para proteger los movimientos de la cara y la audición. Cuando la cara todavía se contrae en los primeros días, hay buenas razones para esperar con tranquilidad, porque la mejoría suele continuar en los meses siguientes.', 
+ perguntas=['¿Cómo se protegerán el nervio facial y la audición en mi cirugía?', '¿Cuánto tarda en desaparecer el espasmo después de la operación?']),
 }
