@@ -761,14 +761,14 @@ C = {
  texto='A maioria das pessoas com neuralgia do trigêmeo tem alguma artéria encostando no nervo, inclusive do lado sem dor, e este estudo mostra por que isso não basta para explicar a dor. O que conta é a artéria que desloca ou afina o nervo junto ao tronco cerebral. Por isso avalio pessoalmente as sequências de ressonância próprias para nervos cranianos e comparo os dois lados. Quando esse conflito aparece do lado da dor, a descompressão microvascular trata a causa e oferece alívio duradouro.', 
  perguntas=['A minha ressonância mostra uma artéria deslocando ou afinando o nervo do lado da dor?', 'A descompressão microvascular é uma boa opção no meu caso?']),
 
-'diretriz-europeia-eano-meningiomas': dict(**{'status': 'proposto', 'texto': 'Esta diretriz europeia organiza bem o caminho do meningioma: nem todo tumor precisa de cirurgia, e muitos podem ser acompanhados com ressonâncias periódicas. Quando a operação está indicada, o meu objetivo é retirar o tumor por completo, junto com a dura-máter onde ele se apoia. Em praticamente todos os casos, uso a fluorescência com 5-ALA, que ajuda a enxergar o tecido tumoral durante a cirurgia. Com esse planejamento, a cirurgia oferece grande chance de cura.', 'perguntas': ['O meu meningioma pode ser apenas acompanhado com ressonâncias?', 'Se eu operar, qual é a chance de retirar o tumor por completo?']}),
+'diretriz-europeia-eano-meningiomas': dict(**{'status': 'aprovado', 'texto': 'Esta diretriz europeia organiza bem o caminho do meningioma: nem todo tumor precisa de cirurgia, e muitos podem ser acompanhados com ressonâncias periódicas. Quando a operação está indicada, o meu objetivo é retirar o tumor por completo, junto com a dura-máter onde ele se apoia. Em praticamente todos os casos, uso a fluorescência com 5-ALA, que ajuda a enxergar o tecido tumoral durante a cirurgia. Com esse planejamento, a cirurgia oferece grande chance de cura.', 'perguntas': ['O meu meningioma pode ser apenas acompanhado com ressonâncias?', 'Se eu operar, qual é a chance de retirar o tumor por completo?']}),
 'radiocirurgia-imediata-ou-observacao-sorteio': dict(
- status='proposto', 
+ status='aprovado', 
  texto='Tratar agora ou acompanhar? Essa pergunta surge quando o schwannoma vestibular é pequeno e a audição ainda é boa. Este é um dos poucos estudos randomizados sobre o tema: a radiocirurgia logo no diagnóstico controlou todos os tumores tratados, e metade dos pacientes acompanhados precisou de tratamento ao longo de 5 anos. A microcirurgia, que retira o tumor, também é uma opção. Decidimos com calma, pelo tamanho do tumor, pela audição e pela preferência de cada paciente, e hoje há bons caminhos para controlar a doença.', 
  perguntas=['Observação, radiocirurgia ou microcirurgia: o que é mais indicado para o meu tumor?', 'O que cada opção representa para a minha audição?']),
 
 'resposta-lateral-7479-pacientes': dict(
- status='proposto', 
+ status='aprovado', 
  texto='A descompressão microvascular trata a causa do espasmo hemifacial, e este estudo, com mais de 7 mil pacientes, mostra que a grande maioria fica livre das contrações. Durante a cirurgia, monitorizamos de rotina o nervo facial e o nervo coclear, para proteger os movimentos do rosto e a audição. Quando o rosto ainda se contrai nos primeiros dias, há boas razões para esperar com tranquilidade, porque a melhora costuma continuar nos meses seguintes.', 
  perguntas=['Como o nervo facial e a audição serão protegidos na minha cirurgia?', 'Em quanto tempo o espasmo costuma desaparecer depois da operação?']),
 }

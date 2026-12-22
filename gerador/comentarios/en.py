@@ -603,4 +603,15 @@ C = {
  texto='Most people with trigeminal neuralgia have some artery touching the nerve, even on the pain-free side, and this study shows why that alone does not explain the pain. What matters is the artery that displaces or thins the nerve next to the brainstem. That is why I personally review the MRI sequences designed for the cranial nerves and compare both sides. When this conflict appears on the painful side, microvascular decompression treats the cause and offers lasting relief.', 
  perguntas=['Does my MRI show an artery displacing or thinning the nerve on the painful side?', 'Is microvascular decompression a good option in my case?']),
 
+'diretriz-europeia-eano-meningiomas': dict(
+ texto='This European guideline sets out the path for meningioma clearly: not every tumor needs surgery, and many can be followed with regular MRI scans. When an operation is indicated, my goal is to remove the tumor completely, together with the dura mater it is attached to. In practically all cases I use 5-ALA fluorescence, which helps me see the tumor tissue during surgery. With this planning, surgery offers a strong chance of cure.', 
+ perguntas=['Can my meningioma simply be followed with MRI scans?', 'If I have surgery, what is the chance of removing the tumor completely?']),
+
+'radiocirurgia-imediata-ou-observacao-sorteio': dict(
+ texto="Treat now or keep watching? This question comes up when a vestibular schwannoma is small and hearing is still good. This is one of the few randomized studies on the subject: radiosurgery soon after diagnosis controlled every treated tumor, and half of the patients who were followed needed treatment within 5 years. Microsurgery, which removes the tumor, is also an option. We decide without rushing, based on tumor size, hearing and each patient's preference, and today there are good ways to control the disease.", 
+ perguntas=['Observation, radiosurgery or microsurgery: which is best for my tumor?', 'What does each option mean for my hearing?']),
+
+'resposta-lateral-7479-pacientes': dict(
+ texto='Microvascular decompression treats the cause of hemifacial spasm, and this study of more than 7,000 patients shows that the vast majority become free of the contractions. During surgery, we routinely monitor the facial nerve and the cochlear nerve to protect facial movement and hearing. When the face still twitches in the first few days, there is good reason to wait calmly, because improvement often continues over the following months.', 
+ perguntas=['How will my facial nerve and hearing be protected during surgery?', 'How long does the spasm usually take to disappear after the operation?']),
 }
