@@ -481,6 +481,7 @@ def pagina_videos(lang):
 # Conteúdo "em breve" / reservado nunca vai ao ar: o build falha se aparecer em alguma página.
 PROIBIDO = ["em breve", "coming soon", "próximamente", "demnächst", "entra aqui", "goes here", "aquí irá", "hier kommt",
             "em construção", "under construction", "en construcción", "in bearbeitung", 'class="ph"',
+            "com sorteio", "por sorteio", "sem sorteio", "sortead", "con sorteo", "por sorteo", "sin sorteo", "per los ",  # use "randomizado" / "aleatorizado" / "randomisiert"
             "—"]  # travessão (traço longo): proibido em todas as línguas (PADRAO_COMENTARIOS.md, regra 11)
 # Regras do PADRAO_COMENTARIOS.md que dá para conferir automaticamente (vale para rascunhos também).
 COMENT_PROIBIDO = {"pt": ["incert", "não sabemos", "colad", "—"], "en": ["uncertain", "we don't know", "we do not know", "—"],

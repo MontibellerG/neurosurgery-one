@@ -22,7 +22,7 @@ Vale para todo texto em que o Dr. fala em primeira pessoa no site, em todas as l
 5. **As limitações do estudo ficam no corpo do artigo.** No comentário, só se mudarem a leitura do resultado, em linguagem natural.
 6. **Não antecipar decisões que dependem da avaliação individual** nem detalhar estratégias cirúrgicas do caso; dizer que existem estratégias seguras e que o plano é definido na avaliação.
 7. **Autoridade, não vagueza.** Dizer o que é feito (análise molecular, equipe multidisciplinar, radiocirurgia, tratamento endovascular etc.), nunca "quando surgir o problema, vamos procurar".
-8. **Termos claros.** "Junto ao" e não "colado"; explicar na primeira menção termos pouco conhecidos, por exemplo "injeção anticoncepcional trimestral (acetato de medroxiprogesterona)".
+8. **Termos claros.** "Junto ao" e não "colado"; explicar na primeira menção termos pouco conhecidos, por exemplo "injeção anticoncepcional trimestral (acetato de medroxiprogesterona)". Usar "estudo randomizado" ou "ensaio clínico randomizado", nunca "com sorteio" (22/12/2026).
 9. **Só fatos verdadeiros.** Nunca inventar experiências, casos ou números. Casos próprios só os que o Dr. fornecer. Frases sobre a rotina do Dr. ("usamos monitorização", "medimos o volume") são confirmadas por ele na revisão.
 10. **Perguntas úteis**, que levem a uma decisão do caso do paciente; evitar perguntas que ele não consegue usar (por exemplo, "Há algum estudo clínico aberto para o meu caso?").
 11. **Sem travessão** (o traço longo) em nenhuma língua. O nome sempre completo: Dr. Guilherme Ramina Montibeller.
