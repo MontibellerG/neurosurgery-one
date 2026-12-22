@@ -5,7 +5,7 @@
 **Pausa em hidrocefalia (Dr. Montibeller, 22/12/2026):** não publique artigos novos sobre hidrocefalia, ETV ou derivação
 até o Dr. pedir para retomar. Escolha só entre as outras quatro doenças. As páginas de hidrocefalia que já estão no site continuam como estão.
 
-**Esta regra vale mais que o texto antigo da tarefa agendada**, que ainda fala em "um artigo novo por doença (5 doenças)": publique 1 artigo no máximo, e no resumo final diga qual foi a doença escolhida.
+**Estas duas regras valem mais que o texto antigo da tarefa agendada**, que ainda fala em "um artigo novo por doença (5 doenças)": publique 1 artigo no máximo, e no resumo final diga qual foi a doença escolhida.
 
 Site: www.neurosurgery.one (Cloudflare Pages, projeto `neurosurgery-one`, publica sozinho a cada push em `main`, pasta `site/`).
 
