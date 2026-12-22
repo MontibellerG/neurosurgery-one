@@ -5,6 +5,7 @@ import os, sys, json, html, importlib, datetime
 AQUI = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, AQUI)
 from base import GA_TAG, AUTOR, AUTOR_URL, CRM, ALERT_SVG, ARROW, DOENCAS
+import cirurgia_5ala as ALA
 from i18n import LANGS, HTML_LANG, OG_LOCALE, LANG_NAME, T, DOENCAS_T, DOENCA_FRASE_PT, data_fmt
 
 OUT = os.path.join(AQUI, "..", "site")
@@ -174,6 +175,9 @@ def pagina_doenca(lang, d, c, arts, faqs):
         nome, txt, quando, img = x
         im = f'<img class="stepimg" src="{a}img/{img}" width="1000" height="750" loading="lazy" alt="">' if img else ""
         return f'<div class="step">{im}<h3>{nome}</h3><p>{txt}</p><small>{quando}</small></div>'
+    if d["slug"] == "meningiomas":  # cartão da cirurgia leva à página do 5-ALA
+        frase = " " + ALA.C[lang]["guia_frase"].format(u=f'{d["slug"]}/{ALA.SLUG}.html')
+        c = dict(c, trat=[(n, x + (frase if img == "men-05-cirurgia.jpg" else ""), q, img) for n, x, q, img in c["trat"]])
     trat = "".join(card(x) for x in c["trat"])
     tl = "".join(f"<li><b>{x}</b><span>{y}</span></li>" for x, y in c["depois"])
     qs = "".join(f"<li>{q}</li>" for q in c["consulta"])
@@ -311,6 +315,8 @@ def pagina_artigo(lang, d, x):
     so = f'<div class="pearl so" style="margin-top:22px"><h4>{t["so_h"]}</h4><p>{t["so_p"]}</p><p style="margin-top:12px"><a class="btn b" href="{t["so_url"]}">{t["so_btn"]}</a></p></div>' if "so_url" in t else ""
     secoes = [(h, txt) for h, txt in x["secoes"] if not (cm and h in GENERICAS)]
     sec = "".join(f'<h2>{h}</h2>' + "".join(f"<p>{p}</p>" for p in txt.split("\n\n")) for h, txt in secoes)
+    if x["id"] == "meningioma-5-ala-fluorescencia":
+        sec += f'<p><a href="{ALA.SLUG}.html">{ALA.C[lang]["saiba"]}</a></p>'
     if cm:
         qs = "".join(f"<li>{q}</li>" for q in cm.get("perguntas", []))
         sec += (f'<aside class="pearl coment"><h4>{t["coment_h"].format(a=AUTOR)}</h4>'
@@ -338,6 +344,37 @@ def pagina_artigo(lang, d, x):
  <div class="alert" role="note">{ALERT_SVG}<p>{t["news_aviso"]}</p></div>{so}
  <p class="ref"><b>{t["referencia"]}:</b> {ref_txt(x["doi"])}</p>
  <p class="cta"><a class="btn o" href="novidades.html">{t["voltar_news"]}</a><a class="btn o" href="../{d["slug"]}.html">{t["sub_guia"]}: {d["nome"]}</a></p>
+</article></section>
+''' + pg.footer()
+
+def pagina_5ala(lang, d):
+    """Página fixa da cirurgia com 5-ALA (texto em cirurgia_5ala.py)."""
+    c = ALA.C[lang]; pg = Pg(lang, f'pacientes/{d["slug"]}/{ALA.SLUG}.html', ALA.MODIFICADO); t = pg.t; a = pg.a
+    lista = lambda l: "".join(f"<li>{x}</li>" for x in l)
+    nums = "".join(f'<div class="stat"><b>{v}</b><span>{l}</span></div>' for v, l in c["numeros"])
+    sec = [f'<h2>{h}</h2>' + "".join(f"<p>{p}</p>" for p in txt.split("\n\n")) for h, txt in c["secoes"]]
+    fig = f'<figure class="photo" style="margin-top:26px"><video src="{a}video/5ala-meningioma.mp4" poster="{a}img/5ala-poster.jpg" muted loop playsinline controls preload="none"></video><figcaption>{c["fig"]}</figcaption></figure>'
+    est = lista(f'{ref_txt(doi)} · <a href="{u[lang]}">{c["resumo_link"]}</a>.' for doi, u in ALA.ESTUDOS)
+    so = f'<div class="pearl so" style="margin-top:22px"><h4>{t["so_h"]}</h4><p>{t["so_p"]}</p><p style="margin-top:12px"><a class="btn b" href="{t["so_url"]}">{t["so_btn"]}</a></p></div>' if "so_url" in t else ""
+    ld = {"@context": "https://schema.org", "@type": "MedicalWebPage", "name": c["titulo"], "description": c["desc"], "url": pg.url(), "inLanguage": HTML_LANG[lang],
+          "datePublished": ALA.DATA, "dateModified": ALA.MODIFICADO, "about": {"@type": "MedicalCondition", "name": d["nome"]},
+          "author": {"@type": "Person", "name": AUTOR, "url": AUTOR_URL, "jobTitle": t["neurocirurgiao"]}, "citation": [citacao(doi) for doi, _ in ALA.ESTUDOS]}
+    return pg.head(f'{c["titulo"]} · Neurosurgery.one', c["desc"], f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>\n', "article", "img/" + d["img"]) + pg.header("pac") + subnav(pg, d, "") + f'''
+<section class="band"><article class="article">
+ <p class="crumbs"><a href="{pg.r}pacientes.html">{t["tab_pac"]}</a> / <a href="../{d["slug"]}.html">{d["nome"]}</a></p>
+ <p class="meta"><span class="tag">{c["tag"]}</span></p>
+ <h1>{c["titulo"]}</h1>
+ <p class="lead">{c["lead"]}</p>
+ <div class="pearl key"><h4>{t["principais"]}</h4><ul>{lista(c["pontos"])}</ul></div>
+ {fig}
+ <p class="kicker" style="margin-top:28px">{t["em_numeros"]}</p><div class="stats three">{nums}</div>
+ {"".join(sec)}
+ <h2>{c["perg_h"]}</h2><ul>{lista(c["perguntas"])}</ul>
+ <h2>{c["est_h"]}</h2><p>{c["est_p"].format(a=AUTOR)}</p>
+ <ol class="refs">{est}</ol>
+ <p><a href="meningioma-5-ala-fluorescencia.html">{c["rev_link"]}</a> · <a href="{pg.r}profissionais.html#meningiomas">{c["pro_link"]}</a></p>
+ <div class="alert" role="note">{ALERT_SVG}<p>{t["aviso"]}</p></div>{so}
+ <p class="cta"><a class="btn o" href="../{d["slug"]}.html">{t["sub_guia"]}: {d["nome"]}</a></p>
 </article></section>
 ''' + pg.footer()
 
@@ -372,11 +409,14 @@ def pagina_pro(lang, PRO):
             th = "".join(f"<th>{c}</th>" for c in cols)
             tr = "".join("<tr>" + "".join(f"<td>{y}</td>" for y in l) + "</tr>" for l in linhas)
             tabs += f'<div><h3>{nome}</h3><div class="scroll"><table class="tbl"><thead><tr>{th}</tr></thead><tbody>{tr}</tbody></table></div></div>'
+        men = x["id"] == "meningiomas"
         per = "".join(f'<div class="pearl"><h4>{h}</h4><ul>{"".join(f"<li>{y}</li>" for y in l)}</ul></div>' for h, l in x["perolas"])
-        refs = "".join(f"<li>{r}</li>" for r in x["refs"])
+        if men:  # quadro do 5-ALA ocupa a largura toda
+            h, l = ALA.PRO[lang]; per += f'<div class="pearl" style="grid-column:1/-1"><h4>{h}</h4><ul>{"".join(f"<li>{y}</li>" for y in l)}</ul></div>'
+        refs = "".join(f"<li>{r}</li>" for r in x["refs"] + ([ref_txt(doi) for doi, _ in ALA.ESTUDOS] if men else []))
         extra = ""
-        if x["id"] == "meningiomas":
-            extra = f'<figure class="photo" style="margin-top:22px;max-width:760px"><video src="{a}video/5ala-meningioma.mp4" poster="{a}img/5ala-poster.jpg" muted loop playsinline controls preload="none"></video><figcaption>{t["pro_5ala"]} <a href="videos.html">{t["tab_vid"]}</a>.</figcaption></figure>'
+        if men:
+            extra = f'<figure class="photo" style="margin-top:22px;max-width:760px"><video src="{a}video/5ala-meningioma.mp4" poster="{a}img/5ala-poster.jpg" muted loop playsinline controls preload="none"></video><figcaption>{t["pro_5ala"]} <a href="videos.html">{t["tab_vid"]}</a>. <a href="pacientes/meningiomas/{ALA.SLUG}.html">{ALA.C[lang]["saiba"]}</a>.</figcaption></figure>'
         return f'''<article class="topic" id="{x["id"]}">
  <span class="tag">{x["tag"]}</span>
  <h2 style="margin-top:12px">{x["nome"]}</h2>
@@ -433,7 +473,7 @@ def pagina_videos(lang):
  <p class="kicker">{t["vid_k2"]}</p><h2>{t["vid_h2"]}</h2>
  <p class="warn">{t["vid_warn"]}</p>
  <div class="vids">
-  <div class="vid"><video src="{a}video/5ala-meningioma.mp4" poster="{a}img/5ala-poster.jpg" muted loop playsinline controls preload="none"></video><div class="t"><h3>{t["vid_d"]}</h3><p>{t["vid_dp"]}</p></div></div>
+  <div class="vid"><video src="{a}video/5ala-meningioma.mp4" poster="{a}img/5ala-poster.jpg" muted loop playsinline controls preload="none"></video><div class="t"><h3>{t["vid_d"]}</h3><p>{t["vid_dp"]} <a href="pacientes/meningiomas/{ALA.SLUG}.html">{ALA.C[lang]["saiba"]}</a>.</p></div></div>
  </div>
 </div></section>
 ''' + pg.footer()
@@ -490,6 +530,7 @@ def construir(lang):
         w(lang, f'pacientes/{d["slug"]}/novidades.html', pagina_news(lang, d, arts))
         for x in arts:
             w(lang, f'pacientes/{d["slug"]}/{x["id"]}.html', pagina_artigo(lang, d, x))
+        if d["slug"] == "meningiomas": w(lang, f'pacientes/{d["slug"]}/{ALA.SLUG}.html', pagina_5ala(lang, d))
     w(lang, "pacientes.html", pagina_pacientes(lang, todos))
     w(lang, "profissionais.html", pagina_pro(lang, PRO))
     w(lang, "index.html", pagina_inicio(lang))
