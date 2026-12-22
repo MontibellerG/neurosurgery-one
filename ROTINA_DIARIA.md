@@ -34,6 +34,8 @@ Site: www.neurosurgery.one (Cloudflare Pages, projeto `neurosurgery-one`, public
    no resumo ou nos "Principais pontos", a não ser que sejam o assunto do estudo; o texto nunca termina com limitação do estudo;
    não use "incerto", "incerteza", "não sabemos", "colado" nem travessão (traço longo); explique termos pouco conhecidos
    como a paciente os conhece (por exemplo "injeção anticoncepcional trimestral (acetato de medroxiprogesterona)").
+   Termo científico (orientação do Dr., 22/12/2026): escreva "estudo randomizado", "ensaio clínico randomizado", "pacientes randomizados",
+   nunca "com sorteio", "por sorteio" ou "sorteados" (ES "aleatorizado", EN "randomized", DE "randomisiert"). O build para se aparecer.
    Regra do Dr. (2026-12-11): **destaques (`numeros`) e títulos nunca trazem termos negativos** (complicação, recidiva,
    piora, falha, perda, morte, risco, alerta). Destaque só resultado favorável ou dado neutro (estudos, pacientes, controle,
    melhora). Riscos ficam no corpo do texto, em uma frase leve. Nunca cite mortes nem infartos; não use "grave(s)";

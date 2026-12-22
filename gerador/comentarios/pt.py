@@ -409,7 +409,7 @@ C = {
 
 'fosfenitoina-na-veia-crise': dict(
  status='aprovado', 
- texto='Numa crise forte de neuralgia, a fosfenitoína aplicada na veia aliviou a dor em duas horas em um ensaio com sorteio, com efeitos leves e passageiros. No hospital, esse remédio serve de ponte quando os comprimidos não bastam e a cirurgia não pode ser feita na hora. Controlada a crise, planejamos o tratamento definitivo, que pode devolver uma vida sem dor.', 
+ texto='Numa crise forte de neuralgia, a fosfenitoína aplicada na veia aliviou a dor em duas horas em um ensaio clínico randomizado, com efeitos leves e passageiros. No hospital, esse remédio serve de ponte quando os comprimidos não bastam e a cirurgia não pode ser feita na hora. Controlada a crise, planejamos o tratamento definitivo, que pode devolver uma vida sem dor.', 
  perguntas=['O que devo fazer se tiver uma crise forte de dor?', 'Qual é o plano de tratamento definitivo para o meu caso?']),
 
 'descompressao-dolicoectasia': dict(
@@ -654,7 +654,7 @@ C = {
 
 'valvula-hpn-ensaios-randomizados': dict(
  status='aprovado', 
- texto='Estudos com sorteio confirmaram que a válvula melhora a marcha na hidrocefalia de pressão normal e aumenta a chance de independência no dia a dia. Selecionamos os pacientes com testes de marcha e punção lombar, e ajustamos a válvula para evitar excesso de drenagem. Bem indicada, ela devolve passos mais firmes e mais autonomia.', 
+ texto='Estudos randomizados confirmaram que a válvula melhora a marcha na hidrocefalia de pressão normal e aumenta a chance de independência no dia a dia. Selecionamos os pacientes com testes de marcha e punção lombar, e ajustamos a válvula para evitar excesso de drenagem. Bem indicada, ela devolve passos mais firmes e mais autonomia.', 
  perguntas=['Quais testes mostram se vou melhorar com a válvula?']),
 
 'falha-precoce-da-valvula-criancas': dict(
@@ -669,7 +669,7 @@ C = {
 
 'valvula-com-antibiotico-basics': dict(
  status='aprovado', 
- texto='Em um grande estudo com sorteio, o cateter impregnado de antibióticos reduziu a infecção da válvula de 6% para 2%; o cateter com prata não trouxe essa vantagem. A infecção é uma das complicações mais importantes da válvula, e prevenir é sempre melhor. Escolher bem o material é uma forma simples de proteger o paciente desde a primeira cirurgia.', 
+ texto='Em um grande estudo randomizado, o cateter impregnado de antibióticos reduziu a infecção da válvula de 6% para 2%; o cateter com prata não trouxe essa vantagem. A infecção é uma das complicações mais importantes da válvula, e prevenir é sempre melhor. Escolher bem o material é uma forma simples de proteger o paciente desde a primeira cirurgia.', 
  perguntas=['Que tipo de cateter será usado na minha válvula?']),
 
 'hidrocefalia-pos-traumatica-fatores': dict(
@@ -728,7 +728,7 @@ C = {
 
 'valvula-guiada-por-ultrassom': dict(
  status='aprovado', 
- texto='Posicionar bem a ponta do cateter dentro do ventrículo é um dos cuidados que mais ajudam a válvula a funcionar por muitos anos. Este estudo com sorteio mostrou que o ultrassom durante a cirurgia guia o cateter com a mesma precisão da neuronavegação e encurta a operação. Escolhemos o método de navegação conforme o tamanho dos ventrículos e a anatomia de cada paciente, buscando uma válvula que funcione bem desde o primeiro dia.', 
+ texto='Posicionar bem a ponta do cateter dentro do ventrículo é um dos cuidados que mais ajudam a válvula a funcionar por muitos anos. Este estudo randomizado mostrou que o ultrassom durante a cirurgia guia o cateter com a mesma precisão da neuronavegação e encurta a operação. Escolhemos o método de navegação conforme o tamanho dos ventrículos e a anatomia de cada paciente, buscando uma válvula que funcione bem desde o primeiro dia.', 
  perguntas=['Como o cateter será guiado na minha cirurgia?', 'Que válvula é indicada no meu caso?']),
 
 'diretriz-europeia-ean': dict(
@@ -764,9 +764,9 @@ C = {
 'diretriz-europeia-eano-meningiomas': dict(**{'status': 'proposto', 'texto': 'Esta diretriz europeia organiza bem o caminho do meningioma: nem todo tumor precisa de cirurgia, e muitos podem ser acompanhados com ressonâncias periódicas. Quando a operação está indicada, o meu objetivo é retirar o tumor por completo, junto com a dura-máter onde ele se apoia. Em praticamente todos os casos, uso a fluorescência com 5-ALA, que ajuda a enxergar o tecido tumoral durante a cirurgia. Com esse planejamento, a cirurgia oferece grande chance de cura.', 'perguntas': ['O meu meningioma pode ser apenas acompanhado com ressonâncias?', 'Se eu operar, qual é a chance de retirar o tumor por completo?']}),
 'radiocirurgia-imediata-ou-observacao-sorteio': dict(
  status='proposto', 
- texto='Tratar agora ou esperar? Essa é a pergunta mais comum quando o schwannoma vestibular é pequeno e a audição ainda é boa. Este é um dos poucos estudos com sorteio sobre o tema, e ele mostra que a radiocirurgia logo no diagnóstico controlou todos os tumores tratados, enquanto metade dos pacientes acompanhados acabou precisando de tratamento. Os dois caminhos são seguros, e a decisão pode ser tomada com calma, olhando o tamanho do tumor, a audição e o que cada paciente prefere.', 
+ texto='Tratar agora ou esperar? Essa é a pergunta mais comum quando o schwannoma vestibular é pequeno e a audição ainda é boa. Este é um dos poucos estudos randomizados sobre o tema, e ele mostra que a radiocirurgia logo no diagnóstico controlou todos os tumores tratados, enquanto metade dos pacientes acompanhados acabou precisando de tratamento. Os dois caminhos são seguros, e a decisão pode ser tomada com calma, olhando o tamanho do tumor, a audição e o que cada paciente prefere.', 
  perguntas=['Qual é a chance de o meu tumor crescer se eu optar por acompanhar com ressonâncias?', 'A radiocirurgia agora ajudaria a proteger a minha audição?']),
-'valvula-lomboperitoneal-hpn-sinphoni-2': dict(**{'status': 'proposto', 'texto': 'A hidrocefalia de pressão normal é uma das causas de dificuldade para andar e de esquecimento que a cirurgia consegue melhorar, e este ensaio com sorteio mostra isso com clareza: dois em cada três pacientes ganharam independência em poucos meses. A derivação lomboperitoneal tem a vantagem de não passar cateter pelo cérebro. A escolha entre ela e a válvula ventriculoperitoneal leva em conta a ressonância e a anatomia da coluna, e com o tratamento certo muitos pacientes voltam a caminhar com mais segurança.', 'perguntas': ['A derivação lomboperitoneal é uma opção no meu caso?', 'Que sinais de melhora devo observar nos primeiros meses depois da cirurgia?']}),
+'valvula-lomboperitoneal-hpn-sinphoni-2': dict(**{'status': 'proposto', 'texto': 'A hidrocefalia de pressão normal é uma das causas de dificuldade para andar e de esquecimento que a cirurgia consegue melhorar, e este ensaio clínico randomizado mostra isso com clareza: dois em cada três pacientes ganharam independência em poucos meses. A derivação lomboperitoneal tem a vantagem de não passar cateter pelo cérebro. A escolha entre ela e a válvula ventriculoperitoneal leva em conta a ressonância e a anatomia da coluna, e com o tratamento certo muitos pacientes voltam a caminhar com mais segurança.', 'perguntas': ['A derivação lomboperitoneal é uma opção no meu caso?', 'Que sinais de melhora devo observar nos primeiros meses depois da cirurgia?']}),
 
 'resposta-lateral-7479-pacientes': dict(
  status='proposto', 
