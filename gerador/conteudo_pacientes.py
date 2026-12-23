@@ -36,7 +36,7 @@ P["schwannoma-vestibular"] = dict(
 )
 
 P["meningiomas"] = dict(
- titulo="Meningioma: guia para pacientes",
+ titulo="Meningioma: resumo ilustrado do diagnóstico ao tratamento",
  desc="Entenda o meningioma: o que é, onde aparece, sintomas, diagnóstico e tratamento. Resumo do guia completo de meningiomas.com.br.",
  kicker="Meningiomas",
  h1="Meningioma: o tumor das <em>membranas</em> do cérebro",
