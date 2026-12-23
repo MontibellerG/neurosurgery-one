@@ -67,6 +67,17 @@ def ultima(arts):
 
 def esc(s): return html.escape(s, quote=True)
 
+# Larguras em que as fotos grandes aparecem na página (o navegador escolhe o arquivo por aqui)
+SZ_HERO = "(max-width:860px) 90vw, min(45vw, 570px)"
+SZ_PORTA = "(max-width:820px) max(90vw, 450px), 650px"  # a foto cobre o cartão, que é mais alto que ela
+
+def foto(a, nome, largura, altura, sizes, attrs=""):
+    """Foto em WebP (inteira e com 800 px), com o .jpg como reserva. Sem os .webp na pasta, usa só o .jpg."""
+    img = f'<img src="{a}img/{nome}" width="{largura}" height="{altura}" alt=""{attrs}>'
+    base = nome.rsplit(".", 1)[0]
+    if not all(os.path.exists(os.path.join(OUT, "img", base + s)) for s in (".webp", "-800.webp")): return img
+    return f'<picture><source type="image/webp" srcset="{a}img/{base}-800.webp 800w, {a}img/{base}.webp 1200w" sizes="{sizes}">{img}</picture>'
+
 def titulo_ref(r):
     """Título do estudo sem o ponto final que o PubMed já traz (evita "..")."""
     return r["titulo"].strip().rstrip(".").rstrip()
@@ -231,7 +242,7 @@ def pagina_doenca(lang, d, c, arts, faqs):
 
 <section class="band" id="diagnostico"><div class="wrap two">
  <div class="read"><p class="kicker">{t["k_diag"]}</p><h2>{c["diag_h"]}</h2>{diag}</div>
- <figure class="photo"><img src="{a}img/{c["diagimg"]}" width="1000" height="1000" loading="lazy" alt=""><figcaption>{c["diagcap"]}</figcaption></figure>
+ <figure class="photo">{foto(a, c["diagimg"], 1000, 1000, SZ_HERO, ' loading="lazy"')}<figcaption>{c["diagcap"]}</figcaption></figure>
 </div></section>
 
 <section class="band paper" id="tratamento"><div class="wrap">
@@ -402,7 +413,7 @@ def pagina_pacientes(lang, todos):
  <div><p class="kicker">{t["pac_k"]}</p><h1>{t["pac_h1"]}</h1>
  <p class="lead">{t["pac_lead"]}</p>
  <div class="cta"><a class="btn b" href="#guias">{t["pac_btn1"]}</a><a class="btn g" href="#novidades">{t["sub_news"]}</a></div></div>
- <figure class="photo"><img src="{a}img/porta-pacientes.jpg" width="1200" height="800" alt="" fetchpriority="high"></figure>
+ <figure class="photo">{foto(a, "porta-pacientes.jpg", 1200, 800, SZ_HERO, ' fetchpriority="high"')}</figure>
 </div></section>
 <section class="band" id="guias"><div class="wrap">
  <p class="kicker">{t["pac_k2"]}</p><h2>{t["pac_h2"]}</h2>
@@ -446,7 +457,7 @@ def pagina_pro(lang, PRO):
  <div><p class="kicker">{t["pro_k"]}</p><h1>{t["pro_h1"]}</h1>
  <p class="lead">{t["pro_lead"]}</p>
  <nav class="toc" aria-label="Menu">{toc}</nav></div>
- <figure class="photo"><img src="{a}img/porta-profissionais.jpg" width="1200" height="800" alt="" fetchpriority="high"></figure>
+ <figure class="photo">{foto(a, "porta-profissionais.jpg", 1200, 800, SZ_HERO, ' fetchpriority="high"')}</figure>
 </div></section>
 <section class="band"><div class="wrap">
  <p class="warn">{t["pro_warn"]}</p>
@@ -463,11 +474,11 @@ def pagina_inicio(lang):
  <p class="byline">{t["por"]} <a href="{AUTOR_URL}" rel="author">{AUTOR}</a>, {t["neurocirurgiao"]}</p>
  <p class="lead">{t["gate_lead"]}</p>
  <div class="split">
-  <a class="door" href="pacientes.html"><img src="{a}img/porta-pacientes.jpg" width="1200" height="800" alt="" fetchpriority="high">
+  <a class="door" href="pacientes.html">{foto(a, "porta-pacientes.jpg", 1200, 800, SZ_PORTA, ' fetchpriority="high"')}
    <p class="who">{t["door1_who"]}</p><h2>{t["door1_h"]}</h2>
    <p>{t["door1_p"]}</p>
    <span class="go">{t["door1_go"]} {ARROW}</span></a>
-  <a class="door pro" href="profissionais.html"><img src="{a}img/porta-profissionais.jpg" width="1200" height="800" alt="">
+  <a class="door pro" href="profissionais.html">{foto(a, "porta-profissionais.jpg", 1200, 800, SZ_PORTA)}
    <p class="who">{t["door2_who"]}</p><h2>{t["door2_h"]}</h2>
    <p>{t["door2_p"]}</p>
    <span class="go">{t["door2_go"]} {ARROW}</span></a>
