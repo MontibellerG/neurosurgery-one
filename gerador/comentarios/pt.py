@@ -762,4 +762,9 @@ C = {
  status='aprovado', 
  texto='A descompressão microvascular trata a causa do espasmo hemifacial, e este estudo, com mais de 7 mil pacientes, mostra que a grande maioria fica livre das contrações. Durante a cirurgia, monitorizamos de rotina o nervo facial e o nervo coclear, para proteger os movimentos do rosto e a audição. Quando o rosto ainda se contrai nos primeiros dias, há boas razões para esperar com tranquilidade, porque a melhora costuma continuar nos meses seguintes.', 
  perguntas=['Como o nervo facial e a audição serão protegidos na minha cirurgia?', 'Em quanto tempo o espasmo costuma desaparecer depois da operação?']),
+
+'crises-epilepticas-antes-e-depois-da-cirurgia': dict(
+ status='aprovado', 
+ texto='Muitos pacientes descobrem o meningioma depois de uma primeira crise convulsiva, e a boa notícia é que a cirurgia trata também a causa das crises. Nesta revisão, cerca de 7 em cada 10 ficaram livres delas depois da operação. O meu objetivo é a retirada completa do tumor, junto com a dura-máter.\n\nQuem já teve crises segue com a medicação no período da cirurgia. Depois, com boa evolução, avaliamos junto com o neurologista a possibilidade de reduzi-la. É um caminho com ótimas chances de retomar a rotina com tranquilidade.', 
+ perguntas=['Preciso de remédio anticrise antes ou depois da cirurgia?', 'Se eu ficar sem crises, quando a medicação poderá ser reduzida?']),
 }

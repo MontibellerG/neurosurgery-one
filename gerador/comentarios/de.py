@@ -610,4 +610,8 @@ C = {
 'resposta-lateral-7479-pacientes': dict(
  texto='Die mikrovaskuläre Dekompression behandelt die Ursache des Spasmus hemifacialis, und diese Studie mit mehr als 7.000 Patienten zeigt, dass die große Mehrheit frei von den Zuckungen wird. Während der Operation überwachen wir routinemäßig den Gesichtsnerv und den Hörnerv, um die Bewegungen des Gesichts und das Gehör zu schützen. Wenn das Gesicht in den ersten Tagen noch zuckt, gibt es gute Gründe, gelassen abzuwarten, denn die Besserung setzt sich in den folgenden Monaten oft fort.', 
  perguntas=['Wie werden der Gesichtsnerv und das Gehör bei meiner Operation geschützt?', 'Wie lange dauert es meist, bis der Spasmus nach der Operation verschwindet?']),
+
+'crises-epilepticas-antes-e-depois-da-cirurgia': dict(
+ texto='Viele Patienten erfahren nach einem ersten epileptischen Anfall von ihrem Meningeom, und die gute Nachricht ist, dass die Operation auch die Ursache der Anfälle behandelt. In dieser Übersichtsarbeit waren etwa 7 von 10 nach dem Eingriff anfallsfrei. Mein Ziel ist die vollständige Entfernung des Tumors zusammen mit der Dura mater.\n\nWer bereits Anfälle hatte, nimmt seine Medikamente rund um die Operation weiter. Später, bei gutem Verlauf, prüfen wir gemeinsam mit dem Neurologen, ob sie reduziert werden können. So bestehen sehr gute Chancen, beruhigt in den Alltag zurückzukehren.', 
+ perguntas=['Brauche ich vor oder nach der Operation ein Anfallsmedikament?', 'Wenn ich anfallsfrei bleibe, wann können die Medikamente reduziert werden?']),
 }
