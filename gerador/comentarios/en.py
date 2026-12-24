@@ -610,4 +610,8 @@ C = {
 'resposta-lateral-7479-pacientes': dict(
  texto='Microvascular decompression treats the cause of hemifacial spasm, and this study of more than 7,000 patients shows that the vast majority become free of the contractions. During surgery, we routinely monitor the facial nerve and the cochlear nerve to protect facial movement and hearing. When the face still twitches in the first few days, there is good reason to wait calmly, because improvement often continues over the following months.', 
  perguntas=['How will my facial nerve and hearing be protected during surgery?', 'How long does the spasm usually take to disappear after the operation?']),
+
+'crises-epilepticas-antes-e-depois-da-cirurgia': dict(
+ texto='Many patients discover a meningioma after a first seizure, and the good news is that surgery also treats the cause of the seizures. In this review, about 7 in 10 became seizure-free after the operation. My goal is complete removal of the tumor, together with the dura mater.\n\nPatients who have already had seizures stay on their medication around the time of surgery. Later, when recovery goes well, we assess together with the neurologist whether it can be reduced. It is a path with an excellent chance of returning to daily life with peace of mind.', 
+ perguntas=['Do I need antiseizure medication before or after surgery?', 'If I remain seizure-free, when could the medication be reduced?']),
 }
