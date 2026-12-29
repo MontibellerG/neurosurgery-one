@@ -770,6 +770,6 @@ C = {
 
 'quando-operar-chance-de-ficar-sem-dor': dict(
  status='proposto', 
- texto='Esperar anos convivendo com a dor não precisa ser a regra. Neste estudo, quem tinha neuralgia do trigêmeo havia cinco anos ou menos ficou sem dor com mais frequência depois da descompressão microvascular. Por isso, quando os remédios deixam de controlar as crises, prefiro discutir a cirurgia cedo.\n\nO tipo da dor e a artéria junto ao nervo também contam, e avalio pessoalmente a ressonância, comparando os dois lados. No conjunto, cerca de três em cada quatro pacientes ficaram sem dor, e quem convive com ela há mais tempo também pode se beneficiar.', 
+ texto='Esperar anos convivendo com a dor não precisa ser a regra. Neste estudo, quem tinha neuralgia do trigêmeo havia cinco anos ou menos ficou sem dor com mais frequência depois da descompressão microvascular. Por isso, quando os remédios deixam de controlar as crises, prefiro discutir a cirurgia cedo.\n\nO tipo da dor e a artéria junto ao nervo também contam, e avalio pessoalmente a ressonância, comparando os dois lados. Entre os tratamentos possíveis, a cirurgia é o que oferece a maior chance de melhora.', 
  perguntas=['Os meus remédios ainda controlam bem a dor, ou é hora de discutir a cirurgia?', 'A minha ressonância mostra uma artéria comprimindo o nervo?']),
 }
