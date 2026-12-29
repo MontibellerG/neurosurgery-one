@@ -767,4 +767,9 @@ C = {
  status='aprovado', 
  texto='Muitos pacientes descobrem o meningioma depois de uma primeira crise convulsiva, e a boa notícia é que a cirurgia trata também a causa das crises. Nesta revisão, cerca de 7 em cada 10 ficaram livres delas depois da operação. O meu objetivo é a retirada completa do tumor, junto com a dura-máter.\n\nQuem já teve crises segue com a medicação no período da cirurgia. Depois, com boa evolução, avaliamos junto com o neurologista a possibilidade de reduzi-la. É um caminho com ótimas chances de retomar a rotina com tranquilidade.', 
  perguntas=['Preciso de remédio anticrise antes ou depois da cirurgia?', 'Se eu ficar sem crises, quando a medicação poderá ser reduzida?']),
+
+'quando-operar-chance-de-ficar-sem-dor': dict(
+ status='proposto', 
+ texto='Esperar anos convivendo com a dor não precisa ser a regra. Neste estudo, quem tinha neuralgia do trigêmeo havia cinco anos ou menos ficou sem dor com mais frequência depois da descompressão microvascular. Por isso, quando os remédios deixam de controlar as crises, prefiro discutir a cirurgia cedo.\n\nO tipo da dor e a artéria junto ao nervo também contam, e avalio pessoalmente a ressonância, comparando os dois lados. No conjunto, cerca de três em cada quatro pacientes ficaram sem dor, e quem convive com ela há mais tempo também pode se beneficiar.', 
+ perguntas=['Os meus remédios ainda controlam bem a dor, ou é hora de discutir a cirurgia?', 'A minha ressonância mostra uma artéria comprimindo o nervo?']),
 }
