@@ -614,4 +614,8 @@ C = {
 'crises-epilepticas-antes-e-depois-da-cirurgia': dict(
  texto='Viele Patienten erfahren nach einem ersten epileptischen Anfall von ihrem Meningeom, und die gute Nachricht ist, dass die Operation auch die Ursache der Anfälle behandelt. In dieser Übersichtsarbeit waren etwa 7 von 10 nach dem Eingriff anfallsfrei. Mein Ziel ist die vollständige Entfernung des Tumors zusammen mit der Dura mater.\n\nWer bereits Anfälle hatte, nimmt seine Medikamente rund um die Operation weiter. Später, bei gutem Verlauf, prüfen wir gemeinsam mit dem Neurologen, ob sie reduziert werden können. So bestehen sehr gute Chancen, beruhigt in den Alltag zurückzukehren.', 
  perguntas=['Brauche ich vor oder nach der Operation ein Anfallsmedikament?', 'Wenn ich anfallsfrei bleibe, wann können die Medikamente reduziert werden?']),
+
+'quando-operar-chance-de-ficar-sem-dor': dict(
+ texto='Jahrelang mit den Schmerzen zu leben, muss nicht die Regel sein. In dieser Studie wurden Menschen, die seit höchstens fünf Jahren an einer Trigeminusneuralgie litten, nach der mikrovaskulären Dekompression häufiger schmerzfrei. Wenn Medikamente die Attacken nicht mehr kontrollieren, bespreche ich die Operation deshalb lieber früh.\n\nAuch die Art der Schmerzen und die Arterie am Nerv zählen, und ich beurteile die MRT persönlich und vergleiche dabei beide Seiten. Unter den möglichen Behandlungen bietet die Operation die größte Chance auf Besserung.', 
+ perguntas=['Kontrollieren meine Medikamente die Schmerzen noch gut, oder ist es Zeit, über die Operation zu sprechen?', 'Zeigt meine MRT eine Arterie, die auf den Nerv drückt?']),
 }

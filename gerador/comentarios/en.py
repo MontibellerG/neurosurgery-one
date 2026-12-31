@@ -614,4 +614,8 @@ C = {
 'crises-epilepticas-antes-e-depois-da-cirurgia': dict(
  texto='Many patients discover a meningioma after a first seizure, and the good news is that surgery also treats the cause of the seizures. In this review, about 7 in 10 became seizure-free after the operation. My goal is complete removal of the tumor, together with the dura mater.\n\nPatients who have already had seizures stay on their medication around the time of surgery. Later, when recovery goes well, we assess together with the neurologist whether it can be reduced. It is a path with an excellent chance of returning to daily life with peace of mind.', 
  perguntas=['Do I need antiseizure medication before or after surgery?', 'If I remain seizure-free, when could the medication be reduced?']),
+
+'quando-operar-chance-de-ficar-sem-dor': dict(
+ texto='Living with the pain for years does not have to be the rule. In this study, people who had had trigeminal neuralgia for five years or less became pain-free more often after microvascular decompression. That is why, when medication stops controlling the attacks, I prefer to discuss surgery early.\n\nThe type of pain and the artery next to the nerve also matter, and I personally review the MRI, comparing both sides. Among the possible treatments, surgery is the one that offers the greatest chance of improvement.', 
+ perguntas=['Does my medication still control the pain well, or is it time to discuss surgery?', 'Does my MRI show an artery compressing the nerve?']),
 }
