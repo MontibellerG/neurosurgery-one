@@ -614,4 +614,8 @@ C = {
 'crises-epilepticas-antes-e-depois-da-cirurgia': dict(
  texto='Muchos pacientes descubren el meningioma después de una primera crisis convulsiva, y la buena noticia es que la cirugía también trata la causa de las crisis. En esta revisión, cerca de 7 de cada 10 quedaron libres de ellas después de la operación. Mi objetivo es la extirpación completa del tumor, junto con la duramadre.\n\nQuien ya ha tenido crisis sigue con la medicación en el período de la cirugía. Después, con buena evolución, valoramos junto con el neurólogo la posibilidad de reducirla. Es un camino con excelentes posibilidades de retomar la rutina con tranquilidad.', 
  perguntas=['¿Necesito medicación anticrisis antes o después de la cirugía?', 'Si sigo sin crisis, ¿cuándo se podrá reducir la medicación?']),
+
+'quando-operar-chance-de-ficar-sem-dor': dict(
+ texto='Pasar años conviviendo con el dolor no tiene por qué ser la regla. En este estudio, quienes tenían neuralgia del trigémino desde hacía cinco años o menos quedaron sin dolor con más frecuencia después de la descompresión microvascular. Por eso, cuando los medicamentos dejan de controlar las crisis, prefiero hablar de la cirugía pronto.\n\nEl tipo de dolor y la arteria junto al nervio también cuentan, y evalúo personalmente la resonancia, comparando los dos lados. Entre los tratamientos posibles, la cirugía es el que ofrece la mayor probabilidad de mejoría.', 
+ perguntas=['¿Mis medicamentos todavía controlan bien el dolor, o es momento de hablar de la cirugía?', '¿Mi resonancia muestra una arteria que comprime el nervio?']),
 }
